@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-11-28T10:30:54.889Z",
-  "durationSeconds": 40,
+  "generatedAt": "2026-11-29T10:27:52.111Z",
+  "durationSeconds": 14,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 1446,
-    "jobs": 555,
-    "admitCards": 231,
-    "results": 660,
+    "total": 1526,
+    "jobs": 627,
+    "admitCards": 238,
+    "results": 661,
     "jobsMissingPublicationDate": 146,
-    "jobsMissingClosingDate": 355,
+    "jobsMissingClosingDate": 398,
     "jobsMissingOrganization": 172,
-    "jobsMissingVacancies": 295,
-    "jobsMissingEligibility": 341,
-    "jobsMissingApplicationFee": 434,
+    "jobsMissingVacancies": 321,
+    "jobsMissingEligibility": 374,
+    "jobsMissingApplicationFee": 476,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
     "resultsMissingPublishedDate": 82,
     "resultsMissingResultDate": 342
   },
   "after": {
-    "total": 1536,
-    "jobs": 632,
-    "admitCards": 238,
-    "results": 666,
+    "total": 1585,
+    "jobs": 679,
+    "admitCards": 239,
+    "results": 667,
     "jobsMissingPublicationDate": 144,
-    "jobsMissingClosingDate": 396,
+    "jobsMissingClosingDate": 423,
     "jobsMissingOrganization": 170,
-    "jobsMissingVacancies": 322,
-    "jobsMissingEligibility": 374,
-    "jobsMissingApplicationFee": 477,
+    "jobsMissingVacancies": 338,
+    "jobsMissingEligibility": 398,
+    "jobsMissingApplicationFee": 511,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
     "resultsMissingPublishedDate": 87,
-    "resultsMissingResultDate": 347
+    "resultsMissingResultDate": 348
   },
   "imported": {
-    "job": 79,
-    "admit-card": 6,
-    "result": 7
+    "job": 54,
+    "admit-card": 1,
+    "result": 6
   },
-  "matchedExisting": 363,
-  "filledItems": 136,
+  "matchedExisting": 386,
+  "filledItems": 124,
   "removedStale": 0,
   "removedUncertain": 0,
-  "skippedClosed": 287,
+  "skippedClosed": 291,
   "removedNavigation": 2,
   "removalLog": [
     {
@@ -63,8 +63,8 @@
     }
   ],
   "detailPages": {
-    "targets": 294,
-    "fetched": 289,
+    "targets": 273,
+    "fetched": 268,
     "cacheHits": 5
   },
   "remainingGaps": {
@@ -135,9 +135,6 @@
       "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026"
     ],
     "jobsMissingVacancies": [
-      "Haryana TET HTET Online Form 2026",
-      "Haryana Teacher Eligibility Test HTET Online Form 2026",
-      "HTET Exam 2026 - Application Form, Last Date, Eligibility, Syllabus and Exam Schedule",
       "INSTITUTE OF HOTEL MANAGEMENT AND CATERING TECHNOLOGY, MINISTRY OF TOURISM — LOWER DIVISION CLERK",
       "UP ECCE Educator Kanpur Nagar Online Form 2026",
       "NTA SHRESTHA (NETS) Admission Online Form 2027",
@@ -154,7 +151,10 @@
       "BAU Sabour Start-up Cell Coordinator Recruitment 2026 – Apply Online",
       "PAU Young Professional II Recruitment 2026 – Apply Offline",
       "JU Anoopshahr Recruitment 2026 – Apply Online for 6 Laboratory Technician, Professor and More Posts",
-      "ZP Kolhapur Recruitment 2026 – Apply Offline for 11 Sports Coach, Rector and More Posts"
+      "ZP Kolhapur Recruitment 2026 – Apply Offline for 11 Sports Coach, Rector and More Posts",
+      "C-DIT Consultant Recruitment 2026 – Apply Offline",
+      "WCD Mungeli Recruitment 2026 – Apply Online for 2 Anganwadi Worker, Anganwadi Helper Posts",
+      "NIT Sikkim Temporary Faculty Recruitment 2026 – Apply Online"
     ],
     "jobsMissingOfficialLink": []
   },

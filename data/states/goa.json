@@ -1,5 +1,54 @@
 {
-  "generatedAt": "2026-11-28T10:30:15.013Z",
-  "total": 0,
-  "jobs": []
+  "generatedAt": "2026-11-29T10:27:38.158Z",
+  "total": 1,
+  "jobs": [
+    {
+      "id": "competitor-freejobalert-7536f391e1f02030",
+      "type": "job",
+      "title": "NIT Goa Student Activity & Sports Officer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Goa",
+      "link": "https://nitgoa.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-goa-student-activity-sports-sas-officer-recruitment-2026-3085541",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-28",
+      "publishedDate": "2026-11-28",
+      "organization": "National Institute of Technology Goa",
+      "lastDate": "2026-12-12",
+      "vacancies": "1",
+      "ageLimit": "35",
+      "notificationLink": "https://nitgoa.ac.in/uploads/Advt-SAS-officer-temporary%2027nov2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitgoa.ac.in/uploads/Advt-SAS-officer-temporary%2027nov2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://nitgoa.ac.in/",
+          "label": "NIT Goa Official Website"
+        }
+      ],
+      "officialLink": "https://nitgoa.ac.in/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-12",
+          "dateText": "12-12-2026"
+        },
+        {
+          "label": "Date of advertisement",
+          "date": "2026-11-27",
+          "dateText": "27-11-2026"
+        },
+        {
+          "label": "Last date for application submission (via Google form)",
+          "date": "2026-12-12",
+          "dateText": "12-12-2026"
+        }
+      ]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T10:30:15.013Z",
-  "total": 18,
+  "generatedAt": "2026-11-29T10:27:38.158Z",
+  "total": 19,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -148,6 +148,14 @@
         },
         {
           "url": "https://www.aiimspatna.edu.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/11/Recruitment_Notice_and_Application_Form.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://aiimsbhubaneswar.edu.in",
           "label": "Official Website"
         }
       ],
@@ -351,6 +359,54 @@
           "label": "Eligibility Reckoning Date",
           "date": "2026-12-07",
           "dateText": "7 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-0b651b0ef9cd072a",
+      "type": "job",
+      "title": "AIIMS New Delhi Project Nurse II Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "https://www.aiims.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-project-nurse-ii-medical-recruitment-2026-3085579",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-28",
+      "publishedDate": "2026-11-28",
+      "organization": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "lastDate": "2026-12-10",
+      "vacancies": "01",
+      "ageLimit": "Up to 30 years",
+      "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/Psychiatry-28-11-26.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/Psychiatry-28-11-26.pdf",
+          "label": "AIIMS New Delhi Project Nurse - II (Medical) Notification PDF"
+        },
+        {
+          "url": "https://www.aiims.edu",
+          "label": "AIIMS New Delhi Official Website"
+        }
+      ],
+      "officialLink": "https://www.aiims.edu",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-11-27",
+          "dateText": "27 November 2026"
+        },
+        {
+          "label": "Last date for submission of application",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
         }
       ]
     },
