@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:39:30.035Z",
-  "total": 18,
+  "generatedAt": "2026-12-01T19:21:40.192Z",
+  "total": 19,
   "jobs": [
     {
       "id": "competitor-freejobalert-08b612b812d9e2d9",
@@ -260,6 +260,47 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-442d52ef7ab444b1",
+      "type": "job",
+      "title": "SAMETI Jharkhand Deputy Director/Faculty Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Jharkhand",
+      "link": "https://www.sameti.org",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sameti-jharkhand-recruitment-2026-deputy-director-faculty-3085899",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-30",
+      "publishedDate": "2026-11-30",
+      "organization": "State Agricultural Management & Extension Training Institute (SAMETI), Jharkhand (SAMETI Jharkhand), Ranchi",
+      "eligibility": "Post Graduate in their respective areas; 6 years' experience as a faculty member in the respective field from a reputed organization / institution (to the satisfaction of the State Government)",
+      "notificationLink": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
+      "officialLinks": [
+        {
+          "url": "https://sameti.org/EOI/2026-27/req/Advertisement.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.sameti.org",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.sameti.org",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last date for receipt of application (5.00 PM)",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        }
+      ]
     }
   ]
 }

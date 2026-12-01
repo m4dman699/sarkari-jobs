@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:39:30.035Z",
+  "generatedAt": "2026-12-01T19:21:40.192Z",
   "total": 19,
   "jobs": [
     {
@@ -49,19 +49,6 @@
       "category": "Banking",
       "state": "Delhi",
       "link": "https://delhihighcourt.nic.in/files/2026-11/announcements/law_clerk.pdf",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMS9hbm5vdW5jZW1lbnRzL2xldHRlci5wZGY",
-      "type": "job",
-      "title": "Circular regarding extension of the last date of filling up of fifteen (15) tentative vacant posts of Court Master (Shorthand) in the Supreme Court of India, on deputation basis. (",
-      "source": "Delhi High Court",
-      "category": "Judiciary",
-      "state": "Delhi",
-      "link": "https://delhihighcourt.nic.in/files/2026-11/announcements/letter.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -157,6 +144,14 @@
         {
           "url": "https://aiimsbhubaneswar.edu.in",
           "label": "Official Website"
+        },
+        {
+          "url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/Recruitment_Advertisement-XR-1.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://aiimsgorakhpur.edu.in/",
+          "label": "AIIMS Gorakhpur Official Website"
         }
       ],
       "officialLink": "https://www.aiims.edu",
@@ -179,7 +174,8 @@
       ],
       "eligibility": "Project research Scientist - I: Post Graduate Degree, including integrated PG degrees. Project Technical Support - III: Three-year Graduate degree in Social Work or Sociology or any other relevant discipline with three years of work experience in the relevant field, OR Postgraduate degree in Social Work or Sociology or any other relevant discipline.",
       "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://api.aiimspatna.edu.in/advertisement/AdvtGynae-various-posts-409AIIMSPatGynae2026-26112026.pdf"
+      "notificationLink": "https://api.aiimspatna.edu.in/advertisement/AdvtGynae-various-posts-409AIIMSPatGynae2026-26112026.pdf",
+      "examDate": "2026-12-19"
     },
     {
       "id": "competitor-freejobalert-8671f852e9dfd2d7",
@@ -235,6 +231,68 @@
           "label": "Last Date of Application",
           "date": "2026-11-30",
           "dateText": "30 November 2026 (extended) for Trained Graduate Teacher (TGT); 18 November 2026 for Assis"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-2616f21a4bad7954",
+      "type": "job",
+      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "https://dunt.uod.ac.in/index.php/site/login",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/delhi-university-recruitment-2026-apply-online-for-126-senior-assistant-assistant-posts-3074407",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-30",
+      "publishedDate": "2026-11-30",
+      "organization": "Delhi University",
+      "lastDate": "2026-11-30",
+      "vacancies": "126",
+      "ageLimit": "32 Years for Assistant and 35 Years for Senior Assistant; relaxations applicable",
+      "eligibility": "Bachelor's Degree with 2 or 3 years of relevant experience, depending on the post",
+      "applicationFee": "Rs. 600 to Rs. 1,000, category-wise; exemption for eligible applicants under the 2024 advertisement",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.du.ac.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/17112026-date-extension-sr-and-Assistant%20Advt.%20323%20&%20325.pdf",
+          "label": "Extended Notification PDF"
+        },
+        {
+          "url": "https://dunt.uod.ac.in/index.php/site/login",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19035&cntnt01returnid=219",
+          "label": "Official Recruitment Notification"
+        },
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/30112026_Notification_Ex-servicemen-reservation_Advt323.pdf",
+          "label": "Corrigendum (27 Nov 2026)"
+        }
+      ],
+      "officialLink": "https://dunt.uod.ac.in/index.php/site/login",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-10-19",
+          "dateText": "19 October 2026"
+        },
+        {
+          "label": "Application Last Date",
+          "date": "2026-11-30",
+          "dateText": "30 November 2026"
+        },
+        {
+          "label": "Last Date for Online Application (Extended)",
+          "date": "2026-11-30",
+          "dateText": "30 November 2026"
         }
       ]
     },

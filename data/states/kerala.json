@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:39:30.035Z",
-  "total": 5,
+  "generatedAt": "2026-12-01T19:21:40.192Z",
+  "total": 7,
   "jobs": [
     {
       "id": "competitor-freejobalert-59b46f5651bf2564",
@@ -98,6 +98,55 @@
           "label": "Cut-off date for age and experience",
           "date": "2026-11-01",
           "dateText": "1 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-bdf55b8c5f917ca9",
+      "type": "job",
+      "title": "Kerala University Recruitment 2026 – Apply Online for 5 Centre Co-ordinator, Vertical Expert Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Kerala",
+      "link": "https://www.recruit.keralauniversity.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kerala-university-recruitment-2026-centre-co-ordinator-vertical-expert-3085942",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-30",
+      "publishedDate": "2026-11-30",
+      "organization": "University of Kerala",
+      "lastDate": "2026-12-14",
+      "vacancies": "5",
+      "ageLimit": "Up to 60 years as on the date of Notification",
+      "applicationFee": "No application fee is payable",
+      "notificationLink": "https://keralauniversity.ac.in/pdfs/jobNoti/NotetoPRO1796032207.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.recruit.keralauniversity.ac.in",
+          "label": "Apply Online – Kerala University Recruitment Portal"
+        },
+        {
+          "url": "https://keralauniversity.ac.in/pdfs/jobNoti/NotetoPRO1796032207.pdf",
+          "label": "Official Notification PDF (19703/Ad F I/2026/UOK)"
+        }
+      ],
+      "officialLink": "https://www.recruit.keralauniversity.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-14",
+          "dateText": "14.12.2026 (online)"
+        },
+        {
+          "label": "Date of Notification",
+          "date": "2026-11-27",
+          "dateText": "27.11.2026"
+        },
+        {
+          "label": "Last date for online application",
+          "date": "2026-12-14",
+          "dateText": "14.12.2026"
         }
       ]
     },
@@ -221,6 +270,60 @@
           "label": "Walk-in Date",
           "date": "2026-12-05",
           "dateText": "05.12.2026 (Saturday)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c481dbd3aa1c3c9e",
+      "type": "job",
+      "title": "Kerala High Court Assistant Recruitment 2026 – Apply Online for 59 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Judiciary",
+      "state": "Kerala",
+      "link": "https://hckrecruitment.keralacourts.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kerala-high-court-assistant-recruitment-2026-3085938",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-30",
+      "publishedDate": "2026-11-30",
+      "organization": "Kerala High Court Assistant",
+      "vacancies": "59",
+      "ageLimit": "Born between 02/01/1986 and 01/01/2008 (both days inclusive), with category-wise relaxation",
+      "eligibility": "Bachelors degree with at least 50% marks (no marks stipulation for SC/ST), OR Master's Degree OR Law Degree, recognised by Universities in Kerala",
+      "applicationFee": "₹600/-; SC/ST and unemployed differently abled candidates with benchmark disabilities exempted",
+      "notificationLink": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDEz",
+      "officialLinks": [
+        {
+          "url": "https://hckrecruitment.keralacourts.in",
+          "label": "Kerala High Court Assistant Apply Online"
+        },
+        {
+          "url": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/viewFile?token=NDEz",
+          "label": "Kerala High Court Assistant Notification PDF (Rec No. 16/2026)"
+        }
+      ],
+      "officialLink": "https://hckrecruitment.keralacourts.in",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-11-30",
+          "dateText": "30.11.2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2026-12-04",
+          "dateText": "04.12.2026 to 26.12.2026"
+        },
+        {
+          "label": "Date of notification",
+          "date": "2026-11-30",
+          "dateText": "30.11.2026"
+        },
+        {
+          "label": "Last date for remittance of application fee through offline mode",
+          "date": "2027-01-06",
+          "dateText": "06.01.2027"
         }
       ]
     }
