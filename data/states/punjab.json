@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:21:40.192Z",
+  "generatedAt": "2026-12-03T00:33:07.676Z",
   "total": 32,
   "jobs": [
     {
@@ -92,19 +92,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly9wcHNjLmdvdi5pbi9pbmRleC5hc3B4P3BhZ2U9Mjc4OCZ0YWJpZD0xMCZ0YWJsaW5raWQ9NjgyNw",
-      "type": "job",
-      "title": "Notification regarding the 04 posts of Senior Assistant in the office of punjab public service commission patiala on transfer basis uploaded on 04-08-2026",
-      "source": "PPSC",
-      "category": "State PSC",
-      "state": "Punjab",
-      "link": "https://ppsc.gov.in/index.aspx?page=2788&tabid=10&tablinkid=6827",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": "2026-08-04"
     },
     {
       "id": "aHR0cHM6Ly9wcHNjLmdvdi5pbi9pbmRleC5hc3B4P3BhZ2U9Mjc2MSZ0YWJpZD0xMCZ0YWJsaW5raWQ9NjgwMA",
@@ -445,6 +432,58 @@
           "label": "Walk-in Interview",
           "date": "2026-12-10",
           "dateText": "10 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-79243df5197c67f8",
+      "type": "job",
+      "title": "Punjab & Sind Bank SO Online Form 2026 (171 Vacancy)",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Banking",
+      "state": "Punjab",
+      "link": "https://ibpsreg.ibps.in/psbltoct26/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
+      "discoveredVia": "https://www.freejobalert.com/government-jobs/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-01",
+      "organization": "Punjab & Sind Bank (PSB), New Delhi, Delhi",
+      "publishedDate": "2026-12-01",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Post-wise degrees or professional qualifications (B.E./B.Tech, MCA, M.Sc, graduation with finance or other specialisation, CA/CMA/CFA, ACS/FCS), mostly with minimum 60% marks (55% for SC/ST/OBC (NCL)/PwBD), plus mandatory certification for some posts and 2 to 8 years of post-qualification experience.",
+      "applicationFee": "15 December 2026",
+      "notificationLink": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+      "officialLinks": [
+        {
+          "url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/psbltoct26/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://punjabandsind.bank.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://ibpsreg.ibps.in/psbltoct26/",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-01",
+          "dateText": "1 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Cut-off date for age",
+          "date": "2026-12-01",
+          "dateText": "1 December 2026"
         }
       ]
     }
