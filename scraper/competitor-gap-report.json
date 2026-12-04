@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-03T00:33:13.071Z",
+  "generatedAt": "2026-12-04T03:14:09.411Z",
   "durationSeconds": 5,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 1697,
-    "jobs": 773,
-    "admitCards": 248,
-    "results": 676,
+    "total": 1767,
+    "jobs": 832,
+    "admitCards": 252,
+    "results": 683,
     "jobsMissingPublicationDate": 145,
-    "jobsMissingClosingDate": 489,
+    "jobsMissingClosingDate": 518,
     "jobsMissingOrganization": 170,
-    "jobsMissingVacancies": 358,
-    "jobsMissingEligibility": 458,
-    "jobsMissingApplicationFee": 577,
+    "jobsMissingVacancies": 374,
+    "jobsMissingEligibility": 486,
+    "jobsMissingApplicationFee": 614,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
     "resultsMissingPublishedDate": 81,
-    "resultsMissingResultDate": 350
+    "resultsMissingResultDate": 351
   },
   "after": {
-    "total": 1771,
-    "jobs": 835,
-    "admitCards": 252,
-    "results": 684,
+    "total": 1851,
+    "jobs": 895,
+    "admitCards": 256,
+    "results": 700,
     "jobsMissingPublicationDate": 143,
-    "jobsMissingClosingDate": 517,
+    "jobsMissingClosingDate": 548,
     "jobsMissingOrganization": 168,
-    "jobsMissingVacancies": 374,
-    "jobsMissingEligibility": 487,
-    "jobsMissingApplicationFee": 616,
-    "jobsMissingOfficialLink": 1,
+    "jobsMissingVacancies": 384,
+    "jobsMissingEligibility": 513,
+    "jobsMissingApplicationFee": 656,
+    "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
     "resultsMissingPublishedDate": 81,
-    "resultsMissingResultDate": 352
+    "resultsMissingResultDate": 359
   },
   "imported": {
-    "job": 67,
+    "job": 66,
     "admit-card": 4,
-    "result": 8
+    "result": 17
   },
-  "matchedExisting": 41,
-  "filledItems": 16,
+  "matchedExisting": 29,
+  "filledItems": 8,
   "removedStale": 0,
-  "removedUncertain": 3,
+  "removedUncertain": 1,
   "skippedClosed": 0,
   "removedNavigation": 2,
   "removalLog": [
@@ -65,25 +65,13 @@
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "WCL Clerk, Jr DEO & More Online Form 2026 (514 Vacancy)"
-    },
-    {
-      "reason": "stale competitor job without dates",
-      "type": "job",
-      "publisher": "FreeJobAlert",
-      "title": "RECPDCL Senior Consultant (Renewable Energy) Recruitment 2026 (1 Vacancy)"
-    },
-    {
-      "reason": "stale competitor job without dates",
-      "type": "job",
-      "publisher": "FreeJobAlert",
-      "title": "RECPDCL Various Posts Online Form 2026"
+      "title": "CRPF Various Posts Walkin Form 2026 (19 Vacancy)"
     }
   ],
   "detailPages": {
-    "targets": 109,
-    "fetched": 108,
-    "cacheHits": 1
+    "targets": 106,
+    "fetched": 106,
+    "cacheHits": 0
   },
   "remainingGaps": {
     "jobsMissingDate": [
@@ -153,7 +141,6 @@
       "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026"
     ],
     "jobsMissingVacancies": [
-      "NIT Kurukshetra Research Fellow Recruitment 2026 – Apply Online",
       "IIT Hyderabad Research Associate I Recruitment 2026 – Apply Online",
       "Coimbatore Institute of Technology Assistant Professor Recruitment 2026 – Apply Online",
       "KVASU Recruitment 2026 – Apply Online for 3 Executive Engineer, Safety Quality Engineer and More Posts",
@@ -172,11 +159,10 @@
       "VJTI Recruitment 2026 – Apply Online for 9 Hall Manager, Resident Matron Posts",
       "VJTI Recruitment 2026 – Apply Online for 5 Head Chef, Mess Manager and More Posts",
       "VISL CMD Kerala Recruitment 2026 – Apply Online for 5 Accounts Clerk, Assistant Manager and More Posts",
-      "MPKV Recruitment 2026 – Apply Offline for 3 Skilled Helper, Electrician Posts"
+      "MPKV Recruitment 2026 – Apply Offline for 3 Skilled Helper, Electrician Posts",
+      "MZU Director (DIA-CoE) Recruitment 2026 – Apply Online"
     ],
-    "jobsMissingOfficialLink": [
-      "Allahabad University Exam Schedule 2026-27 Out - Check PG Date Sheet Online @ allduniv.ac.in"
-    ]
+    "jobsMissingOfficialLink": []
   },
   "errors": [
     {

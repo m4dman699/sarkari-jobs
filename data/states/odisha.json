@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:33:07.676Z",
-  "total": 1,
+  "generatedAt": "2026-12-04T03:14:03.882Z",
+  "total": 2,
   "jobs": [
     {
       "id": "competitor-freejobalert-7513e78003c94f18",
@@ -60,6 +60,37 @@
           "dateText": "21 February 2027"
         }
       ]
+    },
+    {
+      "id": "competitor-freejobalert-9b23bcdff3c334e4",
+      "type": "job",
+      "title": "DMET Odisha Assistant Professor Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "Odisha",
+      "link": "https://www.dmet.odisha.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/dmet-odisha-assistant-professor-recruitment-2026-3087043",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "organization": "DMET Odisha Assistant Professor",
+      "vacancies": "1",
+      "ageLimit": "Less than 69 years at the time of application",
+      "applicationFee": "Rs. 500/-, non-refundable",
+      "notificationLink": "https://dmet.odisha.gov.in/storage/administrativenotice/1796223181_recruitment-for-filling-up-of-vacant-posts-of-assistant-professor-in-super-speciality-departments-in-the-gmchs-of-the-state-vide-no27945-dtd-02122026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://dmet.odisha.gov.in/storage/administrativenotice/1796223181_recruitment-for-filling-up-of-vacant-posts-of-assistant-professor-in-super-speciality-departments-in-the-gmchs-of-the-state-vide-no27945-dtd-02122026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.dmet.odisha.gov.in",
+          "label": "DMET Odisha Official Website"
+        }
+      ],
+      "officialLink": "https://www.dmet.odisha.gov.in"
     }
   ]
 }
