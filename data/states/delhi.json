@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T03:14:03.882Z",
-  "total": 16,
+  "generatedAt": "2026-12-05T10:45:07.127Z",
+  "total": 17,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -36,19 +36,6 @@
       "category": "Judiciary",
       "state": "Delhi",
       "link": "https://delhihighcourt.nic.in/files/2026-11/announcements/vacancy_circular_cestat_02.11.2026.pdf",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMS9hbm5vdW5jZW1lbnRzL2xhd19jbGVyay5wZGY",
-      "type": "job",
-      "title": "Notice regarding Engagement of Law Clerk-cum-Research Assistant(on short-term contractual basis) in Delhi State Legal Services Authority. (3.19 MB)",
-      "source": "Delhi High Court",
-      "category": "Banking",
-      "state": "Delhi",
-      "link": "https://delhihighcourt.nic.in/files/2026-11/announcements/law_clerk.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -468,6 +455,54 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-9aa6f44d6c134b40",
+      "type": "job",
+      "title": "NIT Delhi Junior Research Fellow (Applied Sciences) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "https://nitdelhi.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-delhi-junior-research-fellow-jrf-recruitment-2026-3087456",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-04",
+      "publishedDate": "2026-12-04",
+      "organization": "National Institute of Technology Delhi",
+      "lastDate": "2026-12-16",
+      "vacancies": "1",
+      "ageLimit": "32 years",
+      "notificationLink": "https://media.nitdelhi.ac.in/uploads/announcements/Recruitment/adv@nitdelhi7642f82d-caa3-4f78-9f5c-a3cbf6d2e524.pdf",
+      "officialLinks": [
+        {
+          "url": "https://media.nitdelhi.ac.in/uploads/announcements/Recruitment/adv@nitdelhi7642f82d-caa3-4f78-9f5c-a3cbf6d2e524.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://nitdelhi.ac.in/",
+          "label": "NIT Delhi Official Website"
+        }
+      ],
+      "officialLink": "https://nitdelhi.ac.in/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-16",
+          "dateText": "16 December 2026"
+        },
+        {
+          "label": "Date of the notice (Extension of Date)",
+          "date": "2026-11-06",
+          "dateText": "06-11-2026"
+        },
+        {
+          "label": "Last date to apply by email",
+          "date": "2026-12-16",
+          "dateText": "16-12-2026"
+        }
+      ]
+    },
+    {
       "id": "competitor-freejobalert-ba34245fd300de81",
       "type": "job",
       "title": "Delhi Nursery Admission 2027-28 - Direct Link to Apply Online @ edudel.nic.in",
@@ -577,6 +612,52 @@
           "label": "Online Registration Last Date",
           "date": "2026-12-06",
           "dateText": "6 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e2f0af077c3c23ab",
+      "type": "job",
+      "title": "Delhi Labour Department Recruitment 2026 – Apply for 08 Joint Labour Commissioner Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "https://labour.delhi.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/delhi-labour-department-joint-labour-commissioner-recruitment-2026-3087304",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-04",
+      "publishedDate": "2026-12-03",
+      "organization": "Labour Department, Government of NCT of Delhi",
+      "eligibility": "Requirement",
+      "notificationLink": "https://labour.delhi.gov.in/sites/default/files/Labour/important-news/circular_jlc_application.pdf",
+      "officialLinks": [
+        {
+          "url": "https://labour.delhi.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://labour.delhi.gov.in/sites/default/files/Labour/important-news/circular_jlc_application.pdf",
+          "label": "Official Notification PDF Includes prescribed application form"
+        }
+      ],
+      "officialLink": "https://labour.delhi.gov.in/",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-01",
+          "dateText": "1 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Applications",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026 (Thursday)"
+        },
+        {
+          "label": "Age Limit Calculation Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
         }
       ]
     }
