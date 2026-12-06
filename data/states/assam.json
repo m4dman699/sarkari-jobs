@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T10:45:07.127Z",
-  "total": 10,
+  "generatedAt": "2026-12-06T10:26:15.828Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-69f5d7e00b3d0cfe",
@@ -235,6 +235,45 @@
           "label": "Last exam date",
           "date": "2026-12-23",
           "dateText": "23/12/2026 (1st Semester, Wednesday)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-6acea58fa80ca1a8",
+      "type": "job",
+      "title": "SMHA Assam Member Recruitment 2026 – Apply Online for 12 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Assam",
+      "link": "https://smha.assam.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/smha-assam-member-recruitment-2026-apply-online-for-12-posts-3087982",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-05",
+      "publishedDate": "2026-12-05",
+      "organization": "State Mental Health Authority, Assam",
+      "vacancies": "12",
+      "ageLimit": "Maximum 67 years as on January 1, 2027",
+      "eligibility": "Head of any of the Mental Hospitals in the State or Head of Department of Psychiatry at any Government Medical College",
+      "applicationFee": "or an amount of pay. About SMHA Assam The State Mental Health Authority, Assam is the authority to be constituted under the Mental Healthcare Act, 2017. Its Chief Executive Officer's office is at 1st Floor, ICMR Building, Khagen Mahanta Path, Hengrabari, Guwahati-781036. The notice describes these positions as members",
+      "notificationLink": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job229-doc-1.pdf",
+      "officialLinks": [
+        {
+          "url": "https://smha.assam.gov.in",
+          "label": "Application Form (online)"
+        },
+        {
+          "url": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job229-doc-1.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://smha.assam.gov.in",
+      "milestones": [
+        {
+          "label": "Date of the advertisement",
+          "date": "2026-11-07",
+          "dateText": "07-11-2026"
         }
       ]
     }

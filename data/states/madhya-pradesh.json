@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T10:45:07.127Z",
-  "total": 4,
+  "generatedAt": "2026-12-06T10:26:15.828Z",
+  "total": 5,
   "jobs": [
     {
       "id": "competitor-sarkariresult-4e6301db40cf9d1b",
@@ -100,6 +100,44 @@
       "lastDate": null,
       "examDate": "2026-04-10",
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-f77931692a2645eb",
+      "type": "job",
+      "title": "MPESB Exam Calendar 2027 Released - Check Tentative Schedule at esb.mp.gov.in",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://esb.mp.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mpesb-exam-calendar-2027-3087941",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-05",
+      "publishedDate": "2026-12-05",
+      "organization": "Madhya Pradesh Employees Selection Board (MPESB)",
+      "vacancies": "27,943",
+      "eligibility": "6,000 April 2027",
+      "applicationFee": "Individual Recruitment Notification",
+      "officialLinks": [
+        {
+          "url": "https://esb.mp.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://esb.mp.gov.in/",
+      "milestones": [
+        {
+          "label": "Secondary Teacher Eligibility cum Selection Examination",
+          "date": "2027-04-00",
+          "dateText": "6,000 April 2027"
+        },
+        {
+          "label": "Primary Teacher Eligibility cum Selection Examination",
+          "date": "2027-04-00",
+          "dateText": "8,000 April 2027"
+        }
+      ]
     }
   ]
 }

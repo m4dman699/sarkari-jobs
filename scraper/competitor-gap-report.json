@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-05T10:45:11.799Z",
+  "generatedAt": "2026-12-06T10:26:20.157Z",
   "durationSeconds": 4,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 1844,
-    "jobs": 890,
-    "admitCards": 256,
-    "results": 698,
+    "total": 1903,
+    "jobs": 940,
+    "admitCards": 258,
+    "results": 705,
     "jobsMissingPublicationDate": 145,
-    "jobsMissingClosingDate": 549,
+    "jobsMissingClosingDate": 581,
     "jobsMissingOrganization": 169,
-    "jobsMissingVacancies": 385,
-    "jobsMissingEligibility": 508,
-    "jobsMissingApplicationFee": 652,
+    "jobsMissingVacancies": 402,
+    "jobsMissingEligibility": 536,
+    "jobsMissingApplicationFee": 681,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
-    "resultsMissingPublishedDate": 81,
+    "resultsMissingPublishedDate": 78,
     "resultsMissingResultDate": 357
   },
   "after": {
-    "total": 1921,
-    "jobs": 954,
-    "admitCards": 258,
-    "results": 709,
+    "total": 1953,
+    "jobs": 972,
+    "admitCards": 261,
+    "results": 720,
     "jobsMissingPublicationDate": 143,
-    "jobsMissingClosingDate": 579,
+    "jobsMissingClosingDate": 599,
     "jobsMissingOrganization": 167,
-    "jobsMissingVacancies": 403,
-    "jobsMissingEligibility": 540,
-    "jobsMissingApplicationFee": 689,
+    "jobsMissingVacancies": 413,
+    "jobsMissingEligibility": 544,
+    "jobsMissingApplicationFee": 704,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 23,
-    "resultsMissingPublishedDate": 81,
-    "resultsMissingResultDate": 361
+    "resultsMissingPublishedDate": 78,
+    "resultsMissingResultDate": 367
   },
   "imported": {
-    "job": 67,
-    "admit-card": 2,
-    "result": 11
+    "job": 35,
+    "admit-card": 3,
+    "result": 15
   },
-  "matchedExisting": 29,
-  "filledItems": 10,
+  "matchedExisting": 69,
+  "filledItems": 13,
   "removedStale": 0,
   "removedUncertain": 1,
   "skippedClosed": 0,
@@ -65,12 +65,12 @@
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "RITES Various Posts Online Form 2026 (8 Vacancy)"
+      "title": "SSC JE Telecom City Intimation Slip 2026"
     }
   ],
   "detailPages": {
-    "targets": 94,
-    "fetched": 94,
+    "targets": 89,
+    "fetched": 89,
     "cacheHits": 0
   },
   "remainingGaps": {
@@ -85,16 +85,16 @@
       "DEPARTMENTAL EXAMINATIONS - DECEMBER 2026 (Notification)",
       "COMBINED TECHNICAL SERVICES EXAMINATION (DIPLOMA / ITI LEVEL) (Counselling)(NOTIFICATION NO. 10/2025)",
       "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
+      "OTR OTR service is currently closed. Please apply during the notified period. Open",
+      "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
+      "Vacancy Advertised",
+      "Recruitment Comp. Operator",
       "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)",
       "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026",
       "Recruitment of Jharkhand Combined Civil Services Examination (Backlog)-2025 Advt.No.-05/2026",
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
-      "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026",
-      "Recruitment of Drug Inspector Advt.No.-12/2025",
-      "Recruitment of Assistant Director/Senior Scientific Officer (Regular), Advt. No. 11/2025",
-      "Recruitment of Assistant Director/Senior Scientific Officer (Backlog), Advt. No. 10/2025"
+      "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026"
     ],
     "jobsMissingClosingDate": [
       "Notifications & Practice Directions",
@@ -108,15 +108,15 @@
       "DEPARTMENTAL EXAMINATIONS - DECEMBER 2026 (Notification)",
       "COMBINED TECHNICAL SERVICES EXAMINATION (DIPLOMA / ITI LEVEL) (Counselling)(NOTIFICATION NO. 10/2025)",
       "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
+      "Rescheduling of the written examination for recruitment of Assistant Engineer/ Manager (Civil/ Electrical). Updated: 02/11/2026",
+      "Notification Regarding examination schedule for direct recruitment of Assistant Engineer/ Manager Updated: 08/10/2026",
+      "Notification Regarding Rescheduling of the Recruitment Examination for the Posts of Under Secretary (Law) and Legal Officer in the Law & Legislative Affairs Department, Government ",
+      "OTR OTR service is currently closed. Please apply during the notified period. Open",
+      "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
+      "Vacancy Advertised",
+      "Recruitment Comp. Operator",
       "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)",
-      "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination (Backlog)-2025 Advt.No.-05/2026",
-      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
-      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
-      "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026",
-      "Recruitment of Drug Inspector Advt.No.-12/2025",
-      "Recruitment of Assistant Director/Senior Scientific Officer (Regular), Advt. No. 11/2025"
+      "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026"
     ],
     "jobsMissingOrganization": [
       "PONSHE - Application for Engagement of retired Government Officials as Consultant in the Office of Pondicherry Society for Higher Education (PONSHE)",
@@ -131,19 +131,16 @@
       "DEPARTMENTAL EXAMINATIONS - DECEMBER 2026 (Notification)",
       "COMBINED TECHNICAL SERVICES EXAMINATION (DIPLOMA / ITI LEVEL) (Counselling)(NOTIFICATION NO. 10/2025)",
       "COMBINED CIVIL SERVICES EXAMINATION - IV (GROUP IV SERVICES) (Notification)",
-      "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)",
-      "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination (Backlog)-2025 Advt.No.-05/2026",
-      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
-      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
-      "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026",
-      "Recruitment of Drug Inspector Advt.No.-12/2025"
+      "Rescheduling of the written examination for recruitment of Assistant Engineer/ Manager (Civil/ Electrical). Updated: 02/11/2026",
+      "Notification Regarding examination schedule for direct recruitment of Assistant Engineer/ Manager Updated: 08/10/2026",
+      "Notification Regarding Rescheduling of the Recruitment Examination for the Posts of Under Secretary (Law) and Legal Officer in the Law & Legislative Affairs Department, Government ",
+      "OTR OTR service is currently closed. Please apply during the notified period. Open",
+      "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
+      "Vacancy Advertised",
+      "Recruitment Comp. Operator",
+      "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)"
     ],
     "jobsMissingVacancies": [
-      "IIT Hyderabad Research Associate I Recruitment 2026 – Apply Online",
-      "Coimbatore Institute of Technology Assistant Professor Recruitment 2026 – Apply Online",
-      "KVASU Recruitment 2026 – Apply Online for 3 Executive Engineer, Safety Quality Engineer and More Posts",
       "NARDES GNFC Trainer Recruitment 2026 – Apply Online",
       "SJU Recruitment 2026 – Apply Online for 2 Admission Office Intern, Human Resources Intern Posts",
       "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts",
@@ -160,7 +157,10 @@
       "VJTI Recruitment 2026 – Apply Online for 9 Hall Manager, Resident Matron Posts",
       "VJTI Recruitment 2026 – Apply Online for 5 Head Chef, Mess Manager and More Posts",
       "VISL CMD Kerala Recruitment 2026 – Apply Online for 5 Accounts Clerk, Assistant Manager and More Posts",
-      "IISER Bhopal Research Associate I Recruitment 2026 – Apply Online"
+      "IISER Bhopal Research Associate I Recruitment 2026 – Apply Online",
+      "MPKV Recruitment 2026 – Apply Offline for 3 Skilled Helper, Electrician Posts",
+      "MZU Director (DIA-CoE) Recruitment 2026 – Apply Online",
+      "RHFL Technical Manager Recruitment 2026 – Apply Online"
     ],
     "jobsMissingOfficialLink": []
   },
