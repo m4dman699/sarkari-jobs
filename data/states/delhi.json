@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
-  "total": 19,
+  "generatedAt": "2026-12-07T11:37:07.089Z",
+  "total": 20,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -732,6 +732,65 @@
           "label": "Age Limit Calculation Date",
           "date": "2026-12-31",
           "dateText": "31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9afeb313f5346649",
+      "type": "job",
+      "title": "DSSSB Driver Skill Test Date 2026 Out - Check Driving Skill Test Schedule PDF (Post Code 813/24)",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Defence",
+      "state": "Delhi",
+      "link": "https://dsssb.delhi.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/dsssb-driver-driver-staff-car-driver-driver-skill-test-date-2026-3088092",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-06",
+      "publishedDate": "2026-12-05",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "officialLinks": [
+        {
+          "url": "https://dsssb.delhi.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_exam.pdf",
+          "label": "DSSSB Driver Skill Test Schedule PDF"
+        }
+      ],
+      "officialLink": "https://dsssb.delhi.gov.in",
+      "milestones": [
+        {
+          "label": "Skill Test Dates",
+          "date": "2026-12-22",
+          "dateText": "22.12.2026 to 04.01.2027"
+        },
+        {
+          "label": "E-Admit Card",
+          "date": "2026-12-15",
+          "dateText": "From 15.12.2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-04",
+          "dateText": "04-12-2026"
+        },
+        {
+          "label": "E-Admit Card Download",
+          "date": "2026-12-15",
+          "dateText": "From 15.12.2026"
+        },
+        {
+          "label": "Admit Card Help at Board Office (in person)",
+          "date": "2026-12-17",
+          "dateText": "17.12.2026 & 18.12.2026 (11:00 AM to 03:00 PM)"
+        },
+        {
+          "label": "Admit Card Help by E-mail",
+          "date": "2026-12-18",
+          "dateText": "Up to 18.12.2026 (01:00 PM)"
         }
       ]
     }

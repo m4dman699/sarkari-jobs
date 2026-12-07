@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
-  "total": 15,
+  "generatedAt": "2026-12-07T11:37:07.089Z",
+  "total": 16,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9ncHNjLmd1amFyYXQuZ292LmluL25ld3NldmVudGRldGFpbD9OZXdzSUQ9MjkwNTU",
@@ -246,6 +246,58 @@
           "label": "Notification Date",
           "date": "2026-06-16",
           "dateText": "16 June 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-42fbdae178521c16",
+      "type": "job",
+      "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Gujarat",
+      "link": "https://gpsc-ojas.gujarat.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gpsc-superintending-engineer-construction-class-1-recruitment-2026-3088124",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-06",
+      "publishedDate": "2026-12-05",
+      "organization": "Gujarat Public Service Commission (GPSC)",
+      "openDate": "2026-12-06",
+      "ageLimit": "Age is counted as on the last date of online application; the limit is not printed in this notice",
+      "eligibility": "BE/B.Tech (Civil) with 5 years' experience (in brief; the full qualification and experience are in the detailed advertisement on the GPSC website)",
+      "notificationLink": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/NA-05122026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/NA-05122026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://gpsc-ojas.gujarat.gov.in",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://gpsc.gujarat.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://gpsc-ojas.gujarat.gov.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-06",
+          "dateText": "6 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
-  "total": 1,
+  "generatedAt": "2026-12-07T11:37:07.089Z",
+  "total": 2,
   "jobs": [
     {
       "id": "competitor-freejobalert-fa5aff0d9664cd0b",
@@ -39,6 +39,61 @@
           "label": "Last Date to Apply",
           "date": "2026-12-08",
           "dateText": "08 December 2026, 5:00 PM"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-3e0029ccab6b51ca",
+      "type": "job",
+      "title": "Sikkim PSC Assistant Engineer Recruitment 2027 – Apply Online for 7 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Sikkim",
+      "link": "http://spsc.sikkim.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/spsc-assistant-engineer-agriculture-recruitment-2027-3088063",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-06",
+      "publishedDate": "2026-12-05",
+      "organization": "Sikkim PSC Assistant Engineer",
+      "lastDate": "2027-01-31",
+      "vacancies": "07",
+      "ageLimit": "21 to 40 years as on 31/01/2027",
+      "eligibility": "B.E. or B.Tech (Agricultural Engineering) from a recognized University",
+      "applicationFee": "Rs 500/-",
+      "officialLinks": [
+        {
+          "url": "http://spsc.sikkim.gov.in/",
+          "label": "Apply Online for SPSC Assistant Engineer (Agriculture)"
+        }
+      ],
+      "officialLink": "http://spsc.sikkim.gov.in/",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-05",
+          "dateText": "05/12/2026"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-31",
+          "dateText": "31/01/2027"
+        },
+        {
+          "label": "Advertisement date",
+          "date": "2026-12-05",
+          "dateText": "05/12/2026"
+        },
+        {
+          "label": "Last date for submission of applications",
+          "date": "2027-01-31",
+          "dateText": "31/01/2027"
+        },
+        {
+          "label": "Cut-off date for eligibility and age",
+          "date": "2027-01-31",
+          "dateText": "31/01/2027"
         }
       ]
     }

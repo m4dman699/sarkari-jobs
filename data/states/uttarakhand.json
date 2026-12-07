@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
-  "total": 2,
+  "generatedAt": "2026-12-07T11:37:07.089Z",
+  "total": 3,
   "jobs": [
     {
       "id": "competitor-freejobalert-60834b1b1e8d8e22",
@@ -106,6 +106,70 @@
           "label": "December 2026 UKSSSC Exam Date",
           "date": "2027-04-04",
           "dateText": "04/04/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-dcd9e4d21fb9585d",
+      "type": "job",
+      "title": "Uttarakhand Board 10th, 12th Practical Exam Schedule 2027 Out - Check Exam Schedule",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Uttarakhand",
+      "link": "https://ubse.uk.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/uttarakhand-board-10th-and-12th-practical-exam-schedule-2027-3088049",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-06",
+      "publishedDate": "2026-12-05",
+      "organization": "Uttarakhand Board 10th, 12th Practical",
+      "officialLinks": [
+        {
+          "url": "https://ubse.uk.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s32dbf21633f03afcf882eaf10e4b5caca/uploads/2026/12/202612042133928979.pdf",
+          "label": "Uttarakhand Board Practical Exam 2027 Official Notice"
+        }
+      ],
+      "officialLink": "https://ubse.uk.gov.in/",
+      "milestones": [
+        {
+          "label": "Official Circular Date",
+          "date": "2026-11-27",
+          "dateText": "November 27, 2026"
+        },
+        {
+          "label": "Practical Exam Start Date",
+          "date": "2027-01-16",
+          "dateText": "January 16, 2027"
+        },
+        {
+          "label": "Practical Exam Last Date",
+          "date": "2027-02-10",
+          "dateText": "February 10, 2027"
+        },
+        {
+          "label": "Official Practical Exam Circular Issued",
+          "date": "2026-11-27",
+          "dateText": "November 27, 2026"
+        },
+        {
+          "label": "Class 10 Practical Examination Starts",
+          "date": "2027-01-16",
+          "dateText": "January 16, 2027"
+        },
+        {
+          "label": "Class 12 Practical Examination Starts",
+          "date": "2027-01-16",
+          "dateText": "January 16, 2027"
+        },
+        {
+          "label": "Class 10 and 12 Practical Examination Ends",
+          "date": "2027-02-10",
+          "dateText": "February 10, 2027"
         }
       ]
     }

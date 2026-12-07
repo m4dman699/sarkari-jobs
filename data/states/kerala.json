@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
+  "generatedAt": "2026-12-07T11:37:07.089Z",
   "total": 10,
   "jobs": [
     {
@@ -315,6 +315,14 @@
         {
           "url": "https://keralauniversity.ac.in",
           "label": "University of Kerala Official Website"
+        },
+        {
+          "url": "https://bangaloreuniversity.karnataka.gov.in/uploads/media_to_upload1796473028.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://bangaloreuniversity.karnataka.gov.in/",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://keralauniversity.ac.in",
@@ -324,7 +332,8 @@
           "date": "2026-12-07",
           "dateText": "07.12.2026"
         }
-      ]
+      ],
+      "eligibility": "MCA/M.Sc (Computer Science)/M.Tech (Computer Science) graduates with NET/SLET/PhD qualifications, belonging to the 2A category"
     },
     {
       "id": "competitor-freejobalert-ca98dc41fec7990a",

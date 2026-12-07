@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T10:26:15.828Z",
-  "total": 5,
+  "generatedAt": "2026-12-07T11:37:07.089Z",
+  "total": 6,
   "jobs": [
     {
       "id": "competitor-freejobalert-5a06031861df16c5",
@@ -250,6 +250,79 @@
           "label": "Last date for fee payment",
           "date": "2026-12-25",
           "dateText": "25 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-675b7cddd2ea6627",
+      "type": "job",
+      "title": "Karnataka PG AYUSH Round 2 Provisional Allotment 2026 Out - Check Final List PDF",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Karnataka",
+      "link": "https://cetonline.karnataka.gov.in/kea/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/karnataka-pg-ayush-round-2-provisional-allotment-2026-3088052",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-06",
+      "publishedDate": "2026-12-05",
+      "organization": "Karnataka PG AYUSH Round 2 Provisional Allotment 2026 Out - Check Final List PDF",
+      "officialLinks": [
+        {
+          "url": "https://cetonline.karnataka.gov.in/kea/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/pgayush2026/PGNEET_AYUSH_ALLOT_2026_R2_prov_04122026kannada.pdf",
+          "label": "Karnataka PG AYUSH Round 2 Provisional Allotment 2026"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/pgayush2026/PGNEET_AYUSH_ALLOT_2026_R2_FINAL_05122026kannada.pdf",
+          "label": "Karnataka PG AYUSH Round 2 Final Allotment 2026"
+        }
+      ],
+      "officialLink": "https://cetonline.karnataka.gov.in/kea/",
+      "milestones": [
+        {
+          "label": "Provisional Allotment Date",
+          "date": "2026-12-04",
+          "dateText": "December 4, 2026"
+        },
+        {
+          "label": "Final Allotment Date",
+          "date": "2026-12-05",
+          "dateText": "December 5, 2026"
+        },
+        {
+          "label": "College Admission Last Date",
+          "date": "2026-12-09",
+          "dateText": "December 9, 2026"
+        },
+        {
+          "label": "Round 2 Provisional Allotment Released",
+          "date": "2026-12-04",
+          "dateText": "December 4, 2026"
+        },
+        {
+          "label": "Round 2 Final Seat Allotment Released",
+          "date": "2026-12-05",
+          "dateText": "December 5, 2026"
+        },
+        {
+          "label": "Last Date to Complete Admission at Allotted College",
+          "date": "2026-12-09",
+          "dateText": "December 9, 2026"
+        },
+        {
+          "label": "Released December 4, 2026",
+          "date": "2026-12-05",
+          "dateText": "Released December 5, 2026"
+        },
+        {
+          "label": "Objection Last Date",
+          "date": "2026-12-05",
+          "dateText": "December 5, 2026"
         }
       ]
     }

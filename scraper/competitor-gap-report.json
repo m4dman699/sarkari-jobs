@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-06T10:26:20.157Z",
-  "durationSeconds": 4,
+  "generatedAt": "2026-12-07T11:37:12.915Z",
+  "durationSeconds": 5,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 1903,
-    "jobs": 940,
+    "total": 1942,
+    "jobs": 966,
     "admitCards": 258,
-    "results": 705,
+    "results": 718,
     "jobsMissingPublicationDate": 145,
-    "jobsMissingClosingDate": 581,
+    "jobsMissingClosingDate": 601,
     "jobsMissingOrganization": 169,
-    "jobsMissingVacancies": 402,
-    "jobsMissingEligibility": 536,
-    "jobsMissingApplicationFee": 681,
+    "jobsMissingVacancies": 413,
+    "jobsMissingEligibility": 543,
+    "jobsMissingApplicationFee": 700,
     "jobsMissingOfficialLink": 0,
-    "admitCardsMissingPublishedDate": 23,
-    "resultsMissingPublishedDate": 78,
-    "resultsMissingResultDate": 357
+    "admitCardsMissingPublishedDate": 20,
+    "resultsMissingPublishedDate": 76,
+    "resultsMissingResultDate": 365
   },
   "after": {
-    "total": 1953,
-    "jobs": 972,
-    "admitCards": 261,
-    "results": 720,
+    "total": 2014,
+    "jobs": 1014,
+    "admitCards": 264,
+    "results": 736,
     "jobsMissingPublicationDate": 143,
-    "jobsMissingClosingDate": 599,
+    "jobsMissingClosingDate": 626,
     "jobsMissingOrganization": 167,
-    "jobsMissingVacancies": 413,
-    "jobsMissingEligibility": 544,
-    "jobsMissingApplicationFee": 704,
+    "jobsMissingVacancies": 424,
+    "jobsMissingEligibility": 565,
+    "jobsMissingApplicationFee": 728,
     "jobsMissingOfficialLink": 0,
-    "admitCardsMissingPublishedDate": 23,
-    "resultsMissingPublishedDate": 78,
-    "resultsMissingResultDate": 367
+    "admitCardsMissingPublishedDate": 20,
+    "resultsMissingPublishedDate": 76,
+    "resultsMissingResultDate": 375
   },
   "imported": {
-    "job": 35,
-    "admit-card": 3,
-    "result": 15
+    "job": 50,
+    "admit-card": 6,
+    "result": 18
   },
-  "matchedExisting": 69,
-  "filledItems": 13,
+  "matchedExisting": 38,
+  "filledItems": 19,
   "removedStale": 0,
-  "removedUncertain": 1,
-  "skippedClosed": 0,
+  "removedUncertain": 0,
+  "skippedClosed": 3,
   "removedNavigation": 2,
   "removalLog": [
     {
@@ -60,18 +60,12 @@
       "type": "job",
       "publisher": "(official)",
       "title": "Jobs for Ex-Servicemen"
-    },
-    {
-      "reason": "stale competitor job without dates",
-      "type": "job",
-      "publisher": "FreeJobAlert",
-      "title": "SSC JE Telecom City Intimation Slip 2026"
     }
   ],
   "detailPages": {
-    "targets": 89,
-    "fetched": 89,
-    "cacheHits": 0
+    "targets": 103,
+    "fetched": 102,
+    "cacheHits": 1
   },
   "remainingGaps": {
     "jobsMissingDate": [
@@ -141,8 +135,6 @@
       "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)"
     ],
     "jobsMissingVacancies": [
-      "NARDES GNFC Trainer Recruitment 2026 – Apply Online",
-      "SJU Recruitment 2026 – Apply Online for 2 Admission Office Intern, Human Resources Intern Posts",
       "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts",
       "IIT Indore Technical Assistant Recruitment 2026 – Apply Online",
       "BAU Sabour Start-up Cell Coordinator Recruitment 2026 – Apply Online",
@@ -160,7 +152,9 @@
       "IISER Bhopal Research Associate I Recruitment 2026 – Apply Online",
       "MPKV Recruitment 2026 – Apply Offline for 3 Skilled Helper, Electrician Posts",
       "MZU Director (DIA-CoE) Recruitment 2026 – Apply Online",
-      "RHFL Technical Manager Recruitment 2026 – Apply Online"
+      "RHFL Technical Manager Recruitment 2026 – Apply Online",
+      "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
+      "MNNIT Allahabad JRA Recruitment 2026 – Apply Online"
     ],
     "jobsMissingOfficialLink": []
   },
