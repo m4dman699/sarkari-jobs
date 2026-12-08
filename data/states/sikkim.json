@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T11:37:07.089Z",
-  "total": 2,
+  "generatedAt": "2026-12-08T13:16:30.479Z",
+  "total": 3,
   "jobs": [
     {
       "id": "competitor-freejobalert-fa5aff0d9664cd0b",
@@ -94,6 +94,71 @@
           "label": "Cut-off date for eligibility and age",
           "date": "2027-01-31",
           "dateText": "31/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ce6c01d0fd2a7405",
+      "type": "job",
+      "title": "Sikkim PSC Assistant Professor Document Verification Schedule 2026 Out - Check Subject-Wise Dates & Documents",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "Sikkim",
+      "link": "https://spsc.sikkim.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sikkim-psc-assistant-professor-document-verification-schedule-2026-3088287",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-07",
+      "publishedDate": "2026-12-07",
+      "organization": "Sikkim Public Service Commission (SPSC)",
+      "vacancies": "61",
+      "officialLinks": [
+        {
+          "url": "https://spsc.sikkim.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://spsc.sikkim.gov.in/Notices/Assistant_professor_Notice_05_12_2026.pdf",
+          "label": "Document Verification Notice PDF"
+        }
+      ],
+      "officialLink": "https://spsc.sikkim.gov.in",
+      "milestones": [
+        {
+          "label": "Document Verification Dates",
+          "date": "2027-01-14",
+          "dateText": "11, 12, 13 & 14 January 2027"
+        },
+        {
+          "label": "Advertisement Date",
+          "date": "2025-07-21",
+          "dateText": "21.07.2025"
+        },
+        {
+          "label": "Document Verification Notice",
+          "date": "2026-12-05",
+          "dateText": "05/12/2026"
+        },
+        {
+          "label": "Document Verification - Day 1",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        },
+        {
+          "label": "Document Verification - Day 2",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
+        },
+        {
+          "label": "Document Verification - Day 3",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Document Verification - Day 4",
+          "date": "2027-01-14",
+          "dateText": "14 January 2027"
         }
       ]
     }

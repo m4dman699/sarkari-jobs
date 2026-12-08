@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T11:37:07.089Z",
-  "total": 10,
+  "generatedAt": "2026-12-08T13:16:30.479Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-59b46f5651bf2564",
@@ -186,6 +186,55 @@
           "label": "Date of Notification",
           "date": "2026-11-27",
           "dateText": "27.11.2026"
+        },
+        {
+          "label": "Last date for online application",
+          "date": "2026-12-14",
+          "dateText": "14.12.2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-781c7fa6b716192d",
+      "type": "job",
+      "title": "Kerala University Technical Assistant Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Kerala",
+      "link": "https://www.recruit.keralauniversity.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/uok-technical-assistant-recruitment-2026-3088238",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-07",
+      "publishedDate": "2026-12-07",
+      "organization": "University of Kerala",
+      "lastDate": "2026-12-14",
+      "vacancies": "1",
+      "ageLimit": "Not more than 36 years as on 01.01.2026",
+      "applicationFee": "₹500/- for General/OBC; ₹250/- for SC/ST",
+      "notificationLink": "https://recruit.keralauniversity.ac.in/common/images/27121-Admn_D_III-2022-UOK_Notification.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.recruit.keralauniversity.ac.in",
+          "label": "Apply Online – University of Kerala Online Portal"
+        },
+        {
+          "url": "https://recruit.keralauniversity.ac.in/common/images/27121-Admn_D_III-2022-UOK_Notification.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.recruit.keralauniversity.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-14",
+          "dateText": "14.12.2026"
+        },
+        {
+          "label": "Date of notification",
+          "date": "2026-12-05",
+          "dateText": "05.12.2026"
         },
         {
           "label": "Last date for online application",
