@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T13:16:30.479Z",
-  "total": 21,
+  "generatedAt": "2026-12-09T14:55:48.942Z",
+  "total": 22,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -10,6 +10,19 @@
       "category": "Judiciary",
       "state": "Delhi",
       "link": "https://delhihighcourt.nic.in/web/notifications-practice-directions",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMi9hbm5vdW5jZW1lbnRzLzExOC5wZGY",
+      "type": "job",
+      "title": "NOTIFICATION REGARDING ARRANGEMENT OF MENTIONING AND HEARING OF URGENT MATTERS DURING WINTER VACATION-2026. (5.58 MB)",
+      "source": "Delhi High Court",
+      "category": "Judiciary",
+      "state": "Delhi",
+      "link": "https://delhihighcourt.nic.in/files/2026-12/announcements/118.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -92,76 +105,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-0c8526d97accbcb4",
-      "type": "job",
-      "title": "DTU 219 Assistant Professor Online Form 2026",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Teaching",
-      "state": "Delhi",
-      "link": "https://recruitment.dtu.ac.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/dtu-assistant-professor-recruitment-2026-3075190",
-      "discoveredVia": "https://www.freejobalert.com/government-jobs/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-10-23",
-      "organization": "Delhi Technological University (DTU)",
-      "publishedDate": "2026-10-22",
-      "openDate": "2026-10-23",
-      "lastDate": "2026-12-07",
-      "vacancies": "219",
-      "ageLimit": "No Upper Age Limit",
-      "eligibility": "Relevant degree and other conditions as prescribed in discipline-specific recruitment rules",
-      "applicationFee": "₹2,000 for UR/OBC; ₹1,000 for eligible EWS/SC/ST; PwBD exempt",
-      "notificationLink": "https://dtu.ac.in/Web/upload/jobs/2026/oct/file1010.pdf",
-      "officialLinks": [
-        {
-          "url": "https://recruitment.dtu.ac.in/",
-          "label": "Apply Online / Recruitment Updates"
-        },
-        {
-          "url": "https://dtu.ac.in/Web/upload/jobs/2026/oct/file1010.pdf",
-          "label": "Detailed Notification"
-        },
-        {
-          "url": "https://www.dtu.ac.in/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://recruitment.dtu.ac.in/",
-      "milestones": [
-        {
-          "label": "Application Start Date",
-          "date": "2026-10-23",
-          "dateText": "23 October 2026, 11:00 AM"
-        },
-        {
-          "label": "Application Last Date",
-          "date": "2026-12-07",
-          "dateText": "7 December 2026, 5:00 PM"
-        },
-        {
-          "label": "Notification Release Date",
-          "date": "2026-10-22",
-          "dateText": "22 October 2026"
-        },
-        {
-          "label": "Online Application Start Date",
-          "date": "2026-10-23",
-          "dateText": "23 October 2026, 11:00 AM"
-        },
-        {
-          "label": "Last Date to Apply Online",
-          "date": "2026-12-07",
-          "dateText": "7 December 2026, 5:00 PM"
-        },
-        {
-          "label": "Eligibility Reckoning Date",
-          "date": "2026-12-07",
-          "dateText": "7 December 2026"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-0b651b0ef9cd072a",
@@ -827,6 +770,43 @@
           "label": "Last Date",
           "date": "2026-12-20",
           "dateText": "20 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ef230da559633f9c",
+      "type": "job",
+      "title": "AIIMS New Delhi Medical Superintendent Recruitment 2027 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "https://www.aiims.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-new-delhi-medical-superintendent-recruitment-2027-3088637",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "organization": "All India Institute of Medical Sciences (AIIMS), New Delhi (Faculty Cell)",
+      "vacancies": "2",
+      "ageLimit": "Maximum 58 years as on the closing date of receipt of applications",
+      "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/facultycell-8-12-26.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/facultycell-8-12-26.pdf",
+          "label": "AIIMS New Delhi Medical Superintendent Notification PDF"
+        },
+        {
+          "url": "https://www.aiims.edu",
+          "label": "AIIMS Official Website"
+        }
+      ],
+      "officialLink": "https://www.aiims.edu",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-04",
+          "dateText": "30 days from publication in national dailies (about 4 January 2027, counted from 5 Decembe"
         }
       ]
     }
