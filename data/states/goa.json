@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T14:55:48.942Z",
-  "total": 2,
+  "generatedAt": "2026-12-10T16:54:49.505Z",
+  "total": 3,
   "jobs": [
     {
       "id": "competitor-freejobalert-7536f391e1f02030",
@@ -94,6 +94,53 @@
           "label": "Last date for application submission (via Google form only)",
           "date": "2026-12-14",
           "dateText": "14-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-45605d67137a5215",
+      "type": "job",
+      "title": "IIT Goa ANRF Junior Research Fellow Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Goa",
+      "link": "https://iitgoa.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/iit-goa-anrf-junior-research-fellow-recruitment-2026-3089078",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "organization": "Indian Institute of Technology Goa (Office of the DoRD)",
+      "lastDate": "2026-12-24",
+      "vacancies": "1",
+      "notificationLink": "https://iitgoa.ac.in/wp-content/uploads/Advt_JRFIITGOADoRD022REC2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://iitgoa.ac.in/wp-content/uploads/Advt_JRFIITGOADoRD022REC2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://iitgoa.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://iitgoa.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-24",
+          "dateText": "24.12.2026, 5:00 PM"
+        },
+        {
+          "label": "Date of advertisement",
+          "date": "2026-12-09",
+          "dateText": "09.12.2026"
+        },
+        {
+          "label": "Last date of application",
+          "date": "2026-12-24",
+          "dateText": "24.12.2026, 5:00 PM"
         }
       ]
     }
