@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:54:49.505Z",
-  "total": 42,
+  "generatedAt": "2026-12-11T18:14:37.801Z",
+  "total": 43,
   "jobs": [
     {
       "id": "competitor-freejobalert-92bbc0cb66d2817b",
@@ -53,6 +53,60 @@
           "label": "Last date to deposit the application with documents",
           "date": "2026-12-15",
           "dateText": "15-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-sarkariresult-a58bfc1badc0557f",
+      "type": "job",
+      "title": "Jammu and Kashmir Bank Apprentices Online Form 2026",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
+      "category": "Banking",
+      "state": "Jammu & Kashmir",
+      "link": "https://www.apprenticeshipindia.gov.in/",
+      "sourceListingUrl": "https://www.sarkariresult.com/2026/jk-bank-apprentices-2026/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "lastDate": "2026-12-26",
+      "organization": "Jammu & Kashmir Bank",
+      "publishedDate": "2026-12-09",
+      "openDate": "2026-12-07",
+      "vacancies": "614",
+      "ageLimit": "20–28 years",
+      "eligibility": "Post Name Total Post JK Bank Apprentice Exam Eligibility JK Bank Apprentice 614 Bachelor Degree in Any Stream from Any Recognized University in India. More Eligibility Details Read the Notification.",
+      "applicationFee": "General / OBC / EWS : 0/- SC / ST / PH : 0/-",
+      "notificationLink": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+          "label": "Download Notification"
+        },
+        {
+          "url": "https://jkb.bank.in/career",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+          "label": "Registered Candidate Login"
+        }
+      ],
+      "officialLink": "https://www.apprenticeshipindia.gov.in/",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-09",
+          "dateText": "09 December 2026 | 10:00 PM"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "date": "2026-12-26",
+          "dateText": "26/12/2026"
         }
       ]
     },

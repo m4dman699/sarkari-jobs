@@ -1,7 +1,68 @@
 {
-  "generatedAt": "2026-12-10T16:54:49.505Z",
-  "total": 3,
+  "generatedAt": "2026-12-11T18:14:37.801Z",
+  "total": 5,
   "jobs": [
+    {
+      "id": "competitor-freejobalert-38733a1f23d388f2",
+      "type": "job",
+      "title": "NIT Uttarakhand Temporary Faculty Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Uttarakhand",
+      "link": "https://recruitment.nituk.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-uttarakhand-recruitment-2026-temporary-faculty-3089517",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "National Institute of Technology, Uttarakhand",
+      "lastDate": "2026-12-10",
+      "vacancies": "6",
+      "notificationLink": "https://nituk.ac.in/uploads/topics/17962033865571.pdf",
+      "officialLinks": [
+        {
+          "url": "https://recruitment.nituk.ac.in/login",
+          "label": "Online Application Form"
+        },
+        {
+          "url": "https://nituk.ac.in/uploads/topics/17962033865571.pdf",
+          "label": "Official Notification PDF (Advertisement No. 11/2026)"
+        },
+        {
+          "url": "https://recruitment.nituk.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://recruitment.nituk.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-02",
+          "dateText": "02.12.2026"
+        },
+        {
+          "label": "Last date to submit online application",
+          "date": "2026-12-10",
+          "dateText": "10.12.2026"
+        },
+        {
+          "label": "Online interview, Computer Science and Engineering (CSE)",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026 (Thursday), 10:00 AM onwards"
+        },
+        {
+          "label": "Online interview, Electrical Engineering (EEE)",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026 (Friday), 10:00 AM onwards"
+        }
+      ]
+    },
     {
       "id": "competitor-freejobalert-60834b1b1e8d8e22",
       "type": "job",
@@ -83,6 +144,10 @@
         {
           "url": "https://ukssscrecruitment.in/",
           "label": "Apply Online"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
+          "label": "Download Notification Revised Date"
         }
       ],
       "officialLink": "https://sssc.uk.gov.in/",
@@ -170,6 +235,52 @@
           "label": "Class 10 and 12 Practical Examination Ends",
           "date": "2027-02-10",
           "dateText": "February 10, 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e06603f65902dd62",
+      "type": "job",
+      "title": "NIT Uttarakhand Project Associate Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Uttarakhand",
+      "link": "https://www.nituk.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-uttarakhand-project-associate-recruitment-2026-3089521",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "National Institute of Technology, Uttarakhand (NIT Uttarakhand), Srinagar Garhwal",
+      "eligibility": "Essential: B.Tech. in Civil Engineering. Desirable: Postgraduate.",
+      "notificationLink": "https://nituk.ac.in/uploads/topics/17961863562814.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nituk.ac.in/uploads/topics/17961863562814.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.nituk.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.nituk.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-01",
+          "dateText": "1 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (tentative) - Reporting 09:30 AM, Interview 11:00 AM",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
         }
       ]
     }

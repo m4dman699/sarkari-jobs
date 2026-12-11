@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:54:49.505Z",
-  "total": 2,
+  "generatedAt": "2026-12-11T18:14:37.801Z",
+  "total": 3,
   "jobs": [
     {
       "id": "competitor-freejobalert-fa0f5a71982585c9",
@@ -137,6 +137,43 @@
           "label": "Last Date to Apply Online",
           "date": "2026-12-28",
           "dateText": "28-12-2026, up to 11:59 P.M."
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-5ca08bc6c1a28ede",
+      "type": "job",
+      "title": "NIT Andhra Pradesh Assistant Professor Grade II Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "Andhra Pradesh",
+      "link": "https://www.nitandhra.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-andhra-pradesh-assistant-professor-grade-ii-on-recruitment-2026-3089490",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "National Institute of Technology Andhra Pradesh",
+      "lastDate": "2026-12-28",
+      "vacancies": "1",
+      "notificationLink": "https://nitandhra.ac.in/main/Announcements/2026/NIT_Andhra_Internal_Upgradation_AsstProfGrII_Level10_to_11_2026_Physical_Application.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitandhra.ac.in/main/Announcements/2026/NIT_Andhra_Internal_Upgradation_AsstProfGrII_Level10_to_11_2026_Physical_Application.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.nitandhra.ac.in",
+          "label": "NIT Andhra Pradesh Official Website"
+        }
+      ],
+      "officialLink": "https://www.nitandhra.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026, 05:00 PM (to the Head of the Department)"
         }
       ]
     }

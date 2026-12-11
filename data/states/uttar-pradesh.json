@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:54:49.505Z",
-  "total": 5,
+  "generatedAt": "2026-12-11T18:14:37.801Z",
+  "total": 7,
   "jobs": [
     {
       "id": "aHR0cHM6Ly91cHBzYy51cC5uaWMuaW4vQ2FuZGlkYXRlUGFnZXMvTm90aWZpY2F0aW9ucy5hc3B4",
@@ -10,6 +10,19 @@
       "category": "Judiciary",
       "state": "Uttar Pradesh",
       "link": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
+      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
+      "type": "job",
+      "title": "Recruitment Comp. Operator",
+      "source": "UP Police",
+      "category": "Police",
+      "state": "Uttar Pradesh",
+      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -201,17 +214,129 @@
       "notificationLink": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf"
     },
     {
-      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
+      "id": "competitor-sarkariresult-e05125a08904623b",
       "type": "job",
-      "title": "Recruitment Comp. Operator",
-      "source": "UP Police",
+      "title": "UP Police Constable Online Form 2026",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
       "category": "Police",
       "state": "Uttar Pradesh",
-      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
+      "link": "https://www.upprpb.in/",
+      "sourceListingUrl": "https://www.sarkariresult.com/2027/up-police-constable-dec26/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "lastDate": "2027-01-10",
+      "organization": "Uttar Pradesh Police Recruitment & Promotion Board UPPRPB",
+      "publishedDate": "2026-12-10",
+      "openDate": "2026-12-11",
+      "vacancies": "2954",
+      "ageLimit": "18–22 years",
+      "eligibility": "Category Gender Height Chest Running Gen / OBC / SC Male 168 CMS 79 – 84 CMS 4.8 KM in 25 Minutes ST Male 160 CMS 77 – 82 CMS 4.8 KM in 25 Minutes Gen / OBC / SC / Female 152 CMS NA 2.4 KM in 14 Minutes ST Female 147 CMS NA 2.4 KM in 14 Minutes",
+      "applicationFee": "General / OBC / EWS : 500/- SC / ST / PH : 400/-",
+      "notificationLink": "https://tinyurl.com/442e97v2",
+      "officialLinks": [
+        {
+          "url": "https://www.upprpb.in/",
+          "label": "Apply Online (OTR)"
+        },
+        {
+          "url": "https://tinyurl.com/442e97v2",
+          "label": "Download Notification"
+        },
+        {
+          "url": "https://uppbpb.gov.in/Home/Index",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.upprpb.in/",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026 | 01:02 PM"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "date": "2027-01-10",
+          "dateText": "10/01/2027"
+        },
+        {
+          "label": "Pay Exam Fee Last Date",
+          "date": "2027-01-10",
+          "dateText": "10/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-sarkariresult-355cf57529ef0867",
+      "type": "job",
+      "title": "UP Anganwadi Worker Bharti Online Form 2026",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
+      "category": "Government jobs",
+      "state": "Uttar Pradesh",
+      "link": "https://upanganwadibharti.in/workernew/users/registration.php",
+      "sourceListingUrl": "https://www.sarkariresult.com/2026/up-anganwadi-worker/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "organization": "Uttar Pradesh District Program Officer",
+      "publishedDate": "2026-12-07",
+      "ageLimit": "18–35 years",
+      "eligibility": "Only for Female Candidates. Passed 10+2 Intermediate Exam in Any Recognized Board in India. Candidate must be a resident of the said Village/Ward/Nyaya Panchayat from where she will apply.",
+      "applicationFee": "General / OBC / EWS : 0/- SC / ST : 0/- No Application Fees for the All Candidates.",
+      "notificationLink": "https://upanganwadibharti.in/",
+      "officialLinks": [
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+          "label": "Mahoba"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796211903_5b8f6ea2.pdf",
+          "label": "Lalitpur"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
+          "label": "Meerut"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
+          "label": "Sambhal"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795004404_769021a7.pdf",
+          "label": "Ghazipur"
+        },
+        {
+          "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794462868.pdf",
+          "label": "Lucknow"
+        },
+        {
+          "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1794483262_764d0c2f.pdf",
+          "label": "Pilibhit"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
+          "label": "Hardoi"
+        },
+        {
+          "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
+          "label": "Ballia"
+        },
+        {
+          "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
+          "label": "Budaun"
+        }
+      ],
+      "officialLink": "https://upanganwadibharti.in/workernew/users/registration.php",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-07",
+          "dateText": "07 December 2026 | 08:25 PM"
+        }
+      ]
     }
   ]
 }
