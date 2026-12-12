@@ -54,7 +54,7 @@
   <!-- The hero background is the LCP image; make it discoverable in the initial
        HTML at high priority instead of waiting for CSS to request it. -->
   <link rel="preload" as="image" href="assets/realistic/hero-aspirants.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261212-layout5">
+  <link rel="stylesheet" href="css/style.css?v=20261212-layout6">
   <link rel="stylesheet" href="css/ncs-spotlight.css?v=20261125-complete4">
   <script src="js/ncs-spotlight.js?v=20261122-career-tools" defer></script>
 </head>
@@ -149,8 +149,8 @@
         </div>
         <div class="trust-marks">
           <p class="trust-marks-label">Official source marks we follow</p>
-          <div class="trust-slider">
-            <div class="trust-track">
+          <div id="verified-sources-slider">
+            <div class="infinite-slider-fallback">
               <ul class="trust-logos" aria-label="Examples of official source marks we follow">
                 <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="Union Public Service Commission" width="900" height="608" loading="lazy" decoding="async"></li>
                 <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="Staff Selection Commission" width="316" height="269" loading="lazy" decoding="async"></li>
@@ -164,20 +164,6 @@
                 <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="Gujarat Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
                 <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="Supreme Court of India" width="80" height="80" loading="lazy" decoding="async"></li>
                 <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="Tripura Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-              </ul>
-              <ul class="trust-logos" aria-hidden="true">
-                <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="" width="900" height="608" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="" width="316" height="269" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/railways.png" alt="" width="156" height="155" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:33px"><img src="assets/portal-logos/ncs-official.png" alt="" width="460" height="256" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:45px"><img src="assets/portal-logos/rbi.png" alt="" width="67" height="105" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/webp/ibps.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/dsssb.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/rpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/hssc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
               </ul>
             </div>
           </div>
@@ -589,5 +575,173 @@
 
   <script src="js/states-data.js"></script>
   <script src="js/main.js?v=20261212-statefix1"></script>
+
+  <!-- Verified Sources: the pasted 21st.dev "Infinite Slider" React component,
+       run as-is in the browser (deps via CDN import map). The static logo list
+       above is the no-JS / CDN-failure fallback. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://esm.sh/react@18.3.1",
+      "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+      "react-dom": "https://esm.sh/react-dom@18.3.1?external=react",
+      "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react",
+      "framer-motion": "https://esm.sh/framer-motion@11.11.17?external=react,react-dom",
+      "react-use-measure": "https://esm.sh/react-use-measure@2.1.1?external=react",
+      "@/lib/utils": "./js/lib-utils.js"
+    }
+  }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.4/babel.min.js"></script>
+  <script type="module">
+    // Classic-runtime JSX (Babel default) calls React.createElement; expose the
+    // import-mapped React build as a global so the pasted code needs no added import.
+    import React from 'react';
+    window.React = React;
+  </script>
+  <script type="text/babel" data-type="module" data-presets="react,typescript">
+'use client';
+import { cn } from '@/lib/utils';
+import { useMotionValue, animate, motion } from 'framer-motion';
+import { useState, useEffect } from 'react';
+import useMeasure from 'react-use-measure';
+
+type InfiniteSliderProps = {
+  children: React.ReactNode;
+  gap?: number;
+  duration?: number;
+  durationOnHover?: number;
+  direction?: 'horizontal' | 'vertical';
+  reverse?: boolean;
+  className?: string;
+};
+
+export function InfiniteSlider({
+  children,
+  gap = 16,
+  duration = 25,
+  durationOnHover,
+  direction = 'horizontal',
+  reverse = false,
+  className,
+}: InfiniteSliderProps) {
+  const [currentDuration, setCurrentDuration] = useState(duration);
+  const [ref, { width, height }] = useMeasure();
+  const translation = useMotionValue(0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [key, setKey] = useState(0);
+
+  useEffect(() => {
+    let controls;
+    const size = direction === 'horizontal' ? width : height;
+    const contentSize = size + gap;
+    const from = reverse ? -contentSize / 2 : 0;
+    const to = reverse ? 0 : -contentSize / 2;
+
+    if (isTransitioning) {
+      controls = animate(translation, [translation.get(), to], {
+        ease: 'linear',
+        duration:
+          currentDuration * Math.abs((translation.get() - to) / contentSize),
+        onComplete: () => {
+          setIsTransitioning(false);
+          setKey((prevKey) => prevKey + 1);
+        },
+      });
+    } else {
+      controls = animate(translation, [from, to], {
+        ease: 'linear',
+        duration: currentDuration,
+        repeat: Infinity,
+        repeatType: 'loop',
+        repeatDelay: 0,
+        onRepeat: () => {
+          translation.set(from);
+        },
+      });
+    }
+
+    return controls?.stop;
+  }, [
+    key,
+    translation,
+    currentDuration,
+    width,
+    height,
+    gap,
+    isTransitioning,
+    direction,
+    reverse,
+  ]);
+
+  const hoverProps = durationOnHover
+    ? {
+        onHoverStart: () => {
+          setIsTransitioning(true);
+          setCurrentDuration(durationOnHover);
+        },
+        onHoverEnd: () => {
+          setIsTransitioning(true);
+          setCurrentDuration(duration);
+        },
+      }
+    : {};
+
+  return (
+    <div className={cn('overflow-hidden', className)}>
+      <motion.div
+        className='flex w-max'
+        style={{
+          ...(direction === 'horizontal'
+            ? { x: translation }
+            : { y: translation }),
+          gap: `${gap}px`,
+          flexDirection: direction === 'horizontal' ? 'row' : 'column',
+        }}
+        ref={ref}
+        {...hoverProps}
+      >
+        {children}
+        {children}
+      </motion.div>
+    </div>
+  );
+}
+
+// ---- Listing demo (InfiniteSliderBasic), logos swapped for this site's marks ----
+import { createRoot } from 'react-dom/client';
+
+const LOGOS = [
+  ['assets/portal-logos/upsc.png', 'Union Public Service Commission', 900, 608, '36px'],
+  ['assets/portal-logos/ssc.webp', 'Staff Selection Commission', 316, 269, '41px'],
+  ['assets/portal-logos/railways.png', 'Indian Railways recruitment', 156, 155, '44px'],
+  ['assets/portal-logos/ncs-official.png', 'National Career Service', 460, 256, '33px'],
+  ['assets/portal-logos/rbi.png', 'Reserve Bank of India', 67, 105, '45px'],
+  ['assets/portal-logos/webp/ibps.webp', 'Institute of Banking Personnel Selection', 80, 80, '44px'],
+  ['assets/portal-logos/webp/dsssb.webp', 'Delhi Subordinate Services Selection Board', 80, 80, '34px'],
+  ['assets/portal-logos/webp/rpsc.webp', 'Rajasthan Public Service Commission', 80, 80, '34px'],
+  ['assets/portal-logos/webp/hssc.webp', 'Haryana Staff Selection Commission', 80, 80, '34px'],
+  ['assets/portal-logos/webp/gpsc.webp', 'Gujarat Public Service Commission', 80, 80, '34px'],
+  ['assets/portal-logos/webp/supreme-court.webp', 'Supreme Court of India', 80, 80, '30px'],
+  ['assets/portal-logos/webp/tpsc.webp', 'Tripura Public Service Commission', 80, 80, '34px'],
+];
+
+function InfiniteSliderBasic() {
+  return (
+    <InfiniteSlider gap={24} reverse className="w-full h-full bg-white">
+      <ul className="trust-logos" aria-label="Examples of official source marks we follow">
+        {LOGOS.map(([src, alt, width, height, logoH]) => (
+          <li key={src} className="trust-logo" style={{ '--logo-h': logoH }}>
+            <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+          </li>
+        ))}
+      </ul>
+    </InfiniteSlider>
+  );
+}
+
+createRoot(document.getElementById('verified-sources-slider')).render(<InfiniteSliderBasic />);
+  </script>
+
 </body>
 </html>

@@ -1576,6 +1576,40 @@ footer .container { position: relative; z-index: 1; }
 
 .desc { color: #b9c4dd; margin-top: 14px; max-width: 680px; line-height: 1.7; animation: riseIn 1s cubic-bezier(.22,.9,.3,1) both; animation-delay: .24s; }
 
+/* ---------- 2026 pattern polish (local) ----------
+   Researched upgrades, CSS-only: glass hero stats, ticker edge fade,
+   job-card tricolor sweep, tabular numerals. See frontend-sheet/COMPONENT_AUDIT.md. */
+.ticker-viewport {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.hero--editorial .stat {
+  background: linear-gradient(160deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .04));
+  border-color: rgba(255, 255, 255, .18);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .18), 0 12px 30px -18px rgba(0, 0, 0, .55);
+}
+.hero--editorial .stat b { font-variant-numeric: tabular-nums; }
+.job-card { position: relative; overflow: hidden; }
+.job-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--saffron), #fff 52%, var(--green));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s var(--ease-out);
+}
+.job-card:hover::after,
+.job-card:focus-within::after { transform: scaleX(1); }
+.job-card:focus-within { border-color: #cdd9e9; box-shadow: var(--shadow-card-hover); }
+.job-card .dates,
+.job-card .countdown { font-variant-numeric: tabular-nums; }
+.cat-card:hover { background-image: radial-gradient(280px 170px at 18% 0%, rgba(255, 153, 51, .10), transparent 65%); }
+@media (prefers-reduced-motion: reduce) {
+  .job-card::after { transition: none; }
+}
+
 .orb {
   position: absolute;
   border-radius: 50%;
@@ -1583,5 +1617,308 @@ footer .container { position: relative; z-index: 1; }
   opacity: .45;
   pointer-events: none;
   will-change: transform;
+}
+
+/* ---------- Full component revamp (local, styles only) ----------
+   21st bento/aurora/dashboard patterns + ThreeUI editorial rhythm,
+   translated to SarkariJobs+ tokens. See frontend-sheet/COMPONENT_AUDIT.md. */
+header { box-shadow: 0 12px 35px rgba(10, 17, 40, .10); }
+header nav a { border-radius: 999px; padding: 8px 13px; transition: background .2s var(--ease-out), color .2s var(--ease-out); }
+header nav a:hover { background: #fff4e8; }
+.hero--editorial {
+  background:
+    radial-gradient(760px 460px at 6% -6%, rgba(255, 153, 51, .20), transparent 62%),
+    radial-gradient(640px 420px at 96% 12%, rgba(19, 136, 8, .18), transparent 60%),
+    radial-gradient(560px 380px at 55% 112%, rgba(37, 99, 235, .20), transparent 62%),
+    linear-gradient(135deg, #0b1428 0%, #152746 100%);
+}
+.hero--editorial .search-bar {
+  border: 1px solid rgba(255, 255, 255, .35);
+  box-shadow: 0 18px 45px -18px rgba(0, 0, 0, .55), inset 0 1px rgba(255, 255, 255, .6);
+}
+.section-head h2 { font-size: clamp(1.65rem, 3.4vw, 2.35rem); letter-spacing: -.04em; }
+.section-head .line { box-shadow: 0 4px 14px rgba(255, 153, 51, .45); }
+.ticker-wrap {
+  background: linear-gradient(90deg, #0a1128 0%, #172b4d 52%, #0a1128 100%);
+  border-top: 3px solid var(--saffron);
+  border-bottom-color: rgba(255, 153, 51, .35);
+}
+.method-card { border-radius: 22px; box-shadow: var(--shadow-card); transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out); }
+.method-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover); }
+.method-photo img { transition: transform .45s var(--ease-out); }
+.cat-card .ico { transition: transform .25s var(--ease-out); }
+.cat-card:hover .ico { transform: scale(1.06) rotate(-3deg); }
+.map-section { background: radial-gradient(700px 380px at 12% 0%, rgba(255, 153, 51, .10), transparent 60%), linear-gradient(180deg, #eef3fb 0%, #fff 100%); }
+.job-card .tag { border: 1px solid #e2e8f0; }
+.job-card .btn { justify-content: center; letter-spacing: .01em; }
+footer {
+  background:
+    radial-gradient(620px 320px at 4% 0%, rgba(255, 153, 51, .16), transparent 62%),
+    radial-gradient(560px 320px at 97% 8%, rgba(19, 136, 8, .15), transparent 62%),
+    var(--bg-dark);
+}
+.foot-brand .logo { font-size: 1.6rem; letter-spacing: -.03em; }
+@media (prefers-reduced-motion: reduce) {
+  header nav a, .method-card, .method-photo img, .cat-card .ico { transition: none; }
+  .method-card:hover, .cat-card:hover .ico { transform: none; }
+}
+
+/* ---------- Verified sources revamp (local, styles only) ----------
+   Best pattern applied: featured gradient-border panel + dark logo cloud.
+   Real official marks and copy stay exactly as authored. */
+.trust-ribbon {
+  border: 1px solid transparent;
+  border-radius: 26px;
+  background:
+    radial-gradient(620px 240px at 0% 0%, rgba(255, 153, 51, .12), transparent 66%),
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(120deg, var(--saffron), #e7edf6 38%, var(--green)) border-box;
+  box-shadow: 0 24px 60px -24px rgba(18, 35, 66, .22);
+}
+.trust-eyebrow {
+  display: inline-flex;
+  padding: 7px 12px;
+  border: 1px solid #ffd7ad;
+  border-radius: 999px;
+  background: #fff4e8;
+}
+.trust-copy .trust-count {
+  background: linear-gradient(90deg, #c46a00, var(--green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.trust-link {
+  padding: 10px 16px;
+  border: 1px solid #d7e0ee;
+  border-radius: 999px;
+  background: #fff;
+  transition: background .2s var(--ease-out), border-color .2s var(--ease-out), box-shadow .2s var(--ease-out), color .2s var(--ease-out);
+}
+.trust-link:hover {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--saffron), #e07f1a 55%, var(--green) 160%);
+  color: #fff;
+  box-shadow: 0 14px 28px -14px rgba(224, 127, 26, .7);
+}
+.trust-marks {
+  border-color: rgba(255, 255, 255, .14);
+  border-radius: 20px;
+  background:
+    radial-gradient(420px 200px at 18% 0%, rgba(255, 153, 51, .20), transparent 62%),
+    radial-gradient(rgba(255, 255, 255, .08) .8px, transparent .8px),
+    linear-gradient(160deg, #0a1128, #172b4d);
+  background-size: auto, 18px 18px, auto;
+  box-shadow: inset 0 1px rgba(255, 255, 255, .14), 0 18px 40px -22px rgba(10, 17, 40, .55);
+}
+.trust-marks-label { color: #ffb066; }
+.trust-logo {
+  border-color: rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .45);
+}
+.trust-logo img { filter: grayscale(.35); opacity: .78; }
+.trust-logo:hover { border-color: var(--saffron); transform: translateY(-3px); box-shadow: 0 14px 26px -12px rgba(0, 0, 0, .5); }
+.trust-logo:hover img { filter: none; opacity: 1; transform: scale(1.06); }
+@media (prefers-reduced-motion: reduce) {
+  .trust-link, .trust-logo, .trust-logo img { transition: none; }
+  .trust-logo:hover, .trust-logo:hover img { transform: none; }
+}
+
+/* Verified Sources ribbon — runs the pasted 21st.dev "Infinite Slider"
+   React component as-is (script at the end of index.html; deps via CDN
+   import map, exact prompt in frontend-sheet/exact-prompts/).
+   The component/demo use Tailwind utility classes; the handful it needs
+   are defined below, scoped to this section (no Tailwind runtime added):
+     wrapper: overflow-hidden (component) + w-full h-full bg-white (demo)
+     track:   flex w-max (component), gap set inline by the component (24px) */
+.trust-marks .overflow-hidden { overflow: hidden; }
+.trust-marks .flex { display: flex; }
+.trust-marks .w-max { width: max-content; }
+.trust-marks .w-full { width: 100%; }
+.trust-marks .h-full { height: 100%; }
+.trust-marks .bg-white { background: #fff; }
+
+/* Static fallback strip (shown before mount or on CDN failure):
+   plain horizontally scrollable logo row. */
+.infinite-slider-fallback { overflow-x: auto; scrollbar-width: none; }
+.infinite-slider-fallback::-webkit-scrollbar { display: none; }
+
+/* Section glue only (not component style): one slim ribbon strip,
+   bare logos with no tiles/panel behind the slider. */
+.trust-ribbon {
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: clamp(18px, 2.4vw, 26px) clamp(20px, 3vw, 34px);
+}
+.trust-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+}
+.trust-eyebrow { margin: 0; }
+.trust-copy h2 { margin: 0; font-size: clamp(1.3rem, 2.1vw, 1.8rem); }
+.trust-desc { flex: 1 1 320px; margin: 0; font-size: .84rem; line-height: 1.55; }
+.trust-link { margin: 0; }
+.trust-marks {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.trust-marks-label { margin-bottom: 10px; color: #71809a; text-align: left; }
+#verified-sources-slider .trust-logos {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#verified-sources-slider .trust-logo {
+  flex: 0 0 auto;
+  height: auto;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+#verified-sources-slider .trust-logo img { filter: none; opacity: 1; }
+#verified-sources-slider .trust-logo:hover {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+#verified-sources-slider .trust-logo:hover img { transform: none; }
+
+/* Browse jobs header CTA — border-beam glass (hero Search stays solid).
+   Pattern: Magic UI / 21st Border Beam — a light travels the border.
+   CSS-only: @property conic rotation on the gradient border layer. */
+@property --browse-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+header .btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  color: var(--navy);
+  background:
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 72%, rgba(19, 136, 8, .55) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 62%, var(--saffron) 78%, #ffffff 87%, var(--green) 95%, rgba(23, 43, 77, .18) 100%) border-box;
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .75), 0 10px 24px -14px rgba(18, 35, 66, .35);
+  animation: browseBeamSpin 3.2s linear infinite;
+}
+header .btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, .55) 50%, transparent 70%);
+  transform: translateX(-130%);
+  transition: transform .6s var(--ease-out);
+}
+header .btn-primary:hover {
+  color: #7a3d00;
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .85), 0 14px 28px -14px rgba(224, 127, 26, .55);
+}
+header .btn-primary:hover::after { transform: translateX(130%); }
+@keyframes browseBeamSpin { to { --browse-angle: 360deg; } }
+@media (prefers-reduced-motion: reduce) {
+  header .btn-primary { animation: none; }
+  header .btn-primary::after { transition: none; }
+}
+
+/* ---------- Hero / States / Categories / Notifications revamp (local) ----------
+   New-pattern components blended into the saffron-green-navy theme. */
+.hero-badge {
+  background: linear-gradient(90deg, rgba(255, 153, 51, .22), rgba(255, 255, 255, .10), rgba(19, 136, 8, .20));
+  border-color: rgba(255, 255, 255, .28);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.hero--editorial .search-bar {
+  border: 1px solid transparent;
+  border-radius: 18px;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(120deg, var(--saffron), #dfe7f3 45%, var(--green)) border-box;
+}
+.search-segments {
+  background: linear-gradient(90deg, #fff4e8, #eef7ee);
+  border: 1px solid #e7edf6;
+  border-radius: 999px;
+  padding: 4px;
+}
+.search-segments .seg { border-radius: 999px; }
+.search-segments .seg.is-active {
+  background: #0a1128;
+  color: #fff;
+  box-shadow: 0 6px 16px -8px rgba(10, 17, 40, .55);
+}
+.hero--editorial .hero-links a {
+  background: rgba(255, 255, 255, .07);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: background .2s var(--ease-out), border-color .2s var(--ease-out), color .2s var(--ease-out);
+}
+.hero--editorial .hero-links a:hover {
+  background: rgba(255, 153, 51, .22);
+  border-color: rgba(255, 179, 102, .75);
+  color: #ffe1bd;
+}
+.hero-flag-caption {
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 14px;
+  background: rgba(10, 17, 40, .55);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.cat-card { background: linear-gradient(165deg, #fff, #fffaf2); border-radius: 20px; }
+.cat-card .ico {
+  background: linear-gradient(135deg, var(--saffron), #e07f1a 55%, var(--green) 150%);
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px -10px rgba(224, 127, 26, .65);
+}
+.cat-card .count { font-variant-numeric: tabular-nums; box-shadow: inset 0 1px rgba(255, 255, 255, .7); }
+.map-section .pill {
+  background: rgba(255, 255, 255, .88);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 18px -12px rgba(18, 35, 66, .35);
+}
+.map-side h3 { letter-spacing: -.03em; }
+.cat-chip-rail {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .78);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 30px -22px rgba(18, 35, 66, .35);
+}
+.cat-chip-rail .chip { font-variant-numeric: tabular-nums; }
+.cat-chip-rail .chip.is-active {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--saffron), #e07f1a 55%, var(--green) 160%);
+  box-shadow: 0 12px 24px -12px rgba(224, 127, 26, .7);
+}
+.cat-chip-rail .chip.is-active b { background: rgba(255, 255, 255, .22); color: #fff; }
+.job-card { background: linear-gradient(165deg, #fff, #fffaf2); }
+.job-card .btn { border-radius: 12px; justify-content: center; }
+.job-card .portal-mark { box-shadow: 0 0 0 1px rgba(255, 153, 51, .18), 0 6px 14px rgba(18, 35, 66, .08); }
+@media (prefers-reduced-motion: reduce) {
+  .hero--editorial .hero-links a, .cat-chip-rail .chip { transition: none; }
 }
 
