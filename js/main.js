@@ -805,6 +805,24 @@ function animateCounts() {
   });
 }
 
+// Hero video motion contract (from the ThreeUI Sylva prompt verification list):
+// pause when the tab is hidden or reduced motion is requested; resume otherwise.
+document.addEventListener('DOMContentLoaded', () => {
+  const heroVideo = document.querySelector('.hero-video');
+  if (!heroVideo) return;
+  const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const syncHeroVideo = () => {
+    if (document.hidden || motionQuery.matches) {
+      heroVideo.pause();
+    } else {
+      heroVideo.play().catch(() => {});
+    }
+  };
+  syncHeroVideo();
+  document.addEventListener('visibilitychange', syncHeroVideo);
+  if (motionQuery.addEventListener) motionQuery.addEventListener('change', syncHeroVideo);
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-current-year]').forEach(el => { el.textContent = String(new Date().getFullYear()); });
   readHubSearchFromURL();
