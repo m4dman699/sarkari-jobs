@@ -1,7 +1,50 @@
 {
-  "generatedAt": "2026-12-11T18:14:37.801Z",
-  "total": 1,
+  "generatedAt": "2026-12-11T18:15:22.373Z",
+  "total": 3,
   "jobs": [
+    {
+      "id": "competitor-freejobalert-51c8fcd8d0b6c72d",
+      "type": "job",
+      "title": "MZU Director (DIA-CoE) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.drdo.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mzu-director-dia-coe-recruitment-2026-3085557",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-28",
+      "publishedDate": "2026-11-28",
+      "organization": "Mizoram University",
+      "lastDate": "2026-12-11",
+      "ageLimit": "Below 62 years",
+      "eligibility": "Master’s Degree in Engineering, Technology or Science with 25 years of experience in technology domains/defence.",
+      "applicationFee": "No application fee is mentioned in the official notification.",
+      "notificationLink": "https://drdo.mzu.edu.in/wp-content/uploads/2026/10/Advertisement-for-Director-DIA-CoE-MZU.pdf",
+      "officialLinks": [
+        {
+          "url": "https://drdo.mzu.edu.in/wp-content/uploads/2026/10/Advertisement-for-Director-DIA-CoE-MZU.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.drdo.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/advertisement-post-director-dia-coe-mizoram-university",
+          "label": "Extended Link"
+        }
+      ],
+      "officialLink": "https://www.drdo.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-11",
+          "dateText": "11-12-2026"
+        }
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9tcHNjLm1pem9yYW0uZ292LmluL2NhdGVnb3J5L25vdGlmaWNhdGlvbnM",
       "type": "job",
@@ -14,6 +57,54 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-b53c1402ecb736fd",
+      "type": "job",
+      "title": "I&WRD Gauge Reader Recruitment 2027 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://irrigation.mizoram.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/i-wrd-gauge-reader-gr-recruitment-2027-3086476",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "organization": "Irrigation & Water Resources Department (I&WRD), Aizawl, Mizoram",
+      "ageLimit": "18 to 35 years (as on 1 August 2026)",
+      "eligibility": "High School Leaving Certificate (HSLC), 2 years Surveying Course from a recognized Institution, and a pass in the Mizo Language Proficiency Test. The test is not needed for those who studied Mizo at Class 10 (HSLC) standard or higher in Mizoram, or Mizo as MIL outside Mizoram.",
+      "applicationFee": "is Rs. 150 for SC/ST/OBC. Selection is by test/Exam. Eligibility, dates and the steps to apply are given below. Key Points Last date: 15 January 2027 Vacancies: 3 How to apply: Offline, by post or in person as the notification says Fee: SC/ST/OBC: Rs. 150; Others (not SC/ST/OBC): Rs. 200; Candidates submitting a Disabi",
+      "notificationLink": "https://irrigation.mizoram.gov.in/uploads/attachments/2026/12/28a4c23300dd18e8003a0bfa8a00e475/gr-advertisment.pdf",
+      "officialLinks": [
+        {
+          "url": "https://irrigation.mizoram.gov.in/uploads/attachments/2026/12/28a4c23300dd18e8003a0bfa8a00e475/gr-advertisment.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://irrigation.mizoram.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://irrigation.mizoram.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-11-27",
+          "dateText": "27 November 2026"
+        },
+        {
+          "label": "Last Date of Submission",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        }
+      ]
     }
   ]
 }

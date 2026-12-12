@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:14:37.801Z",
-  "total": 2,
+  "generatedAt": "2026-12-11T18:15:22.373Z",
+  "total": 3,
   "jobs": [
     {
       "id": "competitor-freejobalert-3e0029ccab6b51ca",
@@ -54,6 +54,54 @@
           "label": "Cut-off date for eligibility and age",
           "date": "2027-01-31",
           "dateText": "31/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-95cbcf76f80089b5",
+      "type": "job",
+      "title": "WCSC&DWD Recruitment 2026 – Walkin for 15 Chairperson, Child Welfare Committee and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://sikkim.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/wcsc-dwd-recruitment-2026-chairperson-child-welfare-committee-3088011",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-05",
+      "publishedDate": "2026-12-05",
+      "organization": "Women, Child, Senior Citizen and Divyangjan Welfare Department (WCSC&DWD), Sikkim",
+      "ageLimit": "Above 30 years (at the time of an interview)",
+      "eligibility": "Minimum 07 years of experience of working with children in the field of education, health or welfare activities; OR a practicing professional with a degree in Child Psychology, Psychiatry, Law, Social Work, Sociology, Human Health, Human Development or Special Education for differently abled children (JJB: child psychology, psychiatry, sociology or law); OR a retired judicial officer (CWC posts). Age 30 years and above.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://sikkim.gov.in/uploads/EmploymentNotice/Employment_Notice_WCSC&DW_Department_20261205.pdf",
+      "officialLinks": [
+        {
+          "url": "https://sikkim.gov.in/uploads/EmploymentNotice/Employment_Notice_WCSC&DW_Department_20261205.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://sikkim.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://sikkim.gov.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-04",
+          "dateText": "4 December 2026"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
         }
       ]
     },

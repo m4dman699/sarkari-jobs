@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:14:37.801Z",
-  "total": 2,
+  "generatedAt": "2026-12-11T18:15:22.373Z",
+  "total": 4,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9ucHNjLm5hZ2FsYW5kLmdvdi5pbi9hcHBsaWNhbnQvb3Ry",
@@ -64,6 +64,91 @@
           "label": "Tentative Date of Interview",
           "date": "2026-12-18",
           "dateText": "18 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-589896ff108b23dd",
+      "type": "job",
+      "title": "NEMS Trainer of Teachers Recruitment 2026 – Apply Online for 18 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://forms.gle/TzrTJ8LSJHW2jCiZ9",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nems-trainer-of-teachers-tot-recruitment-2026-3087886",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-05",
+      "publishedDate": "2026-12-04",
+      "organization": "Nagaland Education Mission Society (NEMS), Kohima",
+      "eligibility": "MA with B.Ed; regular/mainstreamed in-service Government teachers (GT/PT), excluding Mathematics and Science teachers; minimum 5 years' classroom teaching experience; basic computer knowledge and ability to use ICT tools",
+      "notificationLink": "https://samagra.nagaland.gov.in/wp-content/uploads/2026/12/TOT.pdf",
+      "officialLinks": [
+        {
+          "url": "https://samagra.nagaland.gov.in/wp-content/uploads/2026/12/TOT.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://forms.gle/TzrTJ8LSJHW2jCiZ9",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://samagra.nagaland.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://forms.gle/TzrTJ8LSJHW2jCiZ9",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-04",
+          "dateText": "4 December 2026"
+        },
+        {
+          "label": "Last Date to fill Google form (12:00 noon)",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-2b227f75ff23ee09",
+      "type": "job",
+      "title": "NPSC Controller of Examinations Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://ipr.nagaland.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/npsc-controller-of-examinations-recruitment-2026-3080925",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "organization": "Nagaland Public Service Commission (NPSC); circular issued by the Government of Nagaland, Personnel & Administrative Reforms Department (Personnel 'B' Branch)",
+      "notificationLink": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261113-WA0032.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ipr.nagaland.gov.in/sites/default/files/2026-11/DOC-20261113-WA0032.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ipr.nagaland.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://ipr.nagaland.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-22",
+          "dateText": "22-12-2026"
         }
       ]
     }

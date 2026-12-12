@@ -15,6 +15,63 @@ function escapeHTML(value) {
   })[char]);
 }
 
+// ---------- State derivation ----------
+// Many feed records carry state: "See linked notice" (the competitor passes
+// could not read it), which left every per-state listing nearly empty. The
+// state below is derived only from words already in the record — its stated
+// state first, then the organisation name, then unambiguous commission
+// abbreviations, then the title. Anything without a signal stays null and is
+// never guessed into a state. Kept in sync with scraper/build-detail-pages.js
+// and scraper/scrape.js (this file runs in the browser and cannot require them).
+const STATE_ABBREV_PATTERNS = [
+  [/\bUPPSC\b|\bUPSSSC\b|\bUPESSC\b/i, 'Uttar Pradesh'],
+  [/\bBPSC\b|\bBPSSC\b|\bBSSC\b|\bCSBC\b/i, 'Bihar'],
+  [/\bRPSC\b|\bRSSB\b|\bRSMSSB\b/i, 'Rajasthan'],
+  [/\bMPPSC\b|\bMPESB\b|\bVyapam\b/i, 'Madhya Pradesh'],
+  [/\bTNPSC\b/i, 'Tamil Nadu'],
+  [/\bGPSC\b|\bGSSSB\b/i, 'Gujarat'],
+  [/\bHPSC\b|\bHSSC\b/i, 'Haryana'],
+  [/\bUKPSC\b|\bUKSSSC\b/i, 'Uttarakhand'],
+  [/\bOSSSC\b|\bOPSC\b/i, 'Odisha'],
+  [/\bAPSC\b/i, 'Assam'],
+  [/\bCGPSC\b/i, 'Chhattisgarh'],
+  [/\bJPSC\b|\bJSSC\b/i, 'Jharkhand'],
+  [/\bTPSC\b/i, 'Tripura'],
+  [/\bHPPSC\b/i, 'Himachal Pradesh'],
+  [/\bJKPSC\b|\bJKSSB\b/i, 'Jammu & Kashmir'],
+  [/\bDSSSB\b/i, 'Delhi'],
+  [/\bPPSC\b/i, 'Punjab'],
+  [/\bTSPSC\b|\bTGPRC\b/i, 'Telangana'],
+  [/\bWBPSC\b/i, 'West Bengal']
+];
+const CENTRAL_STATE_RE = /\bUPSC\b|\bSSC\b|\bIBPS\b|\bRBI\b|\bRRB\b|Railway|Reserve Bank|State Bank of India|\bSBI\b|Indian Army|Indian Navy|Indian Air Force|Border Security|\bBSF\b|CRPF|CISF|\bNTA\b|CBSE|Kendriya Vidyalaya|Supreme Court|India Post|Postal|All India/i;
+function derivedStateName(item) {
+  const names = (typeof STATES !== 'undefined') ? Object.values(STATES).map(s => s.name) : [];
+  const raw = String(item?.state || '').replace(/\s+/g, ' ').trim();
+  if (raw === 'All India' || names.includes(raw)) return raw;
+  const org = String(item?.organization || item?.source || item?.publisher || '');
+  const title = String(item?.title || '');
+  const orgLow = org.toLowerCase();
+  const byLength = [...names].sort((a, b) => b.length - a.length);
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(org)) return n; }
+    else if (orgLow.includes(n.toLowerCase())) return n;
+  }
+  const both = `${org} ${title}`;
+  for (const [pat, st] of STATE_ABBREV_PATTERNS) { if (pat.test(both)) return st; }
+  const titleLow = title.toLowerCase();
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(title)) return n; }
+    else if (titleLow.includes(n.toLowerCase())) return n;
+  }
+  if (CENTRAL_STATE_RE.test(both)) return 'All India';
+  return null;
+}
+function stateTagHTML(item) {
+  const st = derivedStateName(item);
+  return st ? `<span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(st)}</span>` : '';
+}
+
 function officialURL(value) {
   try {
     const url = new URL(String(value || ''));
@@ -335,7 +392,7 @@ function jobCardHTML(j) {
       <div class="job-card-heading">${portalMarkHTML(j)}<h3>${escapeHTML(cleanText(j.title))}</h3></div>
       <div class="job-meta">
         <span class="tag saff">${escapeHTML(cleanText(j.category))}</span>
-        <span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(j.state))}</span>
+        ${stateTagHTML(j)}
         ${j.publisher
           ? `<span class="tag tag-soft">From ${escapeHTML(cleanText(j.publisher))}</span><span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(j.organization || j.source))}</span>`
           : `<span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(j.source))}</span>`}
@@ -365,7 +422,7 @@ function announcementCardHTML(item) {
       <div class="job-card-heading">${portalMarkHTML(item)}<h3>${escapeHTML(cleanText(item.title))}</h3></div>
       <div class="job-meta">
         <span class="tag">${escapeHTML(cleanText(item.category))}</span>
-        <span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(item.state))}</span>
+        ${stateTagHTML(item)}
         ${item.publisher
           ? `<span class="tag tag-soft">From ${escapeHTML(cleanText(item.publisher))}</span><span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(item.organization || item.source))}</span>`
           : `<span class="tag tag-soft"><i class="tag-dot" aria-hidden="true"></i>${escapeHTML(cleanText(item.source))}</span>`}

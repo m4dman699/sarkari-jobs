@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:14:37.801Z",
-  "total": 8,
+  "generatedAt": "2026-12-11T18:15:22.373Z",
+  "total": 9,
   "jobs": [
     {
       "id": "competitor-freejobalert-970646f99b0c6abd",
@@ -141,6 +141,54 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-cd99abf0b0e0e877",
+      "type": "job",
+      "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://tidc.tripura.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/tidc-ltd-company-secretary-recruitment-2026-3089515",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Tripura Industrial Development Corporation Limited (TIDC Ltd.), Agartala",
+      "ageLimit": "Maximum 65 years",
+      "eligibility": "Qualified Company Secretary and member of the Institute of Company Secretaries of India (ICSI), with minimum 10 years of post qualification experience in corporate secretarial functions and statutory compliances",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://tidc.tripura.gov.in/upload/recruitments/1796907211.pdf",
+      "officialLinks": [
+        {
+          "url": "https://tidc.tripura.gov.in/upload/recruitments/1796907211.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://tidc.tripura.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://tidc.tripura.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        },
+        {
+          "label": "Notification Date (e-signed)",
+          "date": "2026-12-08",
+          "dateText": "8 December 2026"
+        },
+        {
+          "label": "Last Date of Receipt of Application (up to 5:30 PM)",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        }
+      ]
     }
   ]
 }

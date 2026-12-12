@@ -618,7 +618,7 @@ for (const item of payload.jobs || []) {
 <title>${title} | SarkariJobs+</title><meta name="description" content="${escapeHTML(descriptionFor(item, kind))}">
 <meta name="theme-color" content="#0a1128">
 <meta property="og:title" content="${title} | SarkariJobs+"><meta property="og:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta property="og:url" content="${canonical}"><meta property="og:type" content="article"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="${ogImage}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title} | SarkariJobs+"><meta name="twitter:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta name="twitter:image" content="${ogImage}">
-<link rel="canonical" href="${canonical}">${keepOutOfIndex ? '<meta name="robots" content="noindex, follow">' : ''}${faqLd}${breadcrumbLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="../../css/style.css?v=20261212-layout3"><link rel="stylesheet" href="../../css/detail.css?v=20261212-detail1">
+<link rel="canonical" href="${canonical}">${keepOutOfIndex ? '<meta name="robots" content="noindex, follow">' : ''}${faqLd}${breadcrumbLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="../../css/style.css?v=20261212-layout4"><link rel="stylesheet" href="../../css/detail.css?v=20261212-detail1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -892,7 +892,7 @@ const indexHtml = `<!doctype html>
 <title>All government job listings, admit cards and results | SarkariJobs+</title><meta name="description" content="Complete index of every live government job notification, admit card and result tracked by SarkariJobs+ — ${entries.length} listings, each with key dates and the official source link.">
 <meta name="theme-color" content="#0a1128">
 <meta property="og:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta property="og:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta property="og:url" content="${indexCanonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta name="twitter:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta name="twitter:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp">
-<link rel="canonical" href="${indexCanonical}">${indexLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="js/analytics-config.js?v=20261022"></script><script src="js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="css/style.css?v=20261212-layout3"><link rel="stylesheet" href="css/detail.css?v=20261212-detail1">
+<link rel="canonical" href="${indexCanonical}">${indexLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="js/analytics-config.js?v=20261022"></script><script src="js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="css/style.css?v=20261212-layout4"><link rel="stylesheet" href="css/detail.css?v=20261212-detail1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -1068,6 +1068,56 @@ const stateSlugByName = new Map();
   while ((match = pair.exec(data))) stateSlugByName.set(match[1].trim(), match[2]);
 }
 
+// Most feed records carry state:"See linked notice", which emptied every
+// per-state group. Derive the state only from words already in the record:
+// stated state → organisation name → unambiguous commission abbreviations →
+// title → central bodies ("All India"). No signal → null (never guessed).
+// Kept in sync with js/main.js (derivedStateName) and scraper/scrape.js.
+const STATE_ABBREV_PATTERNS = [
+  [/\bUPPSC\b|\bUPSSSC\b|\bUPESSC\b/i, 'Uttar Pradesh'],
+  [/\bBPSC\b|\bBPSSC\b|\bBSSC\b|\bCSBC\b/i, 'Bihar'],
+  [/\bRPSC\b|\bRSSB\b|\bRSMSSB\b/i, 'Rajasthan'],
+  [/\bMPPSC\b|\bMPESB\b|\bVyapam\b/i, 'Madhya Pradesh'],
+  [/\bTNPSC\b/i, 'Tamil Nadu'],
+  [/\bGPSC\b|\bGSSSB\b/i, 'Gujarat'],
+  [/\bHPSC\b|\bHSSC\b/i, 'Haryana'],
+  [/\bUKPSC\b|\bUKSSSC\b/i, 'Uttarakhand'],
+  [/\bOSSSC\b|\bOPSC\b/i, 'Odisha'],
+  [/\bAPSC\b/i, 'Assam'],
+  [/\bCGPSC\b/i, 'Chhattisgarh'],
+  [/\bJPSC\b|\bJSSC\b/i, 'Jharkhand'],
+  [/\bTPSC\b/i, 'Tripura'],
+  [/\bHPPSC\b/i, 'Himachal Pradesh'],
+  [/\bJKPSC\b|\bJKSSB\b/i, 'Jammu & Kashmir'],
+  [/\bDSSSB\b/i, 'Delhi'],
+  [/\bPPSC\b/i, 'Punjab'],
+  [/\bTSPSC\b|\bTGPRC\b/i, 'Telangana'],
+  [/\bWBPSC\b/i, 'West Bengal']
+];
+const CENTRAL_STATE_RE = /\bUPSC\b|\bSSC\b|\bIBPS\b|\bRBI\b|\bRRB\b|Railway|Reserve Bank|State Bank of India|\bSBI\b|Indian Army|Indian Navy|Indian Air Force|Border Security|\bBSF\b|CRPF|CISF|\bNTA\b|CBSE|Kendriya Vidyalaya|Supreme Court|India Post|Postal|All India/i;
+const derivedStateName = item => {
+  const names = [...stateSlugByName.keys()];
+  const raw = String(item?.state || '').replace(/\s+/g, ' ').trim();
+  if (raw === 'All India' || names.includes(raw)) return raw;
+  const org = String(item?.organization || item?.source || item?.publisher || '');
+  const title = String(item?.title || '');
+  const orgLow = org.toLowerCase();
+  const byLength = [...names].sort((a, b) => b.length - a.length);
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(org)) return n; }
+    else if (orgLow.includes(n.toLowerCase())) return n;
+  }
+  const both = `${org} ${title}`;
+  for (const [pat, st] of STATE_ABBREV_PATTERNS) { if (pat.test(both)) return st; }
+  const titleLow = title.toLowerCase();
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(title)) return n; }
+    else if (titleLow.includes(n.toLowerCase())) return n;
+  }
+  if (CENTRAL_STATE_RE.test(both)) return 'All India';
+  return null;
+};
+
 // Upcoming deadlines first, then records with no date, then closed ones — the
 // same order the client-rendered hubs use, so the static and dynamic views of
 // one page do not disagree.
@@ -1108,7 +1158,7 @@ const indexIntro = (group, dimension) => {
   const values = group.entries.map(entry => entry.item);
   const dated = values.filter(item => item.lastDate).length;
   const upcoming = values.filter(item => item.lastDate && String(item.lastDate).slice(0, 10) >= feedDay).length;
-  const states = new Set(values.map(item => String(item.state || '').replace(/\s+/g, ' ').trim()).filter(value => value && !/^see linked notice$/i.test(value)));
+  const states = new Set(values.map(item => derivedStateName(item)).filter(Boolean));
   const categories = new Set(values.map(item => String(item.category || '').replace(/\s+/g, ' ').trim()).filter(Boolean));
   const scope = dimension === 'category'
     ? (states.size === 0 ? 'no state or UT named in the feed' : `${states.size} ${states.size === 1 ? 'state or UT' : 'states and UTs'}`)
@@ -1207,8 +1257,8 @@ writeGroupedPage({
 });
 
 const stateGroups = [...jobEntries.reduce((map, entry) => {
-  const name = String(entry.item.state || '').replace(/\s+/g, ' ').trim();
-  if (!name || /^see linked notice$/i.test(name)) return map;
+  const name = derivedStateName(entry.item);
+  if (!name) return map;
   if (!map.has(name)) map.set(name, []);
   map.get(name).push(entry);
   return map;

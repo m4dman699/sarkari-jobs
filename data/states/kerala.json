@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:14:37.801Z",
-  "total": 9,
+  "generatedAt": "2026-12-11T18:15:22.373Z",
+  "total": 33,
   "jobs": [
     {
       "id": "competitor-freejobalert-94e2555157ab67c3",
@@ -43,6 +43,43 @@
           "label": "Date of notification",
           "date": "2026-12-03",
           "dateText": "03-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-de231a84c8943adc",
+      "type": "job",
+      "title": "CUK Guest Faculty Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.cukerala.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cuk-guest-faculty-recruitment-2026-3089474",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Central University of Kerala (CUK)",
+      "lastDate": "2026-12-13",
+      "vacancies": "1",
+      "notificationLink": "https://cukerala.ac.in/Uploads/PDFs/527174Notification_.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cukerala.ac.in/Uploads/PDFs/527174Notification_.pdf",
+          "label": "CUK Guest Faculty Notification PDF"
+        },
+        {
+          "url": "https://www.cukerala.ac.in",
+          "label": "Central University of Kerala Official Website"
+        }
+      ],
+      "officialLink": "https://www.cukerala.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-13",
+          "dateText": "13.12.2026"
         }
       ]
     },
@@ -145,6 +182,60 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-e956c64626289a01",
+      "type": "job",
+      "title": "GEC Kozhikode Computer Systems Technician Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Railways",
+      "state": "See linked notice",
+      "link": "https://geckkd.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gec-kozhikode-computer-systems-technician-recruitment-2026-3089851",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-11",
+      "publishedDate": "2026-12-11",
+      "organization": "Government Engineering College, Kozhikode (GEC Kozhikode), Kerala",
+      "lastDate": "2026-12-14",
+      "ageLimit": "Maximum 30 years (as on the date of interview)",
+      "eligibility": "First Class Diploma in Computer Science and Engineering / Computer Hardware Engineering / Allied fields",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://geckkd.etlab.in/uploads/webnews/files/1_2026-12-11_17969682250.pdf",
+      "officialLinks": [
+        {
+          "url": "https://geckkd.etlab.in/uploads/webnews/files/1_2026-12-11_17969682250.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://geckkd.ac.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://geckkd.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-07",
+          "dateText": "7 December 2026"
+        },
+        {
+          "label": "Last date to apply through the college website",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Walk-in interview (10:30 a.m.)",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        }
+      ]
+    },
+    {
       "id": "competitor-freejobalert-897aa902055a3ec5",
       "type": "job",
       "title": "Kerala PSC Recruitment 2026 - Apply Online for 39 Field Supervisor, LD Clerk and More Posts",
@@ -238,6 +329,148 @@
           "label": "Last Date to Apply",
           "date": "2026-12-17",
           "dateText": "17 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e67beb28262a648f",
+      "type": "job",
+      "title": "DUK Recruitment 2026 – Apply Online for 2 Placement Officer, Admissions and Outreach Executive Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.duk.ac.in/careers",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/duk-recruitment-2026-placement-officer-3087296",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-04",
+      "publishedDate": "2026-12-03",
+      "organization": "Kerala University of Digital Sciences, Innovation and Technology",
+      "lastDate": "2026-12-18",
+      "vacancies": "2",
+      "ageLimit": "Varies by post",
+      "notificationLink": "https://duk.ac.in/data/2026/12/Notification-KUDSIT-568-AD_AIII-2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.duk.ac.in/careers",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://duk.ac.in/data/2026/12/Notification-KUDSIT-568-AD_AIII-2026.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.duk.ac.in/careers",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-18",
+          "dateText": "18/12/2026"
+        },
+        {
+          "label": "Date of notification",
+          "date": "2026-11-30",
+          "dateText": "30.11.2026"
+        },
+        {
+          "label": "Last date to submit online application",
+          "date": "2026-12-18",
+          "dateText": "18/12/2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-3e7d281ca563c034",
+      "type": "job",
+      "title": "BFK Recruitment 2026 – Apply Offline for 5 Site Supervisor, Assistant Engineer and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://cmd.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/bfk-recruitment-2026-site-supervisor-assistant-engineer-3087035",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-03",
+      "publishedDate": "2026-12-02",
+      "organization": "Bhavanam Foundation Kerala (A Government of Kerala Undertaking)",
+      "lastDate": "2026-12-19",
+      "vacancies": "5",
+      "notificationLink": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-for-the-post-of-AEs-AM-and-SS-1-4.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-for-the-post-of-AEs-AM-and-SS-1-4.pdf",
+          "label": "BFK Recruitment 2026 Notification PDF"
+        },
+        {
+          "url": "https://cmd.kerala.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://cmd.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-19",
+          "dateText": "19/12/2026, 5.00 PM (IST)"
+        },
+        {
+          "label": "Date of Notification",
+          "date": "2026-12-01",
+          "dateText": "01 December 2026"
+        },
+        {
+          "label": "Last Date to Submit Application",
+          "date": "2026-12-19",
+          "dateText": "19/12/2026, 5.00 PM (IST)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7bb363d7be5f1b67",
+      "type": "job",
+      "title": "KESNIK Finishing School for Skill Improvement Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.nirmithi.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kesnik-finishing-school-for-skill-improvement-recruitment-2026-3088315",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-07",
+      "publishedDate": "2026-12-07",
+      "organization": "Kerala State Nirmithi Kendra (KESNIK)",
+      "lastDate": "2026-12-19",
+      "vacancies": "1",
+      "notificationLink": "https://statenirmithi.kerala.gov.in/wp-content/uploads/2026/12/Site-Finishing-School.pdf",
+      "officialLinks": [
+        {
+          "url": "https://statenirmithi.kerala.gov.in/wp-content/uploads/2026/12/Site-Finishing-School.pdf",
+          "label": "KESNIK Finishing School Official Notification PDF"
+        },
+        {
+          "url": "https://www.nirmithi.kerala.gov.in",
+          "label": "Kerala State Nirmithi Kendra Official Website"
+        }
+      ],
+      "officialLink": "https://www.nirmithi.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-19",
+          "dateText": "19.12.2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-07",
+          "dateText": "07.12.2026"
+        },
+        {
+          "label": "Last date to submit application",
+          "date": "2026-12-19",
+          "dateText": "19.12.2026"
         }
       ]
     },
@@ -358,6 +591,391 @@
       "openDate": "2026-12-04"
     },
     {
+      "id": "competitor-freejobalert-c83d5fcb058e5450",
+      "type": "job",
+      "title": "SI-MET Recruitment 2026 – Apply Offline for 4 Professor and Nursing Professor Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Police",
+      "state": "See linked notice",
+      "link": "https://www.simet.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/si-met-recruitment-2026-professor-and-nursing-professor-3089906",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-11",
+      "publishedDate": "2026-12-11",
+      "organization": "State Institute of Medical Education and Technology (SI-MET), a Government of Kerala Undertaking",
+      "lastDate": "2026-12-26",
+      "vacancies": "4",
+      "ageLimit": "Maximum age limit up to 58 years",
+      "applicationFee": "Rs 1000/- (General); Rs 500/- (SC/ST)",
+      "notificationLink": "https://simet.in/storage/2026/12/Professor-Palakkad-malappuram.pdf",
+      "officialLinks": [
+        {
+          "url": "https://simet.in/storage/2026/12/Professor-Palakkad-malappuram.pdf",
+          "label": "SI-MET Professor Notification PDF"
+        },
+        {
+          "url": "https://www.simet.in",
+          "label": "SI-MET Official Website"
+        }
+      ],
+      "officialLink": "https://www.simet.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-26",
+          "dateText": "26.12.2026 before 5 pm"
+        },
+        {
+          "label": "Date of notification",
+          "date": "2026-12-11",
+          "dateText": "11.12.2026"
+        },
+        {
+          "label": "Last date to receive application",
+          "date": "2026-12-26",
+          "dateText": "26.12.2026 before 5 pm"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-3686be2deca9e59e",
+      "type": "job",
+      "title": "CDB Chief Coconut Development Officer Recruitment 2027 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.coconutboard.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cdb-chief-coconut-development-officer-recruitment-2027-3083742",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-23",
+      "publishedDate": "2026-11-23",
+      "organization": "Coconut Development Board (CDB), Kochi, Kerala",
+      "lastDate": "2027-01-07",
+      "ageLimit": "Maximum 56 years (as on the closing date of receipt of applications)",
+      "eligibility": "Master's Degree in Horticulture or Agriculture or Plant Sciences of a recognized University or equivalent, knowledge of all aspects of coconut cultivation, marketing and processing, and ten years' experience in agricultural research/development, extension, processing, marketing work with particular reference to coconut. Deputation candidates must also hold an analogous post or have 5 years' regular service in Level-11.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://coconutboard.gov.in/docs/ccdo2026-empnews.pdf",
+      "officialLinks": [
+        {
+          "url": "https://coconutboard.gov.in/docs/ccdo2026-empnews.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.coconutboard.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.coconutboard.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-11ee032a12a3df10",
+      "type": "job",
+      "title": "KMRL Deputy General Manager Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://kochimetro.org",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kmrl-deputy-general-manager-it-e4-recruitment-2026-3086466",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "organization": "Kochi Metro Rail Limited (KMRL), a 50:50 Joint Venture of Government of India and Government of Kerala",
+      "vacancies": "1",
+      "notificationLink": "https://kochimetro.org/careers/site_media/notifications/222.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kochimetro.org",
+          "label": "Apply Online – KMRL Application Form"
+        },
+        {
+          "url": "https://kochimetro.org/careers/site_media/notifications/222.pdf",
+          "label": "KMRL Official Notification PDF"
+        },
+        {
+          "url": "https://www.jnport.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "http://onlinevacancy.shipmin.nic.in",
+          "label": "Apply Online on OAP"
+        },
+        {
+          "url": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/683",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://kochimetro.org",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        }
+      ],
+      "lastDate": "2027-01-07",
+      "eligibility": "01.02.2027"
+    },
+    {
+      "id": "competitor-freejobalert-bdc97c8ee34619ed",
+      "type": "job",
+      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://kpesrb.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-recruitment-2026-apply-online-3089460",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Kerala Public Enterprises (Selection & Recruitment) Board, for Kerala State Electronics Development Corporation Limited (Category of the PSU: B)",
+      "lastDate": "2027-01-10",
+      "vacancies": "1",
+      "ageLimit": "Maximum age of 45 years as on the date of Notification",
+      "applicationFee": "Rs. 1000/-; for SC/ST candidates Rs. 250/-",
+      "notificationLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/042-2026-Assistant-Manager-Keltron-Marketing-Office-Mumbai-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kpesrb.kerala.gov.in",
+          "label": "Apply Online for Assistant Manager"
+        },
+        {
+          "url": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/042-2026-Assistant-Manager-Keltron-Marketing-Office-Mumbai-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+          "label": "Official Notification PDF (Category No. 042/2026)"
+        }
+      ],
+      "officialLink": "https://kpesrb.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        },
+        {
+          "label": "Opening Date",
+          "date": "2026-12-10",
+          "dateText": "10-12-2026"
+        },
+        {
+          "label": "Closing Date",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-d21d213b953f49a5",
+      "type": "job",
+      "title": "KELTRON Senior Engineer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://kpesrb.kerala.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/keltron-senior-engineer-electronics-recruitment-2026-3089442",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Kerala State Electronics Development Corporation Limited (Category B PSU), recruitment by Kerala Public Enterprises (Selection & Recruitment) Board",
+      "lastDate": "2027-01-10",
+      "vacancies": "3",
+      "ageLimit": "Maximum age of 40 years as on the date of Notification",
+      "applicationFee": "Rs. 1000/-; for SC/ST candidates Rs. 250/-",
+      "notificationLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kpesrb.kerala.gov.in/",
+          "label": "Apply Online for KELTRON Senior Engineer (Electronics)"
+        },
+        {
+          "url": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/045-2026-Senior-Engineer-Electronics-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+          "label": "KELTRON Senior Engineer (Electronics) Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://kpesrb.kerala.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        },
+        {
+          "label": "Opening Date",
+          "date": "2026-12-10",
+          "dateText": "10-12-2026"
+        },
+        {
+          "label": "Closing Date",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7d66156b0661999f",
+      "type": "job",
+      "title": "KPESRB Deputy Engineer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://kpesrb.kerala.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kpesrb-deputy-engineer-mechanical-recruitment-2026-3089426",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Kerala Public Enterprises (Selection & Recruitment) Board",
+      "lastDate": "2027-01-10",
+      "vacancies": "2",
+      "ageLimit": "Maximum 40 years as on the date of Notification",
+      "applicationFee": "Rs. 600/-; SC/ST candidates Rs. 150/-",
+      "notificationLink": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/044-2026-Deputy-Engineer-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kpesrb.kerala.gov.in/",
+          "label": "Apply Online for Deputy Engineer (Mechanical)"
+        },
+        {
+          "url": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/044-2026-Deputy-Engineer-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+          "label": "Official Notification PDF (Category No. 044/2026)"
+        }
+      ],
+      "officialLink": "https://kpesrb.kerala.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        },
+        {
+          "label": "Opening Date",
+          "date": "2026-12-10",
+          "dateText": "10-12-2026"
+        },
+        {
+          "label": "Closing Date",
+          "date": "2027-01-10",
+          "dateText": "10-01-2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-5a7d597f776f3c10",
+      "type": "job",
+      "title": "KSMC Clerk/Typist Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Banking",
+      "state": "See linked notice",
+      "link": "https://www.medicalcouncil.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ksmc-clerk-typist-recruitment-2026-3085077",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-27",
+      "publishedDate": "2026-11-27",
+      "organization": "Kerala State Medical Councils",
+      "vacancies": "1",
+      "eligibility": "Qualification of the similar post in Government service",
+      "notificationLink": "https://medicalcouncil.kerala.gov.in/wp-content/uploads/2026/11/KSMC_2420_A1_Clerk_typist.pdf",
+      "officialLinks": [
+        {
+          "url": "https://medicalcouncil.kerala.gov.in/wp-content/uploads/2026/11/KSMC_2420_A1_Clerk_typist.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.medicalcouncil.kerala.gov.in",
+          "label": "Kerala State Medical Councils Official Website"
+        }
+      ],
+      "officialLink": "https://www.medicalcouncil.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026, 5.00 PM (application must reach by this time)"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-11-26",
+          "dateText": "26-11-2026"
+        },
+        {
+          "label": "Last date for receipt of applications",
+          "date": "2026-12-11",
+          "dateText": "11-12-2026, 5.00 PM"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-33de32a462804e56",
+      "type": "job",
+      "title": "MGU Medical Lab Technologist Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://mgu.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mgu-medical-lab-technologist-recruitment-2026-3085107",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-27",
+      "publishedDate": "2026-11-27",
+      "organization": "Mahatma Gandhi University (MGU), Kottayam, Kerala",
+      "ageLimit": "Maximum 36 years (as on 1 January 2026)",
+      "eligibility": "B.Sc. M.L.T. with work experience in the related field",
+      "applicationFee": "is mentioned in the notification",
+      "officialLinks": [
+        {
+          "url": "https://mgu.ac.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://mgu.ac.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-11-26",
+          "dateText": "26 November 2026"
+        },
+        {
+          "label": "Reporting with documents at 10:00 AM",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Walk-in interview at 11:00 AM",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        }
+      ]
+    },
+    {
       "id": "competitor-freejobalert-ca98dc41fec7990a",
       "type": "job",
       "title": "University of Kerala Technical Officer Recruitment 2026 – Walkin",
@@ -389,6 +1007,150 @@
           "label": "Walk-in Date",
           "date": "2026-12-05",
           "dateText": "05.12.2026 (Saturday)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-892d584c2e454e2b",
+      "type": "job",
+      "title": "Directorate of Social Justice Recruitment 2026 – Apply Offline for 55 Clerk, Deputy Director and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Banking",
+      "state": "See linked notice",
+      "link": "https://prd.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/directorate-of-social-justice-recruitment-2026-clerk-3085665",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-29",
+      "publishedDate": "2026-11-28",
+      "organization": "Office of the Director of Social Justice (Directorate of Social Justice), Thiruvananthapuram, Kerala",
+      "eligibility": "Educational qualification not specified. Open to state government employees serving in various departments in a similar pay scale, with NOC from the parent department.",
+      "notificationLink": "https://prd.kerala.gov.in/storage/pdf/document-19_0.pdf",
+      "officialLinks": [
+        {
+          "url": "https://prd.kerala.gov.in/storage/pdf/document-19_0.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://prd.kerala.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://prd.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-11-13",
+          "dateText": "13 November 2026"
+        },
+        {
+          "label": "Last Date to Send Applications",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-2800a0a57fccec33",
+      "type": "job",
+      "title": "GEC Idukki Research Assistant Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.gecidukki.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gec-idukki-research-assistant-recruitment-2026-3085361",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-11-29",
+      "publishedDate": "2026-11-28",
+      "organization": "Government Engineering College, Idukki (GEC Idukki), Painavu, Idukki, Kerala",
+      "eligibility": "First class B.Tech in Computer Science and Engineering (CSE), Information Technology (IT), Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), Mechanical Engineering (ME) or Robotics and Artificial Intelligence",
+      "notificationLink": "https://gecidukki.ac.in/pageimages/UHKV48A2.pdf",
+      "officialLinks": [
+        {
+          "url": "https://gecidukki.ac.in/pageimages/UHKV48A2.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.gecidukki.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.gecidukki.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-11-30",
+          "dateText": "30 November 2026"
+        },
+        {
+          "label": "Skill Test and Interview",
+          "date": "2026-11-30",
+          "dateText": "30 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-154a233f18f7260d",
+      "type": "job",
+      "title": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "http://spicesboard.in/recruitment/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/spices-board-recruitment-2026-trainee-3086987",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-03",
+      "publishedDate": "2026-12-02",
+      "organization": "Spices Board, Kochi, Kerala",
+      "ageLimit": "Maximum 30 years (as on the last date for submission of online application)",
+      "eligibility": "BSc in Chemistry or BSc with Chemistry as a major subject (QEL Chemistry); BSc in Microbiology or BSc with Microbiology as a major subject (QEL Microbiology)",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.indianspices.com/sites/default/files/Notification%20Traine%20QEL%20Kochi.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.indianspices.com/sites/default/files/Notification%20Traine%20QEL%20Kochi.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://spicesboard.in/recruitment/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.indianspices.com",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "http://spicesboard.in/recruitment/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-02",
+          "dateText": "2 December 2026"
+        },
+        {
+          "label": "Last Date for Online Application",
+          "date": "2026-12-10",
+          "dateText": "10 December 2026"
+        },
+        {
+          "label": "Document Verification and Written Test",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
         }
       ]
     },
@@ -437,6 +1199,373 @@
           "label": "Submission of Application- Closing Date",
           "date": "2026-12-10",
           "dateText": "10 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-be6a585bbad9dc8a",
+      "type": "job",
+      "title": "KSCSTE Recruitment 2026 – Walkin for 4 Program Assistant, Programme Lead and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.kscste.kerala.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kscste-recruitment-2026-program-assistant-programme-lead-3088334",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-07",
+      "publishedDate": "2026-12-07",
+      "organization": "Kerala State Council for Science, Technology and Environment (KSCSTE), Thiruvananthapuram",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Post-wise: M.Sc./B.Tech./BE for Programme Lead; graduate for Data Associate; PG Diploma or PG degree for Content Developer; graduate, XII pass or GSDP trained graduate for Program Assistant, with experience as specified.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://kscste.kerala.gov.in/storage/2026/12/EIACP_Noti_Dec26.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kscste.kerala.gov.in/storage/2026/12/EIACP_Noti_Dec26.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.kscste.kerala.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.kscste.kerala.gov.in",
+      "milestones": [
+        {
+          "label": "Walk-in Dates",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026, 22 December 2026"
+        },
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-07",
+          "dateText": "7 December 2026"
+        },
+        {
+          "label": "Walk-in Interview: Programme Lead and Data Associate",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Walk-in Interview: Content Developer and Program Assistant",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-0d274db71d90eefc",
+      "type": "job",
+      "title": "College of Engineering Chengannur Assistant Professor Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://ceconline.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cec-assistant-professor-computer-recruitment-2026-3088225",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-07",
+      "publishedDate": "2026-12-07",
+      "organization": "College of Engineering Chengannur (CEC), Kerala",
+      "ageLimit": "As per Government norms",
+      "eligibility": "BE/B.Tech in Computer Engineering / Information Technology along with ME/M.Tech degree, with first class in either one of them",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ceconline.edu/wpdata/interview/guestfaculty512.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ceconline.edu/wpdata/interview/guestfaculty512.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ceconline.edu",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://ceconline.edu",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
+        },
+        {
+          "label": "Test / Interview (Walk-in)",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7ec89bef89ce58b0",
+      "type": "job",
+      "title": "CEC Security Guard Recruitment 2026 – Walk-in",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://ceconline.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cec-security-guard-recruitment-2026-3088752",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "organization": "College of Engineering Chengannur (CEC), Kerala",
+      "ageLimit": "Below 60 years",
+      "eligibility": "Ex-servicemen who have worked in the Military or Police departments; preference for those with work experience in this field",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ceconline.edu/wpdata/interview/security812.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ceconline.edu/wpdata/interview/security812.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ceconline.edu",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://ceconline.edu",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-07",
+          "dateText": "7 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-cdeb628379f7c015",
+      "type": "job",
+      "title": "RCC Assistant Internal Audit Officer Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.rcctvm.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/rcc-assistant-internal-audit-officer-recruitment-2026-3088660",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-08",
+      "publishedDate": "2026-12-08",
+      "organization": "Regional Cancer Centre, Thiruvananthapuram (RCC), Kerala",
+      "ageLimit": "Maximum 60 years (as on 1 January 2026)",
+      "eligibility": "B.Com Degree from a recognized University with minimum 60% marks; passed CA/ICWA inter examination; knowledge in computer operation; at least three years experience in a reputable Government/Autonomous Institution.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification-Asst%20Internal%20Audit%20Officer-1796713264872895989.pdf",
+      "officialLinks": [
+        {
+          "url": "https://rcctvm.gov.in/uploads/Downloadtemsuppy/Notification-Asst%20Internal%20Audit%20Officer-1796713264872895989.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.rcctvm.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.rcctvm.gov.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-04",
+          "dateText": "4 December 2026"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7319279281be01b4",
+      "type": "job",
+      "title": "CEC Assistant Professor (Chemistry) Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://ceconline.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cec-assistant-professor-chemistry-recruitment-2026-3089087",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-09",
+      "publishedDate": "2026-12-09",
+      "organization": "College of Engineering Chengannur (CEC), Kerala",
+      "ageLimit": "As per Government norms",
+      "eligibility": "As per UGC norms",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ceconline.edu/wpdata/interview/chemistry.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ceconline.edu/wpdata/interview/chemistry.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ceconline.edu",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://ceconline.edu",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-16",
+          "dateText": "16 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-08",
+          "dateText": "8 December 2026"
+        },
+        {
+          "label": "Test / Interview",
+          "date": "2026-12-16",
+          "dateText": "16 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9f80f5ffe4593828",
+      "type": "job",
+      "title": "MGU Aaya Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://mgu.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mgu-aaya-caretaker-recruitment-2026-3089470",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Mahatma Gandhi University (MGU), Kottayam, Kerala",
+      "ageLimit": "Maximum 50 years",
+      "eligibility": "Class 7 pass and relevant experience",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.mgu.ac.in/uploads/2026/12/MGU-PRESS-RELEASE-2026-December-9.pdf?x53860=",
+      "officialLinks": [
+        {
+          "url": "https://www.mgu.ac.in/uploads/2026/12/MGU-PRESS-RELEASE-2026-December-9.pdf?x53860=",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://mgu.ac.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://mgu.ac.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Last date to submit application and copies of documents",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-96b8d22226a115b8",
+      "type": "job",
+      "title": "KAU Assistant Professor (Agricultural Statistics) Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://kau.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kau-assistant-professor-agricultural-statistics-recruitment-2026-3089466",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Kerala Agricultural University, College of Agriculture, Vellanikkara",
+      "vacancies": "3",
+      "ageLimit": "Not above 50 years as on 01.01.2026",
+      "notificationLink": "https://www.kau.in/sites/default/files/announcements/stat.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kau.in/sites/default/files/announcements/stat.pdf",
+          "label": "KAU Assistant Professor Notification PDF"
+        },
+        {
+          "url": "https://kau.in/",
+          "label": "Kerala Agricultural University Official Website"
+        }
+      ],
+      "officialLink": "https://kau.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-19",
+          "dateText": "19/12/2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-a5f2132572008272",
+      "type": "job",
+      "title": "KAU Recruitment 2026 – Walkin for 13 Project Associate, Skilled Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.kau.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kau-recruitment-2026-walkin-for-13-project-associate-skilled-assistant-posts-3089413",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-10",
+      "publishedDate": "2026-12-10",
+      "organization": "Kerala Agricultural University, Agricultural Research Station, Mannuthy",
+      "vacancies": "13",
+      "ageLimit": "Maximum 40 years",
+      "notificationLink": "https://www.kau.in/sites/default/files/announcements/b.1834.2026_0001_0001.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kau.in/sites/default/files/announcements/b.1834.2026_0001_0001.pdf",
+          "label": "KAU ARS Mannuthy Walk-in Notification PDF"
+        },
+        {
+          "url": "https://www.kau.in",
+          "label": "Kerala Agricultural University Official Website"
+        }
+      ],
+      "officialLink": "https://www.kau.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-18",
+          "dateText": "18.12.2026"
         }
       ]
     }

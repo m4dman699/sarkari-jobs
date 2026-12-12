@@ -12,6 +12,56 @@ const cheerio = require('cheerio');
 const { fetchPage, extractJobs, extractMeghalayaJobs, extractEmploymentNewsJobs, extractISROJobs, extractPuducherryJobs, SOURCES, STATE_SOURCES, classifyJob, isStale, isGenericJobTitle } = require('./sources');
 
 const OUT = path.join(__dirname, '..', 'data', 'jobs.json');
+
+// Most records carry state:"See linked notice", so an exact match on the raw
+// field left per-state files nearly empty. Derive the state only from words
+// already in the record (stated state → organisation → commission
+// abbreviations → title → central bodies). Kept in sync with js/main.js
+// (derivedStateName) and scraper/build-detail-pages.js.
+const STATE_ABBREV_PATTERNS = [
+  [/\bUPPSC\b|\bUPSSSC\b|\bUPESSC\b/i, 'Uttar Pradesh'],
+  [/\bBPSC\b|\bBPSSC\b|\bBSSC\b|\bCSBC\b/i, 'Bihar'],
+  [/\bRPSC\b|\bRSSB\b|\bRSMSSB\b/i, 'Rajasthan'],
+  [/\bMPPSC\b|\bMPESB\b|\bVyapam\b/i, 'Madhya Pradesh'],
+  [/\bTNPSC\b/i, 'Tamil Nadu'],
+  [/\bGPSC\b|\bGSSSB\b/i, 'Gujarat'],
+  [/\bHPSC\b|\bHSSC\b/i, 'Haryana'],
+  [/\bUKPSC\b|\bUKSSSC\b/i, 'Uttarakhand'],
+  [/\bOSSSC\b|\bOPSC\b/i, 'Odisha'],
+  [/\bAPSC\b/i, 'Assam'],
+  [/\bCGPSC\b/i, 'Chhattisgarh'],
+  [/\bJPSC\b|\bJSSC\b/i, 'Jharkhand'],
+  [/\bTPSC\b/i, 'Tripura'],
+  [/\bHPPSC\b/i, 'Himachal Pradesh'],
+  [/\bJKPSC\b|\bJKSSB\b/i, 'Jammu & Kashmir'],
+  [/\bDSSSB\b/i, 'Delhi'],
+  [/\bPPSC\b/i, 'Punjab'],
+  [/\bTSPSC\b|\bTGPRC\b/i, 'Telangana'],
+  [/\bWBPSC\b/i, 'West Bengal']
+];
+const CENTRAL_STATE_RE = /\bUPSC\b|\bSSC\b|\bIBPS\b|\bRBI\b|\bRRB\b|Railway|Reserve Bank|State Bank of India|\bSBI\b|Indian Army|Indian Navy|Indian Air Force|Border Security|\bBSF\b|CRPF|CISF|\bNTA\b|CBSE|Kendriya Vidyalaya|Supreme Court|India Post|Postal|All India/i;
+const STATE_NAMES = [...new Set(STATE_SOURCES.map(src => src.state).filter(Boolean))];
+const derivedStateName = item => {
+  const raw = String(item?.state || '').replace(/\s+/g, ' ').trim();
+  if (raw === 'All India' || STATE_NAMES.includes(raw)) return raw;
+  const org = String(item?.organization || item?.source || item?.publisher || '');
+  const title = String(item?.title || '');
+  const orgLow = org.toLowerCase();
+  const byLength = [...STATE_NAMES].sort((a, b) => b.length - a.length);
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(org)) return n; }
+    else if (orgLow.includes(n.toLowerCase())) return n;
+  }
+  const both = `${org} ${title}`;
+  for (const [pat, st] of STATE_ABBREV_PATTERNS) { if (pat.test(both)) return st; }
+  const titleLow = title.toLowerCase();
+  for (const n of byLength) {
+    if (n === 'Delhi') { if (/(?<!new )\bdelhi\b/i.test(title)) return n; }
+    else if (titleLow.includes(n.toLowerCase())) return n;
+  }
+  if (CENTRAL_STATE_RE.test(both)) return 'All India';
+  return null;
+};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const CONCURRENCY = 6;
 const REQUEST_GAP_MS = 300;
@@ -146,7 +196,7 @@ async function main() {
   let stateFileCount = 0;
   for (const slug of new Set(STATE_SOURCES.map(src => src.slug))) {
     const stateName = STATE_SOURCES.find(src => src.slug === slug)?.state;
-    const own = unique.filter(j => j.state === stateName && (!j.type || j.type === 'job'));
+    const own = unique.filter(j => derivedStateName(j) === stateName && (!j.type || j.type === 'job'));
     fs.writeFileSync(
       path.join(statesDir, `${slug}.json`),
       JSON.stringify({ generatedAt: payload.generatedAt, total: own.length, jobs: own }, null, 2)

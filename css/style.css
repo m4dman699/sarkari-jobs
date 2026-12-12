@@ -589,6 +589,10 @@ nav a:hover::after { width: 100%; }
 }
 .detail-hero.catalog-hero h1 { max-width: 20ch; }
 .catalog-hero .psc-pill:empty { display: none; }
+/* The photo ::after (z-index 0) and wash ::before (z-index 1) sit above
+   non-positioned container content — without this, hero text paints under
+   the image layer and disappears (state/category catalog heroes). */
+.detail-hero.catalog-hero .container { position: relative; z-index: 2; }
 .detail-hero.catalog-hero { min-height: 250px; }
 .catalog-kicker {
   display: flex;

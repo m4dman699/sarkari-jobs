@@ -54,7 +54,7 @@
   <!-- The hero background is the LCP image; make it discoverable in the initial
        HTML at high priority instead of waiting for CSS to request it. -->
   <link rel="preload" as="image" href="assets/realistic/hero-aspirants.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261212-layout3">
+  <link rel="stylesheet" href="css/style.css?v=20261212-layout4">
   <link rel="stylesheet" href="css/ncs-spotlight.css?v=20261125-complete4">
   <script src="js/ncs-spotlight.js?v=20261122-career-tools" defer></script>
 </head>
@@ -149,20 +149,38 @@
         </div>
         <div class="trust-marks">
           <p class="trust-marks-label">Official source marks we follow</p>
-          <ul class="trust-logos" aria-label="Examples of official source marks we follow">
-            <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="Union Public Service Commission" width="900" height="608" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="Staff Selection Commission" width="316" height="269" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/railways.png" alt="Indian Railways recruitment" width="156" height="155" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:33px"><img src="assets/portal-logos/ncs-official.png" alt="National Career Service" width="460" height="256" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:45px"><img src="assets/portal-logos/rbi.png" alt="Reserve Bank of India" width="67" height="105" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/webp/ibps.webp" alt="Institute of Banking Personnel Selection" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/dsssb.webp" alt="Delhi Subordinate Services Selection Board" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/rpsc.webp" alt="Rajasthan Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/hssc.webp" alt="Haryana Staff Selection Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="Gujarat Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="Supreme Court of India" width="80" height="80" loading="lazy" decoding="async"></li>
-            <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="Tripura Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-          </ul>
+          <div class="trust-slider">
+            <div class="trust-track">
+              <ul class="trust-logos" aria-label="Examples of official source marks we follow">
+                <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="Union Public Service Commission" width="900" height="608" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="Staff Selection Commission" width="316" height="269" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/railways.png" alt="Indian Railways recruitment" width="156" height="155" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:33px"><img src="assets/portal-logos/ncs-official.png" alt="National Career Service" width="460" height="256" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:45px"><img src="assets/portal-logos/rbi.png" alt="Reserve Bank of India" width="67" height="105" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/webp/ibps.webp" alt="Institute of Banking Personnel Selection" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/dsssb.webp" alt="Delhi Subordinate Services Selection Board" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/rpsc.webp" alt="Rajasthan Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/hssc.webp" alt="Haryana Staff Selection Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="Gujarat Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="Supreme Court of India" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="Tripura Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+              </ul>
+              <ul class="trust-logos" aria-hidden="true">
+                <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="" width="900" height="608" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="" width="316" height="269" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/railways.png" alt="" width="156" height="155" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:33px"><img src="assets/portal-logos/ncs-official.png" alt="" width="460" height="256" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:45px"><img src="assets/portal-logos/rbi.png" alt="" width="67" height="105" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/webp/ibps.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/dsssb.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/rpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/hssc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="" width="80" height="80" loading="lazy" decoding="async"></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </div>
