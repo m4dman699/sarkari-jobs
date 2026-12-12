@@ -683,31 +683,52 @@ function renderJobs() {
 }
 
 // ---------- Ticker ----------
-function renderTicker(jobs = [], generatedAt) {
+// Rotates through the soonest-closing job applications. Items are sorted by
+// deadline (not feed order), de-duplicated by title, and stay visible as long
+// as their stated last date is in the future — the previous 24h feed-age gate
+// hid the strip for most of each day between scrapes.
+function renderTicker(jobs = []) {
   const t = document.getElementById('ticker');
   if (!t) return;
   const wrap = document.getElementById('ticker-wrap');
-  const generated = Date.parse(generatedAt || '');
-  const now = Date.now();
-  const fresh = Number.isFinite(generated) && generated <= now && now - generated < 86400000;
-  if (!fresh) {
+  const seen = new Set();
+  const picked = [];
+  const eligible = jobs
+    .filter(job => !job.type || job.type === 'job')
+    .map(job => ({ job, days: daysUntil(job.lastDate) }))
+    .filter(entry => entry.days !== null && entry.days >= 0 && entry.days <= 21)
+    .sort((a, b) => a.days - b.days);
+  for (const { job, days } of eligible) {
+    const title = cleanText(job.title);
+    if (!title) continue;
+    const key = title.toLowerCase().replace(/\s+/g, ' ').slice(0, 80);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    picked.push({ job, days, title });
+    if (picked.length >= 10) break;
+  }
+  if (!picked.length) {
     if (wrap) wrap.hidden = true;
     t.innerHTML = '';
     return;
   }
-  const items = jobs.filter(job => (!job.type || job.type === 'job') && (() => {
-    const days = daysUntil(job.lastDate);
-    return days !== null && days >= 0 && days <= 21;
-  })()).slice(0, 6).map(job =>
-    `<span><b>${escapeHTML(cleanText(job.title))}</b> closes ${escapeHTML(fmtDate(job.lastDate, { day: 'numeric', month: 'short' }))}</span>`
-  ).join('');
-  if (wrap) wrap.hidden = !items;
-  if (!items) {
-    t.innerHTML = '';
-    return;
-  }
-  // duplicate for seamless loop
-  t.innerHTML = items + items;
+  const itemHTML = ({ job, days, title }) => {
+    const when = days === 0
+      ? 'Closes today'
+      : `Closes ${fmtDate(job.lastDate, { day: 'numeric', month: 'short' })} · ${days}d left`;
+    return `<span><a href="job-details/${escapeHTML(detailSlug(job))}/"><b>${escapeHTML(title)}</b> ${escapeHTML(when)}</a></span>`;
+  };
+  const group = picked.map(itemHTML).join('');
+  // Duplicated group + margin-based spacing makes the -50% loop point exact.
+  // The copy is hidden from assistive tech and taken out of the tab order.
+  const duplicate = group.replaceAll('<a href=', '<a tabindex="-1" aria-hidden="true" href=');
+  t.innerHTML = group + duplicate;
+  if (wrap) wrap.hidden = false;
+  // Constant scroll speed (~110px/s) whatever the strip's width.
+  requestAnimationFrame(() => {
+    const half = t.scrollWidth / 2;
+    if (half > 0) t.style.animationDuration = `${Math.min(90, Math.max(20, half / 110))}s`;
+  });
 }
 
 // ---------- Count-up hero stats ----------

@@ -361,14 +361,15 @@ nav a:hover::after { width: 100%; }
 .ticker {
   display: flex;
   width: max-content;
-  gap: 40px;
   white-space: nowrap;
   animation: scrollX 32s linear infinite;
   font-size: .88rem;
   font-weight: 600;
 }
-.ticker:hover { animation-play-state: paused; }
-.ticker span { display: inline-flex; align-items: center; gap: 8px; }
+.ticker:hover, .ticker:focus-within { animation-play-state: paused; }
+.ticker span { display: inline-flex; align-items: center; gap: 8px; margin-right: 40px; }
+.ticker a { color: inherit; text-decoration: none; }
+.ticker a:hover, .ticker a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .ticker span::before {
   content: '';
   width: 5px;
@@ -393,6 +394,11 @@ nav a:hover::after { width: 100%; }
     scroll-behavior: auto !important;
   }
   .reveal { opacity: 1 !important; transform: none !important; }
+  /* Ticker: no auto-scroll for reduced-motion users, but keep every
+     closing-soon job reachable by swiping/scrolling the strip itself. */
+  .ticker { animation: none !important; }
+  .ticker-viewport { overflow-x: auto; scrollbar-width: none; }
+  .ticker-viewport::-webkit-scrollbar { display: none; }
 }
 
 .trust-copy h2 { max-width: 14ch; }
@@ -1390,6 +1396,106 @@ nav a:hover::after { width: 100%; }
 .cd-warn { background: #fff2df; color: #b26a10; }
 
 .cd-crit { background: #fde8e8; color: #c62f35; }
+
+/* ---------- Typographic process band ----------
+   The editorial answer to a process section: no illustration, a hairline
+   progress rail and oversized outlined numerals — the section reads as
+   finished because the type does the work. Shared by the homepage journey
+   band and every detail page's "how to read/apply" steps. */
+.diagram-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 10px;
+  color: #965000;
+  font-size: .72rem;
+  font-weight: 850;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.diagram-eyebrow::before { content: ''; width: 22px; height: 3px; border-radius: 9px; background: var(--saffron); }
+.diagram-copy .diagram-heading {
+  margin: 0;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  letter-spacing: -.032em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.steps-band { padding: 4px 0 2px; }
+.steps-band .diagram-copy { max-width: 640px; margin-bottom: 26px; }
+.steps-band .diagram-caption { color: var(--text-grey); font-size: .95rem; line-height: 1.65; margin: 12px 0 0; max-width: 56ch; }
+.steps-band .diagram-caption b { color: var(--navy); }
+.steps-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  counter-reset: step;
+  margin: 0;
+  padding: 26px 0 8px;
+  list-style: none;
+}
+.steps-track::before {
+  content: '';
+  position: absolute;
+  top: 44px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--saffron) 0%, #dfe7f2 34%, #dfe7f2 100%);
+}
+.step {
+  position: relative;
+  padding: 0 22px 8px 0;
+}
+.step::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #dfe7f2;
+  color: #14213b;
+  font-size: .72rem;
+  font-weight: 850;
+  margin-bottom: 14px;
+}
+.step::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  left: 38px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--saffron);
+  opacity: 0;
+}
+.step:first-child::before { background: #0a1128; border-color: #0a1128; color: #fff; }
+.step:first-child::after { opacity: 1; }
+.step p {
+  margin: 0;
+  color: #41547a;
+  font-size: .88rem;
+  line-height: 1.5;
+  font-weight: 600;
+  max-width: 24ch;
+}
+@media (max-width: 900px) {
+  .steps-track { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 8px; }
+  .steps-track::before { display: none; }
+}
+@media (max-width: 560px) {
+  .steps-track { grid-template-columns: 1fr; }
+  .step { padding: 0 0 4px 46px; }
+  .step::before { position: absolute; left: 0; top: -2px; }
+}
+.diagram-band { container-type: inline-size; }
 
 /* ---------- Footer ---------- */
 footer { position: relative; overflow: hidden; background: var(--bg-dark); color: #aebadb; padding: 58px 0 0; }
