@@ -1,0 +1,46 @@
+Source: Klarhimmel UI — Call to action, band (registry block "cta-band")
+Page: https://ui.klarhimmel.com/blocks (Call to action, band)
+Registry: https://ui.klarhimmel.com/r/cta-band.json
+Obtained: published registry file in Chrome. Used (copy-only panel form;
+buttons are optional per the spec comment) as the holder component for the
+steps section heading text, above the steps-media media/steps grid.
+
+--- src/blocks/cta-band/index.tsx (verbatim) ---
+import { useId } from 'react';
+import { Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Eyebrow, Section } from '../_shared/kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function CtaBand({ props }: BlockProps<Props>) {
+  const id = useId();
+  const plain = props.panel === 'plain';
+  return (
+    <Section labelledBy={id} className="py-16 @3xl:py-24">
+      <Container>
+        {/* the panel re-maps tokens with its own inverse tone, so buttons and text follow; in dark mode it is raised instead (theme-base) */}
+        <div {...(plain ? {} : { 'data-kh-tone': 'inverse', 'data-kh-dark': 'raised' })} className={plain ? 'flex flex-col items-start justify-between gap-8 text-kh-ink @3xl:flex-row @3xl:items-center' : 'flex flex-col items-start justify-between gap-8 rounded-kh-xl bg-kh-canvas px-8 py-12 text-kh-ink @3xl:flex-row @3xl:items-center @3xl:px-14 @3xl:py-16'}>
+          <div className="min-w-0 max-w-kh-lead flex-1">
+            <Eyebrow path={['eyebrow']} value={props.eyebrow} />
+            <div id={id}>
+              <Text path={['title']} value={props.title} as="h2" className={plain ? 'text-kh-heading font-semibold' : 'text-kh-title font-semibold'} />
+            </div>
+            <Text path={['description']} value={props.description} as="p" multiline className="mt-3 whitespace-pre-line text-kh-lead text-kh-muted" />
+          </div>
+          {(props.primary || props.secondary) && (
+          <div className="flex max-w-full shrink-0 flex-wrap gap-3">
+            {props.primary && <ActionLink path={['primary']} value={props.primary} variant={plain ? undefined : 'accent'} />}
+            {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant={plain ? 'secondary' : 'ghost'} />}
+          </div>
+          )}
+        </div>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(CtaBand);

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -54,7 +54,7 @@
   <!-- The hero background is the LCP image; make it discoverable in the initial
        HTML at high priority instead of waiting for CSS to request it. -->
   <link rel="preload" as="image" href="assets/realistic/hero-aspirants.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261212-layout6">
+  <link rel="stylesheet" href="css/style.css?v=20261212-layout40">
   <link rel="stylesheet" href="css/ncs-spotlight.css?v=20261125-complete4">
   <script src="js/ncs-spotlight.js?v=20261122-career-tools" defer></script>
 </head>
@@ -81,28 +81,27 @@
           <li><a href="guides/">Guides</a></li>
         </ul>
       </nav>
-      <a class="btn btn-primary" href="#jobs">Browse jobs</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a class="btn btn-primary" href="#jobs"><span class="btn-label">Browse jobs</span></a>
     </div>
   </header>
 
   <main id="main-content">
   <!-- ============ HERO ============ -->
-  <section class="hero hero--editorial">
-    <div class="hero-bg" aria-hidden="true">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/realistic/hero-aspirants.webp">
-        <source src="assets/motion/hero-drift.mp4" type="video/mp4">
-        <source src="assets/motion/hero-drift.webm" type="video/webm">
-      </video>
-    </div>
-    <div class="container hero-grid">
-      <div class="hero-copy">
+  <section class="hero hero--editorial hyper-hero">
+    <div id="hero-wavy-root" aria-hidden="true"></div>
+    <div class="hyper-hero-inner">
+      <div class="hyper-center">
         <p class="hero-badge reveal d1">🇮🇳 All 28 States · Central · PSU Jobs</p>
-        <p class="hero-kicker reveal d1"><span aria-hidden="true"></span> Independent tracker · official sources</p>
-        <h1 class="reveal d2">Government job notices, <em>checked at the source.</em></h1>
-        <p class="sub reveal d3">
+        <h1 class="reveal d2">Government job notices, <strong id="aurora-headline">checked at the source.</strong></h1>
+        <p class="hyper-sub reveal d3">
           Find current jobs, results and admit cards. Every listing shows its source,
           key dates and a direct link to the recruiting authority's notice.
         </p>
+        <div class="mt-4 flex justify-center gap-4 sm:mt-6 hyper-cta reveal d3">
+          <a class="hyper-btn-primary" href="#jobs">Browse jobs</a>
+          <a class="hyper-btn-secondary" href="results.html">Latest results</a>
+        </div>
         <form class="search-bar reveal d4" id="job-search-form" role="search">
           <div class="search-segments" role="group" aria-label="Search across the tracker">
             <button class="seg is-active" type="button" data-seg="jobs" aria-pressed="true">Jobs</button>
@@ -125,46 +124,150 @@
           <a href="guides/">Sector guides</a>
         </p>
       </div>
-      <figure class="hero-flag-stage reveal d3" aria-hidden="true">
-        <div class="wave-flag" role="img" aria-label="3D waving Indian flag">
-          <span class="flag-chakra" aria-hidden="true"></span>
-        </div>
-        <figcaption class="hero-flag-caption"><span class="hero-art-mark" aria-hidden="true">✓</span><span><b>Source checked</b><small>Dates and links trace back to the recruiting authority</small></span></figcaption>
-      </figure>
     </div>
   </section>
 
 
-  <section class="source-trust" aria-labelledby="trust-heading">
-    <div class="container">
-      <div class="trust-ribbon">
-        <div class="trust-copy">
-          <p class="trust-eyebrow">
-            <svg class="trust-check" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="rgba(19,136,8,.13)"/><path d="M5.8 10.2l2.6 2.6 5.8-5.8" fill="none" stroke="#138808" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Verified sources
-          </p>
-          <h2 id="trust-heading">Source-first. <span class="trust-count">Never sponsored.</span></h2>
-          <p class="trust-desc">We track the recruiting authority’s public notice and link back to it. These are examples of source marks we follow—not endorsements, partnerships or claims of affiliation.</p>
-          <a class="trust-link" href="all-jobs.html">Browse all listings <span class="trust-arrow" aria-hidden="true">→</span></a>
-        </div>
+  <section class="source-trust" aria-label="Verified sources">
+          <div class="trust-ribbon">
         <div class="trust-marks">
-          <p class="trust-marks-label">Official source marks we follow</p>
           <div id="verified-sources-slider">
             <div class="infinite-slider-fallback">
               <ul class="trust-logos" aria-label="Examples of official source marks we follow">
-                <li class="trust-logo" style="--logo-h:36px"><img src="assets/portal-logos/upsc.png" alt="Union Public Service Commission" width="900" height="608" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:41px"><img src="assets/portal-logos/ssc.webp" alt="Staff Selection Commission" width="316" height="269" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/railways.png" alt="Indian Railways recruitment" width="156" height="155" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:33px"><img src="assets/portal-logos/ncs-official.png" alt="National Career Service" width="460" height="256" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:45px"><img src="assets/portal-logos/rbi.png" alt="Reserve Bank of India" width="67" height="105" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:44px"><img src="assets/portal-logos/webp/ibps.webp" alt="Institute of Banking Personnel Selection" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/dsssb.webp" alt="Delhi Subordinate Services Selection Board" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/rpsc.webp" alt="Rajasthan Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/hssc.webp" alt="Haryana Staff Selection Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/gpsc.webp" alt="Gujarat Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:30px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="Supreme Court of India" width="80" height="80" loading="lazy" decoding="async"></li>
-                <li class="trust-logo" style="--logo-h:34px"><img src="assets/portal-logos/webp/tpsc.webp" alt="Tripura Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
-              </ul>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/upsc.png" alt="Union Public Service Commission" width="900" height="608" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/ssc.webp" alt="Staff Selection Commission" width="316" height="269" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/railways.png" alt="Indian Railways recruitment" width="156" height="155" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/ncs-official.png" alt="National Career Service" width="460" height="256" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/rbi.png" alt="Reserve Bank of India" width="67" height="105" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/ibps.webp" alt="Institute of Banking Personnel Selection" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/dsssb.webp" alt="Delhi Subordinate Services Selection Board" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/rpsc.webp" alt="Rajasthan Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/hssc.webp" alt="Haryana Staff Selection Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/gpsc.webp" alt="Gujarat Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/supreme-court.webp" alt="Supreme Court of India" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/tpsc.webp" alt="Tripura Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/bpsc.png" alt="Bihar Public Service Commission" width="250" height="300" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/apsc.png" alt="Assam Public Service Commission" width="253" height="299" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/mppsc.webp" alt="Madhya Pradesh Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/webp/hpsc.webp" alt="Haryana Public Service Commission" width="80" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/tnpsc.png" alt="Tamil Nadu Public Service Commission" width="588" height="120" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/nta.png" alt="National Testing Agency" width="389" height="95" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/cisf.png" alt="Central Industrial Security Force" width="250" height="339" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/bob.png" alt="Bank of Baroda" width="512" height="512" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/aai.png" alt="Airports Authority of India" width="140" height="80" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/cbse.png" alt="Central Board of Secondary Education" width="173" height="200" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/bsf.png" alt="Border Security Force" width="206" height="218" loading="lazy" decoding="async"></li>
+                <li class="trust-logo" style="--logo-h:40px"><img src="assets/portal-logos/indian-bank.jpg" alt="Indian Bank" width="250" height="187" loading="lazy" decoding="async"></li>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+
+  <!-- ============ HOW WE SOURCE ============ -->
+  <section class="block method-band" aria-labelledby="method-heading">
+    <div class="container">
+      <div class="klar-cards">
+        <div class="flex flex-col gap-8 @3xl:flex-row @3xl:items-end @3xl:justify-between">
+          <div class="flex max-w-kh-narrow flex-col gap-4">
+            <p class="font-kh-mono text-kh-caption uppercase tracking-widest text-kh-accent-ink">Our method</p>
+            <h2 id="method-heading" class="text-kh-title">What happens before a listing goes live</h2>
+            <p class="text-kh-lead text-kh-muted">Three checks sit behind every notification here. The photos are illustrative — the words are ours.</p>
+          </div>
+          <div class="flex shrink-0 flex-wrap items-center gap-3">
+            <a class="btn btn-primary" href="#jobs"><span class="btn-label">Browse latest notifications</span></a>
+            <a class="btn btn-primary" href="guides/"><span class="btn-label">Sector guides</span></a>
+          </div>
+        </div>
+        <ul class="mt-12 grid gap-6 @3xl:grid-cols-3">
+          <li class="flex flex-col overflow-hidden rounded-kh-lg border border-kh-line bg-kh-surface shadow-kh-1">
+            <div class="kh-media w-full" data-kh-ratio="4/3" data-kh-media="image"><video class="method-loop" autoplay muted loop playsinline preload="metadata" poster="assets/realistic/source-notice-800.webp" src="assets/method-notice.mp4" aria-label="Animated video of a hand placing an official notice on a desk"></video></div>
+            <div class="flex flex-col items-start gap-3 p-6 flex-1">
+              <span class="rounded-full bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink">Step 1</span>
+              <h3 class="text-kh-heading">Find the notice</h3>
+              <p class="text-kh-body text-kh-muted">We start on the recruiting authority’s own website. The original notice stays linked on every listing, so the rules are always readable where they were published.</p>
+              <a href="#jobs" class="mt-auto inline-flex items-center gap-2 pt-2 text-kh-body font-medium text-kh-accent-ink hover:underline"><span>Browse notifications</span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+            </div>
+          </li>
+          <li class="flex flex-col overflow-hidden rounded-kh-lg border border-kh-line bg-kh-surface shadow-kh-1">
+            <div class="kh-media w-full" data-kh-ratio="4/3" data-kh-media="image"><video class="method-loop" autoplay muted loop playsinline preload="metadata" poster="assets/realistic/exam-centre-800.webp" src="assets/method-rules.mp4" aria-label="Animated video of students reading rules on screens in an examination hall"></video></div>
+            <div class="flex flex-col items-start gap-3 p-6 flex-1">
+              <span class="rounded-full bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink">Step 2</span>
+              <h3 class="text-kh-heading">Read the rules</h3>
+              <p class="text-kh-body text-kh-muted">Dates, eligibility and selection stages are taken from that notice. If a detail isn’t stated, we leave it blank — never guessed.</p>
+              <a href="#jobs" class="mt-auto inline-flex items-center gap-2 pt-2 text-kh-body font-medium text-kh-accent-ink hover:underline"><span>Browse notifications</span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+            </div>
+          </li>
+          <li class="flex flex-col overflow-hidden rounded-kh-lg border border-kh-line bg-kh-surface shadow-kh-1">
+            <div class="kh-media w-full" data-kh-ratio="4/3" data-kh-media="image"><video class="method-loop" autoplay muted loop playsinline preload="metadata" poster="assets/realistic/government-office-800.webp" src="assets/method-authority.mp4" aria-label="Animated video of a government office building with the Indian flag waving"></video></div>
+            <div class="flex flex-col items-start gap-3 p-6 flex-1">
+              <span class="rounded-full bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink">Step 3</span>
+              <h3 class="text-kh-heading">Point you to the authority</h3>
+              <p class="text-kh-body text-kh-muted">Every listing sends you to the employer’s portal to apply. We never take applications or fees, and we don’t act for any department.</p>
+              <a href="guides/" class="mt-auto inline-flex items-center gap-2 pt-2 text-kh-body font-medium text-kh-accent-ink hover:underline"><span>Read the guides</span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="diagram-band steps-band" aria-labelledby="journey-heading">
+    <div class="container">
+      <div class="klar-media">
+        <div class="klar-band flex flex-col items-start justify-between gap-8 rounded-kh-xl bg-kh-canvas px-8 py-12 text-kh-ink @3xl:flex-row @3xl:items-center @3xl:px-14 @3xl:py-16" data-kh-tone="inverse" data-kh-dark="raised">
+          <div class="min-w-0 max-w-kh-lead flex-1">
+            <p class="mb-4 text-kh-small font-medium text-kh-accent-ink">The process</p>
+            <h2 id="journey-heading" class="text-kh-title font-semibold">How a government job recruitment works</h2>
+            <p class="mt-3 whitespace-pre-line text-kh-lead text-kh-muted">This is the general process, not a promise for any one post. Every date, fee and eligibility clause comes from the official notice linked on the listing.</p>
+          </div>
+          <div class="klar-band-art klar-band-doodle"><img src="assets/steps-doodle.svg" alt="" width="1024" height="768" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="mt-14 grid gap-12 @4xl:grid-cols-[1fr_1fr] @4xl:gap-16">
+          <div class="@4xl:sticky @4xl:top-8 @4xl:self-start">
+            <div class="kh-media rounded-kh-xl border border-kh-line" data-kh-ratio="4/5" data-kh-media="image"><video class="steps-journey-video" autoplay muted loop playsinline preload="metadata" poster="assets/steps-media-patio.avif" src="assets/steps-media-journey.mp4" aria-label="Animated illustration of a government job aspirant journey: reading the notice, applying online, taking the test, checking the result and verifying documents"></video></div>
+          </div>
+          <div>
+            <ol class="space-y-8">
+              <li class="flex gap-5">
+                <span aria-hidden="true" class="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">1</span>
+                <div class="pt-1.5">
+                  <h3 class="text-kh-heading font-semibold">Notice</h3>
+                  <p class="mt-2 text-kh-body text-kh-muted">The recruiting authority publishes the notice on its own website, and every listing links straight to it.</p>
+                </div>
+              </li>
+              <li class="flex gap-5">
+                <span aria-hidden="true" class="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">2</span>
+                <div class="pt-1.5">
+                  <h3 class="text-kh-heading font-semibold">Apply</h3>
+                  <p class="mt-2 text-kh-body text-kh-muted">Fill the form and pay any fee on the authority's portal. This site never takes applications or payments.</p>
+                </div>
+              </li>
+              <li class="flex gap-5">
+                <span aria-hidden="true" class="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">3</span>
+                <div class="pt-1.5">
+                  <h3 class="text-kh-heading font-semibold">Test</h3>
+                  <p class="mt-2 text-kh-body text-kh-muted">A written or computer-based test follows, exactly as the notice states — syllabus and dates included.</p>
+                </div>
+              </li>
+              <li class="flex gap-5">
+                <span aria-hidden="true" class="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">4</span>
+                <div class="pt-1.5">
+                  <h3 class="text-kh-heading font-semibold">Result</h3>
+                  <p class="mt-2 text-kh-body text-kh-muted">The authority declares the merit list or result, and we link to the official announcement.</p>
+                </div>
+              </li>
+              <li class="flex gap-5">
+                <span aria-hidden="true" class="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">5</span>
+                <div class="pt-1.5">
+                  <h3 class="text-kh-heading font-semibold">Verification</h3>
+                  <p class="mt-2 text-kh-body text-kh-muted">Shortlisted candidates produce their documents for verification, after which appointments are made.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="mt-10">
+              <a class="btn btn-primary" href="#jobs"><span class="btn-label">Browse latest notifications</span></a>
             </div>
           </div>
         </div>
@@ -172,72 +275,10 @@
     </div>
   </section>
 
-  <!-- ============ HOW WE SOURCE ============ -->
-  <section class="block method-band" aria-labelledby="method-heading">
-    <div class="container">
-      <div class="section-head">
-        <p class="diagram-eyebrow">Our method</p>
-        <h2 id="method-heading">What happens before a listing goes live</h2>
-        <div class="line"></div>
-        <p>Three checks sit behind every notification here. The photos are illustrative — the words are ours.</p>
-      </div>
-      <div class="method-grid">
-        <figure class="method-card">
-          <div class="method-photo">
-            <img src="assets/realistic/source-notice.webp" alt="A person checking a notice on a phone at a desk" width="1360" height="768" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="method-step" aria-hidden="true">01</span>
-            <b>Find the notice</b>
-            <p>We start on the recruiting authority’s own website. The original notice stays linked on every listing, so the rules are always readable where they were published.</p>
-          </figcaption>
-        </figure>
-        <figure class="method-card">
-          <div class="method-photo">
-            <img src="assets/realistic/exam-centre.webp" alt="Students taking a computer-based test in an examination hall" width="1360" height="768" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="method-step" aria-hidden="true">02</span>
-            <b>Read the rules</b>
-            <p>Dates, eligibility and selection stages are taken from that notice. If a detail isn’t stated, we leave it blank — never guessed.</p>
-          </figcaption>
-        </figure>
-        <figure class="method-card">
-          <div class="method-photo">
-            <img src="assets/realistic/government-office.webp" alt="The exterior of a modern government office building" width="1360" height="768" loading="lazy" decoding="async">
-          </div>
-          <figcaption>
-            <span class="method-step" aria-hidden="true">03</span>
-            <b>Point you to the authority</b>
-            <p>Every listing sends you to the employer’s portal to apply. We never take applications or fees, and we don’t act for any department.</p>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  
-  <section class="diagram-band steps-band" aria-labelledby="journey-heading">
-    <div class="container">
-      <div class="diagram-copy">
-        <p class="diagram-eyebrow">The process</p>
-        <h2 id="journey-heading" class="diagram-heading">How a government job recruitment works</h2>
-        <p class="diagram-caption">This is the general process, not a promise for any one post. <b>Every date, fee and eligibility clause comes from the official notice linked on the listing.</b></p>
-      </div>
-      <ol class="steps-track">
-        <li class="step"><p>Official notice with dates, vacancies and eligibility</p></li>
-        <li class="step"><p>Application form, fee and documents before the last date</p></li>
-        <li class="step"><p>Written or computer-based selection test</p></li>
-        <li class="step"><p>Merit list or result published by the authority</p></li>
-        <li class="step"><p>Document verification, then appointment</p></li>
-      </ol>
-    </div>
-  </section>
-
   <!-- ============ DEADLINE TICKER ============ -->
   <div class="ticker-wrap" id="ticker-wrap" hidden>
     <span class="ticker-label">⏰ CLOSING SOON</span>
-    <div class="ticker-viewport">
+    <div id="closing-soon-marquee">
       <div class="ticker" id="ticker"></div>
     </div>
   </div>
@@ -345,7 +386,7 @@
 
       <div class="ncs-feature-grid">
         <article class="ncs-feature-intro">
-          <img class="ncs-modi-art" src="assets/generated/ncs-modi-style.webp" alt="" width="1216" height="896" loading="eager" decoding="async" aria-hidden="true">
+          <img class="ncs-modi-art" src="assets/generated/ncs-modi-style-700.webp" alt="" width="700" height="400" loading="eager" decoding="async" aria-hidden="true">
           <p class="ncs-feature-kicker">Official service · independent tracker</p>
           <h3>One portal.<br>Three ways to get ready.</h3>
           <p class="ncs-feature-description">The National Career Service offers vacancies and career-support tools. Pick a tool below, see what it does, then open the official portal.</p>
@@ -397,7 +438,7 @@
 
           <div class="ncs-tool-panels">
             <article class="ncs-tool-panel" data-tool-panel="skill">
-              <figure class="ncs-tool-poster"><img src="assets/generated/guide-hub-study.webp" alt="A student comparing career options at a desk" width="1344" height="768" loading="eager" decoding="async"></figure>
+              <figure class="ncs-tool-poster"><img src="assets/generated/guide-hub-study-900.webp" alt="A student comparing career options at a desk" width="900" height="514" loading="eager" decoding="async"></figure>
               <div class="ncs-tool-copy">
                 <p class="ncs-tool-step">01 · Measure</p>
                 <h4>Start with your strengths.</h4>
@@ -408,7 +449,7 @@
             </article>
 
             <article class="ncs-tool-panel" data-tool-panel="interview">
-              <figure class="ncs-tool-poster"><img src="assets/generated/ncs-students-style.webp" alt="Indian students comparing application checklists at a career centre" width="1344" height="768" loading="eager" decoding="async"></figure>
+              <figure class="ncs-tool-poster"><img src="assets/generated/ncs-students-style-900.webp" alt="Indian students comparing application checklists at a career centre" width="900" height="514" loading="eager" decoding="async"></figure>
               <div class="ncs-tool-copy">
                 <p class="ncs-tool-step">02 · Prepare</p>
                 <h4>Practise the conversation.</h4>
@@ -419,7 +460,7 @@
             </article>
 
             <article class="ncs-tool-panel" data-tool-panel="resume">
-              <figure class="ncs-tool-poster"><img src="assets/generated/ncs-resume-style.webp" alt="A student reviewing a printed resume beside a laptop" width="1216" height="896" loading="eager" decoding="async"></figure>
+              <figure class="ncs-tool-poster"><img src="assets/generated/ncs-resume-style-800.webp" alt="A student reviewing a printed resume beside a laptop" width="800" height="457" loading="eager" decoding="async"></figure>
               <div class="ncs-tool-copy">
                 <p class="ncs-tool-step">03 · Apply</p>
                 <h4>Make the application legible.</h4>
@@ -526,55 +567,38 @@
   </main>
 
   <!-- ============ FOOTER ============ -->
-  <footer>
-    <div class="container foot-grid">
-      <div class="foot-brand">
-        <a class="logo" href="index.html" style="color:#fff">
-          <span class="logo-flag"></span>
-          Sarkari<span style="color:var(--saffron)">Jobs</span><span style="color:#7ee27e">+</span>
+  <footer class="hyper-footer">
+    <div class="mx-auto max-w-5xl px-4 py-12 text-center sm:px-6 lg:px-8 hyper-foot-inner">
+      <div class="flex justify-center">
+        <a href="index.html" class="hyper-foot-logo">
+          <span class="sr-only">SarkariJobs+ home</span>
+          <span class="logo-flag" aria-hidden="true"></span> Sarkari<span style="color:var(--saffron)">Jobs</span><span style="color:#7ee27e">+</span>
         </a>
-        <p>Government job notifications in one place, with source links and dates when available.</p>
       </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
+      <p class="hyper-foot-desc">Government job notifications in one place, with source links and dates when available.</p>
+      <nav aria-label="Footer" class="mt-8">
+        <ul class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm hyper-foot-nav">
+          <li><a href="about.html">About</a></li>
           <li><a href="#jobs">All Jobs</a></li>
-          <li><a href="results.html">All Results</a></li>
-          <li><a href="admit-cards.html">All Admit Cards</a></li>
-          <li><a href="#categories">Browse Categories</a></li>
-          <li><a href="#map">Browse States</a></li>
-          <li><a href="guides/">Browse Guides</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="admit-cards.html">Admit Cards</a></li>
+          <li><a href="guides/">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="mt-8 hyper-foot-legal">
+        <p>
+          <a href="privacy.html">Privacy policy</a> ·
+          <a href="editorial-policy.html">Editorial and sourcing policy</a>
+        </p>
+        <p class="hyper-foot-copy">&copy; <span data-current-year></span> SarkariJobs+ · Verify every notice on the relevant official government website before applying. Job alerts are not available yet.</p>
       </div>
-      <div>
-        <h4>Top States</h4>
-        <ul>
-          <li><a href="state.html#uttar-pradesh">Uttar Pradesh</a></li>
-          <li><a href="state.html#bihar">Bihar</a></li>
-          <li><a href="state.html#west-bengal">West Bengal</a></li>
-          <li><a href="state.html#rajasthan">Rajasthan</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Alerts</h4>
-        <p class="foot-note">Job alerts are not available yet. Verify every notice on the relevant official board before applying.</p>
-        <h4>Site information</h4>
-        <ul>
-          <li><a href="about.html">About SarkariJobs+</a></li>
-          <li><a href="editorial-policy.html">Editorial and sourcing policy</a></li>
-          <li><a href="privacy.html">Privacy policy</a></li>
-          <li><a href="contact.html">Contact and corrections</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom container">
-      © <span data-current-year></span> SarkariJobs+ · Verify every notice on the relevant official government website before applying.
     </div>
     <div class="foot-strip"></div>
   </footer>
 
   <script src="js/states-data.js"></script>
-  <script src="js/main.js?v=20261212-statefix1"></script>
+  <script src="js/main.js?v=20261212-stepsvideo3"></script>
 
   <!-- Verified Sources: the pasted 21st.dev "Infinite Slider" React component,
        run as-is in the browser (deps via CDN import map). The static logo list
@@ -587,6 +611,8 @@
       "react-dom": "https://esm.sh/react-dom@18.3.1?external=react",
       "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react",
       "framer-motion": "https://esm.sh/framer-motion@11.11.17?external=react,react-dom",
+      "motion/react": "https://esm.sh/framer-motion@11.11.17?external=react,react-dom",
+      "simplex-noise": "https://esm.sh/simplex-noise@4.0.1",
       "react-use-measure": "https://esm.sh/react-use-measure@2.1.1?external=react",
       "@/lib/utils": "./js/lib-utils.js"
     }
@@ -602,8 +628,8 @@
   <script type="text/babel" data-type="module" data-presets="react,typescript">
 'use client';
 import { cn } from '@/lib/utils';
-import { useMotionValue, animate, motion } from 'framer-motion';
-import { useState, useEffect } from 'react';
+import { useMotionValue, animate, motion, useScroll, useSpring, useTransform, useMotionValueEvent } from 'framer-motion';
+import { useState, useEffect, memo, useMemo, useRef } from 'react';
 import useMeasure from 'react-use-measure';
 
 type InfiniteSliderProps = {
@@ -708,22 +734,77 @@ export function InfiniteSlider({
   );
 }
 
+export function Marquee({
+  className,
+  reverse = false,
+  pauseOnHover = false,
+  children,
+  vertical = false,
+  repeat = 4,
+  ...props
+}) {
+  return (
+    <div
+      {...props}
+      className={cn(
+        "group flex gap-(--gap) overflow-hidden p-2 [--duration:40s] [--gap:1rem]",
+        {
+          "flex-row": !vertical,
+          "flex-col": vertical,
+        },
+        className
+      )}
+    >
+      {Array(repeat)
+        .fill(0)
+        .map((_, i) => (
+          <div
+            key={i}
+            className={cn(
+              "flex shrink-0 justify-around gap-(--gap) motion-reduce:animate-none",
+              {
+                "animate-marquee flex-row": !vertical,
+                "animate-marquee-vertical flex-col": vertical,
+                "group-hover:[animation-play-state:paused]": pauseOnHover,
+                "[animation-direction:reverse]": reverse,
+              }
+            )}
+          >
+            {children}
+          </div>
+        ))}
+    </div>
+  )
+}
+
 // ---- Listing demo (InfiniteSliderBasic), logos swapped for this site's marks ----
 import { createRoot } from 'react-dom/client';
 
 const LOGOS = [
-  ['assets/portal-logos/upsc.png', 'Union Public Service Commission', 900, 608, '36px'],
-  ['assets/portal-logos/ssc.webp', 'Staff Selection Commission', 316, 269, '41px'],
-  ['assets/portal-logos/railways.png', 'Indian Railways recruitment', 156, 155, '44px'],
-  ['assets/portal-logos/ncs-official.png', 'National Career Service', 460, 256, '33px'],
-  ['assets/portal-logos/rbi.png', 'Reserve Bank of India', 67, 105, '45px'],
-  ['assets/portal-logos/webp/ibps.webp', 'Institute of Banking Personnel Selection', 80, 80, '44px'],
-  ['assets/portal-logos/webp/dsssb.webp', 'Delhi Subordinate Services Selection Board', 80, 80, '34px'],
-  ['assets/portal-logos/webp/rpsc.webp', 'Rajasthan Public Service Commission', 80, 80, '34px'],
-  ['assets/portal-logos/webp/hssc.webp', 'Haryana Staff Selection Commission', 80, 80, '34px'],
-  ['assets/portal-logos/webp/gpsc.webp', 'Gujarat Public Service Commission', 80, 80, '34px'],
-  ['assets/portal-logos/webp/supreme-court.webp', 'Supreme Court of India', 80, 80, '30px'],
-  ['assets/portal-logos/webp/tpsc.webp', 'Tripura Public Service Commission', 80, 80, '34px'],
+  ['assets/portal-logos/upsc.png', 'Union Public Service Commission', 900, 608, '40px'],
+  ['assets/portal-logos/ssc.webp', 'Staff Selection Commission', 316, 269, '40px'],
+  ['assets/portal-logos/railways.png', 'Indian Railways recruitment', 156, 155, '40px'],
+  ['assets/portal-logos/ncs-official.png', 'National Career Service', 460, 256, '40px'],
+  ['assets/portal-logos/rbi.png', 'Reserve Bank of India', 67, 105, '40px'],
+  ['assets/portal-logos/webp/ibps.webp', 'Institute of Banking Personnel Selection', 80, 80, '40px'],
+  ['assets/portal-logos/webp/dsssb.webp', 'Delhi Subordinate Services Selection Board', 80, 80, '40px'],
+  ['assets/portal-logos/webp/rpsc.webp', 'Rajasthan Public Service Commission', 80, 80, '40px'],
+  ['assets/portal-logos/webp/hssc.webp', 'Haryana Staff Selection Commission', 80, 80, '40px'],
+  ['assets/portal-logos/webp/gpsc.webp', 'Gujarat Public Service Commission', 80, 80, '40px'],
+  ['assets/portal-logos/webp/supreme-court.webp', 'Supreme Court of India', 80, 80, '40px'],
+  ['assets/portal-logos/webp/tpsc.webp', 'Tripura Public Service Commission', 80, 80, '40px'],
+  ['assets/portal-logos/bpsc.png', 'Bihar Public Service Commission', 250, 300, '40px'],
+  ['assets/portal-logos/apsc.png', 'Assam Public Service Commission', 253, 299, '40px'],
+  ['assets/portal-logos/webp/mppsc.webp', 'Madhya Pradesh Public Service Commission', 80, 80, '40px'],
+  ['assets/portal-logos/webp/hpsc.webp', 'Haryana Public Service Commission', 80, 80, '40px'],
+  ['assets/portal-logos/tnpsc.png', 'Tamil Nadu Public Service Commission', 588, 120, '40px'],
+  ['assets/portal-logos/nta.png', 'National Testing Agency', 389, 95, '40px'],
+  ['assets/portal-logos/cisf.png', 'Central Industrial Security Force', 250, 339, '40px'],
+  ['assets/portal-logos/bob.png', 'Bank of Baroda', 512, 512, '40px'],
+  ['assets/portal-logos/aai.png', 'Airports Authority of India', 140, 80, '40px'],
+  ['assets/portal-logos/cbse.png', 'Central Board of Secondary Education', 173, 200, '40px'],
+  ['assets/portal-logos/bsf.png', 'Border Security Force', 206, 218, '40px'],
+  ['assets/portal-logos/indian-bank.jpg', 'Indian Bank', 250, 187, '40px'],
 ];
 
 function InfiniteSliderBasic() {
@@ -741,7 +822,216 @@ function InfiniteSliderBasic() {
 }
 
 createRoot(document.getElementById('verified-sources-slider')).render(<InfiniteSliderBasic />);
+
+// Mount glue: js/main.js feeds soonest-closing items via mountClosingSoon.
+
+const closingSoonRoot = createRoot(document.getElementById('closing-soon-marquee'));
+window.mountClosingSoon = (items) => {
+  closingSoonRoot.render(
+    <Marquee pauseOnHover repeat={2} className="ticker-marquee">
+      {items.map((item, i) => (
+        <span key={`${item.href}-${i}`} className="ticker-item">
+          <a href={item.href}>
+            <b>{item.title}</b> {item.when}
+          </a>
+        </span>
+      ))}
+    </Marquee>
+  );
+};
+if (window.__closingSoonItems) {
+  window.mountClosingSoon(window.__closingSoonItems);
+}
+
+
+
+
+// ---- Magic UI "Aurora Text" — copied exactly (see
+// frontend-sheet/exact-prompts/magicui-aurora-text.txt; type-only interface
+// lines stripped for the in-browser Babel parser, runtime unchanged).
+export const AuroraText = memo(
+  ({
+    children,
+    className = "",
+    colors = ["#FF0080", "#7928CA", "#0070F3", "#38bdf8"],
+    speed = 1,
+  }) => {
+    const gradientStyle = {
+      backgroundImage: `linear-gradient(135deg, ${colors.join(", ")}, ${
+        colors[0]
+      })`,
+      WebkitBackgroundClip: "text",
+      WebkitTextFillColor: "transparent",
+      animationDuration: `${10 / speed}s`,
+    }
+    return (
+      <span className={`relative inline-block ${className}`}>
+        <span className="sr-only">{children}</span>
+        <span
+          className="animate-aurora relative bg-size-[200%_auto] bg-clip-text text-transparent"
+          style={gradientStyle}
+          aria-hidden="true"
+        >
+          {children}
+        </span>
+      </span>
+    )
+  }
+)
+AuroraText.displayName = "AuroraText"
+
+createRoot(document.getElementById('aurora-headline')).render(
+  <AuroraText colors={["#FF9933", "#FFB066", "#FFFFFF", "#138808"]}>checked at the source.</AuroraText>
+);
+
+
+
+
+
+// ---- Aceternity UI "Wavy Background" — copied exactly from the implementation
+// guide (frontend-sheet/exact-prompts/aceternity-wavy-background-prompt.md).
+// Type-only annotations stripped for the in-browser Babel parser; runtime
+// unchanged. Used as the hero background layer (no children — the hero
+// content stays static HTML above it, preserving search bindings).
+import { createNoise3D } from "simplex-noise";
+
+export const WavyBackground = ({
+  children,
+  className,
+  containerClassName,
+  colors,
+  waveWidth,
+  backgroundFill,
+  blur = 10,
+  speed = "fast",
+  waveOpacity = 0.5,
+  ...props
+}) => {
+  const noise = createNoise3D();
+  let w,
+    h,
+    nt,
+    i,
+    x,
+    ctx,
+    canvas;
+  const canvasRef = React.useRef(null);
+  const getSpeed = () => {
+    switch (speed) {
+      case "slow":
+        return 0.001;
+      case "fast":
+        return 0.002;
+      default:
+        return 0.001;
+    }
+  };
+
+  const init = () => {
+    canvas = canvasRef.current;
+    ctx = canvas.getContext("2d");
+    w = ctx.canvas.width = window.innerWidth;
+    h = ctx.canvas.height = window.innerHeight;
+    ctx.filter = `blur(${blur}px)`;
+    nt = 0;
+    window.onresize = function () {
+      w = ctx.canvas.width = window.innerWidth;
+      h = ctx.canvas.height = window.innerHeight;
+      ctx.filter = `blur(${blur}px)`;
+    };
+    render();
+  };
+
+  const waveColors = colors ?? [
+    "#38bdf8",
+    "#818cf8",
+    "#c084fc",
+    "#e879f9",
+    "#22d3ee",
+  ];
+  const drawWave = (n) => {
+    nt += getSpeed();
+    for (i = 0; i < n; i++) {
+      ctx.beginPath();
+      ctx.lineWidth = waveWidth || 50;
+      ctx.strokeStyle = waveColors[i % waveColors.length];
+      for (x = 0; x < w; x += 5) {
+        var y = noise(x / 800, 0.3 * i, nt) * 100;
+        ctx.lineTo(x, y + h * 0.5); // adjust for height, currently at 50% of the container
+      }
+      ctx.stroke();
+      ctx.closePath();
+    }
+  };
+
+  let animationId;
+  const render = () => {
+    ctx.fillStyle = backgroundFill || "black";
+    ctx.globalAlpha = waveOpacity || 0.5;
+    ctx.fillRect(0, 0, w, h);
+    drawWave(5);
+    animationId = requestAnimationFrame(render);
+  };
+
+  useEffect(() => {
+    init();
+    return () => {
+      cancelAnimationFrame(animationId);
+    };
+  }, []);
+
+  const [isSafari, setIsSafari] = useState(false);
+  useEffect(() => {
+    // I'm sorry but i have got to support it on safari.
+    setIsSafari(
+      typeof window !== "undefined" &&
+        navigator.userAgent.includes("Safari") &&
+        !navigator.userAgent.includes("Chrome")
+    );
+  }, []);
+
+  return (
+    <div
+      className={cn(
+        "h-screen flex flex-col items-center justify-center",
+        containerClassName
+      )}
+    >
+      <canvas
+        className="absolute inset-0 z-0"
+        ref={canvasRef}
+        id="canvas"
+        style={{
+          ...(isSafari ? { filter: `blur(${blur}px)` } : {}),
+        }}
+      ></canvas>
+      <div className={cn("relative z-10", className)} {...props}>
+        {children}
+      </div>
+    </div>
+  );
+};
+
+createRoot(document.getElementById('hero-wavy-root')).render(
+  <WavyBackground
+    backgroundFill="#0d1b36"
+    colors={["#FF9933", "#FFB066", "#FFFFFF", "#2ECC71", "#138808"]}
+    speed="slow"
+    blur={10}
+    waveOpacity={0.5}
+  />
+);
+
+
+
+
   </script>
+
+  <!-- Closing Soon: Magic UI "Marquee" component, copied exactly from
+       magicui.design/docs/components/marquee (Manual code). Items come from
+       js/main.js renderTicker via window.mountClosingSoon / __closingSoonItems;
+       the static .ticker fallback in the marquee host shows until it mounts. -->
+  
 
 </body>
 </html>

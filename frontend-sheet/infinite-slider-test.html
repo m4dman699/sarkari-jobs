@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinite Slider — listing tests</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #17243a; }
+  .overflow-hidden { overflow: hidden; }
+  .flex { display: flex; }
+  .w-max { width: max-content; }
+  .w-full { width: 100%; }
+  .h-full { height: 100%; }
+  .bg-white { background: #fff; }
+  .trust-logos { display: flex; gap: 24px; margin: 0; padding: 0; list-style: none; align-items: center; }
+  .trust-logo img { height: var(--logo-h, 36px); width: auto; display: block; }
+  #results { white-space: pre-wrap; background: #f4f6fa; border: 1px solid #dbe2ee; border-radius: 12px; padding: 16px; }
+  .box { border: 1px solid #dbe2ee; border-radius: 12px; padding: 12px; margin: 12px 0; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "react-dom": "https://esm.sh/react-dom@18.3.1?external=react",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?external=react",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.17?external=react,react-dom",
+    "react-use-measure": "https://esm.sh/react-use-measure@2.1.1?external=react",
+    "@/lib/utils": "../js/lib-utils.js"
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.4/babel.min.js"></script>
+</head>
+<body>
+  <h1>Infinite Slider — tests matching the 21st listing demo</h1>
+  <p>The component below is the pasted <code>infinite-slider.tsx</code> copied exactly
+     (types, JSX and imports unchanged). The demo usage is the listing's
+     <code>InfiniteSliderBasic</code>: <code>gap={24} reverse className="w-full h-full bg-white"</code>,
+     with this site's official marks as children.</p>
+
+  <h2>Listing demo mount</h2>
+  <div id="root" class="box"></div>
+
+  <h2>Defaults mount (no props)</h2>
+  <div id="root-defaults" class="box"></div>
+
+  <h2>Test results</h2>
+  <pre id="results">running…</pre>
+
+<script type="module">
+  // Classic-runtime JSX (Babel default) calls React.createElement; expose the
+  // import-mapped React build as a global so the pasted code needs no added import.
+  import React from 'react';
+  window.React = React;
+</script>
+<script type="text/babel" data-type="module" data-presets="react,typescript">
+'use client';
+import { cn } from '@/lib/utils';
+import { useMotionValue, animate, motion } from 'framer-motion';
+import { useState, useEffect } from 'react';
+import useMeasure from 'react-use-measure';
+
+type InfiniteSliderProps = {
+  children: React.ReactNode;
+  gap?: number;
+  duration?: number;
+  durationOnHover?: number;
+  direction?: 'horizontal' | 'vertical';
+  reverse?: boolean;
+  className?: string;
+};
+
+export function InfiniteSlider({
+  children,
+  gap = 16,
+  duration = 25,
+  durationOnHover,
+  direction = 'horizontal',
+  reverse = false,
+  className,
+}: InfiniteSliderProps) {
+  const [currentDuration, setCurrentDuration] = useState(duration);
+  const [ref, { width, height }] = useMeasure();
+  const translation = useMotionValue(0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [key, setKey] = useState(0);
+
+  useEffect(() => {
+    let controls;
+    const size = direction === 'horizontal' ? width : height;
+    const contentSize = size + gap;
+    const from = reverse ? -contentSize / 2 : 0;
+    const to = reverse ? 0 : -contentSize / 2;
+
+    if (isTransitioning) {
+      controls = animate(translation, [translation.get(), to], {
+        ease: 'linear',
+        duration:
+          currentDuration * Math.abs((translation.get() - to) / contentSize),
+        onComplete: () => {
+          setIsTransitioning(false);
+          setKey((prevKey) => prevKey + 1);
+        },
+      });
+    } else {
+      controls = animate(translation, [from, to], {
+        ease: 'linear',
+        duration: currentDuration,
+        repeat: Infinity,
+        repeatType: 'loop',
+        repeatDelay: 0,
+        onRepeat: () => {
+          translation.set(from);
+        },
+      });
+    }
+
+    return controls?.stop;
+  }, [
+    key,
+    translation,
+    currentDuration,
+    width,
+    height,
+    gap,
+    isTransitioning,
+    direction,
+    reverse,
+  ]);
+
+  const hoverProps = durationOnHover
+    ? {
+        onHoverStart: () => {
+          setIsTransitioning(true);
+          setCurrentDuration(durationOnHover);
+        },
+        onHoverEnd: () => {
+          setIsTransitioning(true);
+          setCurrentDuration(duration);
+        },
+      }
+    : {};
+
+  return (
+    <div className={cn('overflow-hidden', className)}>
+      <motion.div
+        className='flex w-max'
+        style={{
+          ...(direction === 'horizontal'
+            ? { x: translation }
+            : { y: translation }),
+          gap: `${gap}px`,
+          flexDirection: direction === 'horizontal' ? 'row' : 'column',
+        }}
+        ref={ref}
+        {...hoverProps}
+      >
+        {children}
+        {children}
+      </motion.div>
+    </div>
+  );
+}
+
+// ---- Listing demo (InfiniteSliderBasic), logos swapped for this site's marks ----
+import { createRoot } from 'react-dom/client';
+
+const LOGOS = [
+  ['../assets/portal-logos/upsc.png', 'Union Public Service Commission', 900, 608, '36px'],
+  ['../assets/portal-logos/ssc.webp', 'Staff Selection Commission', 316, 269, '41px'],
+  ['../assets/portal-logos/railways.png', 'Indian Railways recruitment', 156, 155, '44px'],
+  ['../assets/portal-logos/ncs-official.png', 'National Career Service', 460, 256, '33px'],
+  ['../assets/portal-logos/rbi.png', 'Reserve Bank of India', 67, 105, '45px'],
+  ['../assets/portal-logos/webp/ibps.webp', 'Institute of Banking Personnel Selection', 80, 80, '44px'],
+  ['../assets/portal-logos/webp/dsssb.webp', 'Delhi Subordinate Services Selection Board', 80, 80, '34px'],
+  ['../assets/portal-logos/webp/rpsc.webp', 'Rajasthan Public Service Commission', 80, 80, '34px'],
+  ['../assets/portal-logos/webp/hssc.webp', 'Haryana Staff Selection Commission', 80, 80, '34px'],
+  ['../assets/portal-logos/webp/gpsc.webp', 'Gujarat Public Service Commission', 80, 80, '34px'],
+  ['../assets/portal-logos/webp/supreme-court.webp', 'Supreme Court of India', 80, 80, '30px'],
+  ['../assets/portal-logos/webp/tpsc.webp', 'Tripura Public Service Commission', 80, 80, '34px'],
+];
+
+function logosList() {
+  return (
+    <ul className="trust-logos" aria-label="Examples of official source marks we follow">
+      {LOGOS.map(([src, alt, width, height, logoH]) => (
+        <li key={src} className="trust-logo" style={{ '--logo-h': logoH }}>
+          <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function InfiniteSliderBasic() {
+  return (
+    <InfiniteSlider gap={24} reverse className="w-full h-full bg-white">
+      {logosList()}
+    </InfiniteSlider>
+  );
+}
+
+createRoot(document.getElementById('root')).render(<InfiniteSliderBasic />);
+createRoot(document.getElementById('root-defaults')).render(
+  <InfiniteSlider>{logosList()}</InfiniteSlider>
+);
+</script>
+
+<script type="module">
+// ---- Tests: each line says what it checks and what it means ----
+const results = [];
+const check = (name, meaning, ok, detail) =>
+  results.push(`${ok ? 'PASS' : 'FAIL'}  ${name}\n      means: ${meaning}\n      got: ${detail}`);
+
+const waitFor = async (fn, ms = 12000) => {
+  const t0 = Date.now();
+  while (Date.now() - t0 < ms) { const v = fn(); if (v) return v; await new Promise(r => setTimeout(r, 250)); }
+  return null;
+};
+const xOf = el => { const m = /matrix\([^,]+,[^,]+,[^,]+,[^,]+,\s*([-\d.]+)/.exec(getComputedStyle(el).transform || ''); return m ? parseFloat(m[1]) : null; };
+
+const track = await waitFor(() => document.querySelector('#root .flex'));
+const wrap = document.querySelector('#root .overflow-hidden');
+const items = [...document.querySelectorAll('#root .trust-logo')];
+const meaning = {
+  gap: 'listing demo passes gap={24}, so track gap must be 24px',
+  wrap: 'component adds overflow-hidden, demo className adds w-full h-full bg-white',
+  dup: 'component renders {children}{children}, so 12 logos appear twice in same order',
+  reverse: 'demo passes reverse, so track starts at -half width and x increases (moves right)',
+  defaults: 'no props passed, so component defaults apply: gap 16px',
+};
+if (!track) {
+  check('mount', 'component code runs and renders a flex track', false, 'no track found within 12s');
+} else {
+  check('gap={24} from listing demo', meaning.gap, track.style.gap === '24px', `track.style.gap = "${track.style.gap}"`);
+  const cls = wrap ? wrap.className : '';
+  check('wrapper classes', meaning.wrap,
+    ['overflow-hidden', 'w-full', 'h-full', 'bg-white'].every(c => cls.split(/\s+/).includes(c)), `class = "${cls}"`);
+  const srcs = items.map(li => li.querySelector('img')?.getAttribute('src'));
+  check('children duplicated', meaning.dup,
+    items.length === 24 && srcs.slice(0, 12).every((s, i) => s === srcs[i + 12]),
+    `${items.length} items, first 12 == next 12 srcs`);
+  let x1 = await waitFor(() => { const x = xOf(track); return x === null ? null : x; }, 4000);
+  await new Promise(r => setTimeout(r, 1200));
+  const x2 = xOf(track);
+  check('reverse direction', meaning.reverse, x1 !== null && x2 > x1,
+    `x moved ${x1} -> ${x2} (increasing = rightward, reverse)`);
+  const defTrack = await waitFor(() => document.querySelector('#root-defaults .flex'), 4000);
+  check('component defaults (gap=16)', meaning.defaults, !!defTrack && defTrack.style.gap === '16px',
+    defTrack ? `default track gap = "${defTrack.style.gap}"` : 'defaults track not found');
+}
+document.getElementById('results').textContent = results.join('\n\n');
+window.__sliderTests = results;
+</script>
+</body>
+</html>

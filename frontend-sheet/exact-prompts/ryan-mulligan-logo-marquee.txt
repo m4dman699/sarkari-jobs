@@ -1,0 +1,76 @@
+Source: Ryan Mulligan — "The Infinite Marquee" (blog) + "CSS Marquee Logo Wall" demo
+Blog:   https://ryanmulligan.dev/blog/css-marquee/
+Demo:   https://codepen.io/hexagoncircle/pen/wvmjomb  (CSS Marquee Logo Wall)
+        https://codepen.io/hexagoncircle/pen/eYMrGwW  (CSS Marquee Examples)
+
+Exact demo CSS (Logo Wall pen, core marquee rules only):
+
+:root {
+  --gap: calc(var(--size) / 14);
+  --duration: 60s;
+  --scroll-start: 0;
+  --scroll-end: calc(-100% - var(--gap));
+}
+
+.marquee {
+  display: flex;
+  overflow: hidden;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  gap: var(--gap);
+  -webkit-mask-image: linear-gradient(
+    var(--mask-direction, to right),
+    hsl(0 0% 0% / 0),
+    hsl(0 0% 0% / 1) 20%,
+    hsl(0 0% 0% / 1) 80%,
+    hsl(0 0% 0% / 0)
+  );
+          mask-image: linear-gradient(
+    var(--mask-direction, to right),
+    hsl(0 0% 0% / 0),
+    hsl(0 0% 0% / 1) 20%,
+    hsl(0 0% 0% / 1) 80%,
+    hsl(0 0% 0% / 0)
+  );
+}
+
+.marquee__group {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--gap);
+  min-width: 100%;
+  animation: scroll-x var(--duration) linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__group {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes scroll-x {
+  from {
+    transform: translateX(var(--scroll-start));
+  }
+  to {
+    transform: translateX(var(--scroll-end));
+  }
+}
+
+Exact demo HTML shape (logos swapped for SarkariJobs+ official marks):
+
+<div class="marquee">
+  <div class="marquee__group">
+    <!-- logos -->
+  </div>
+  <div aria-hidden="true" class="marquee__group">
+    <!-- same logos again -->
+  </div>
+</div>
+
+From the companion "CSS Marquee Examples" pen (same author/article):
+.marquee--hover-pause:hover .marquee__content { animation-play-state: paused; }
+(the hover-pause class, applied to .marquee__group in the local paste)

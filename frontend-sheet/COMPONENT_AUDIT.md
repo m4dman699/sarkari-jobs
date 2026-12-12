@@ -1,0 +1,48 @@
+# SarkariJobs+ component audit — researched upgrades
+
+Local audit, 12 Dec 2026. Live and local homepages currently expose the same nine headings/sections: editorial hero, source-trust ribbon, method band, journey diagram, ticker, categories, India map, NCS spotlight/toolkit, notification/result/admit-card grids, footer.
+
+| Component | Current local state | Researched pattern | Decision |
+|---|---|---|---|
+| Header/nav | Sticky translucent white, tricolor underline | 21st floating glass navbar; ThreeUI Animated Top Dock | Keep. Mobile dock is a later HTML decision, not a CSS-only change. |
+| Hero | Editorial navy hero, video/WebP, 3D flag, search pill, glass stats | 21st dark aurora hero; spotlight scrim (already present) | **Upgrade now:** gradient glass stats + tabular numerals. |
+| Deadline ticker | Red marquee, pauses on hover/focus | Glass marquee (21st testimonials/marquee) | **Upgrade now:** fade-mask edges on the viewport. |
+| Trust ribbon | Gradient hairline card, greyscale official marks | Featured-panel pattern (21st pricing/featured cards) | Keep. Already matches; do not regenerate official logos. |
+| Method cards | Photo cards with tricolor progress bar | Editorial step cards (21st steppers) | Keep. Numerals and progress line already implement the pattern. |
+| Journey diagram | Typographic process band (shared with detail pages) | Swiss editorial system | Keep. |
+| Process steps (homepage) | Flat horizontal 5-step list | Klarhimmel UI “Steps, with image” registry block (exact published block, full implementation) | **Shipped:** component heading (eyebrow/44px title/lead), sticky 4/5 photo panel left, five numbered steps + CTA right. Horizontal variant was stripped to a list and read as basic; Aceternity Sticky Scroll/Timeline rejected as too tall. |
+| Categories | Cards with tricolor top wipe, lift on hover | Bento feature cards (21st) | Keep; add soft radial hover wash in the polish pass. |
+| India map | Interactive SVG states, magnifier insets, tooltip | Map/dashboard pattern | Keep. Any redesign needs data/interaction review, not CSS alone. |
+| NCS spotlight/toolkit | Bento photo tile + poster ribbon | Bento product features (21st) | Keep. Already the strongest bento on the page. |
+| Job/result/admit cards | Status left border, portal mark, tags, dashed date row, countdown chips | Clean dashboard cards (21st) | **Upgrade now:** tricolor top sweep on hover/focus-within, tabular numerals for dates/countdowns. |
+| Footer | Navy, radial washes, tricolor strip | Big-wordmark / modern minimal footer | Keep. Wordmark footer is a brand decision for later. |
+| Guide hero/cards | Navy hero, dot mask, ambient WebP, dark image cards with accent bar | Dark gradient + glass stat tiles | **Upgrade now:** gradient glass `.g-stat`, tabular stat values, focus-within card ring. |
+| Guide diagrams | HTML/CSS step cards, framed illustrative figure | Editorial/diagram system | Keep. Text stays live HTML, never baked into art. |
+| Detail hero/facts | Navy panel, colour-coded fact cards, timeline, sticky TOC with cursor bar, FAQ details | Editorial shelf detail (ThreeUI-inspired) | **Upgrade now:** active TOC pill wash + tabular numerals on facts. Serif display headings stay a later brand decision. |
+| Global motion | Reveals, ticker, flag, orbs; reduced-motion handled | Kinetic-type / marquee patterns | Keep. No new animation loops added in this pass. |
+
+## Implemented locally in this pass (CSS only)
+
+1. `css/style.css` — hero stat glass gradient, ticker edge fade, job-card tricolor sweep + focus-within + tabular numerals, category hover wash.
+2. `css/detail.css` — active TOC pill wash, tabular numerals on fact cards.
+3. `css/guide.css` — glass guide stats, card focus-within ring.
+4. Full revamp pass (same files, “Full component revamp” blocks) — aurora hero/guide/detail backgrounds, pill nav hover, larger section display type, navy glass ticker, method-card lift, category icon motion, map wash, job-card button centering, aurora footer with larger wordmark, detail fact/related hovers and open-FAQ accent, guide jump/list/card-arrow motion. All CSS-only, reduced-motion guarded.
+5. Verified Sources (“Source-first. Never sponsored.”) — one slim ribbon strip running the pasted 21st **Infinite Slider** code verbatim (`infinite-slider.tsx` exactly as pasted, transpiled in-browser by Babel; `@/lib/utils` mapped to `js/lib-utils.js`; `InfiniteSliderBasic` demo props `gap={24} reverse`, default 25s). Deps via CDN import map (react, framer-motion, react-use-measure); the few Tailwind utilities it uses are defined scoped in `css/style.css`. No reduced-motion guard — component runs as pasted; static logo list is only the pre-mount/CDN-failure fallback. Demo 120px image height not used — logos keep site ribbon heights (uniform 40px). 24 unique official marks (expanded from 12 per user feedback so loop repeats are not visible in-viewport), card restyled to a borderless full-width ribbon (no card/border per user request) with edge fade masks; visible heading removed and pulled tight under the hero (aria-label retained). Same 12 original marks retained, plus BPSC, APSC, MPPSC, HPSC, TNPSC, NTA, CISF, Bank of Baroda, AAI, CBSE, BSF and Indian Bank; copy/link unchanged. Tests in `frontend-sheet/infinite-slider-test.html` (5 checks matching the listing demo) all pass in real Chrome, as does the homepage mount. (Earlier dark tile-panel, invented slider, static port, and brief Mulligan paste were removed; 21st locked-source modal was not bypassed — prompt came from the official Copy prompt button in logged-in Chrome.)
+6. Hero / States / Categories / Notifications — tricolor glass hero badge, gradient-border search bar with navy active segment, glass quick-link pills and flag caption, gradient category icon tiles with tabular counts, frosted map pills, glass filter rail with gradient active chip, warm-gradient job cards with ringed portal marks. Theme-blended (saffron/green/navy), styles only.
+7. Browse Jobs header CTA — Border Beam pattern (Magic UI / 21st): glass pill with a saffron-white-green light travelling the border (CSS `@property` conic rotation, 3.2s), sheen sweep on hover, static gradient border under reduced motion. Hero Search button unchanged.
+8. Process steps — Klarhimmel UI “Steps, with image” (`steps-media`) implemented in full: published markup/classes pasted (heading, sticky media, numbered steps, CTA), `kh-*` tokens mapped to measured preview values under `.steps-band` (title 44px/49.28/-1.32px desktop, 30px/33.6px mobile; lead 19px, step titles 20px, body 16px; accent → saffron, ink → navy). Media matches the demo box exactly (4/5 `kh-media`, absolute cover at all widths); per user request the media itself is now an animated generated journey illustration (`assets/steps-media-journey.mp4`, 480×640, 4s loop, no baked text) with the demo patio image (960×1440) as poster, pausing only when the tab is hidden (decorative loop; plays despite reduced-motion per user request after appearing static in that profile). CTA uses the navbar Browse Jobs border-beam glass style verbatim (same rules extended to `.steps-band .btn-primary`). Heading text is held in a Klarhimmel `cta-band` contrast panel (navy, copy-only) above the grid per user feedback that the bare heading looked shallow, with the HyperUI “Left with image” doodle as a transparent theme-recoloured SVG beside the title (no photo card), matching the frontend-site demo design. Spacing tuned per user feedback: panel padding trimmed (44px desktop) and step gap raised to 2.5rem so the steps column ends level with the media bottom. Verified desktop + 390px mobile in Chrome, no console errors. Source saved as `frontend-sheet/exact-prompts/klarhimmel-steps-media.tsx.txt`. Supersedes the horizontal variant (user: heading/media stripped, still basic).
+9. Image sizing — homepage photos resized to ~2× rendered width: method cards 800×457 (401px), guide poster 900×514 and interview poster 900×514 (445px), resume poster 800×457, NCS intro art 700×400 (348px). HTML `width`/`height` updated to the real file dimensions. Original full-size files remain in the repo; pages reference the `-800`/`-900`/`-700` variants. Verified all load in real Chrome, including the two previously hidden NCS tab posters.
+10. Our method revamp — researched 21st.dev animated cards, Magic UI Bento Grid, Aceternity Bento/motion-tabs (Pro-locked), React Bits TiltedCard/SpotlightCard, Skiper UI scroll stacks and shadcnblocks features; best fit kept: Klarhimmel `features-image-cards` (heading row + actions, three equal 4:3 media cards with badge/title/line/text-link), implemented with exact classes under `.method-band`. Media slots hold small generated animated loops (`method-notice/rules/authority.mp4`, 640×480 4s, posters = previous photos) playing only while on-screen (IntersectionObserver in `js/main.js`); primary header action reuses the navbar border-beam style. Verified desktop + mobile in Chrome, no console errors. Source: `frontend-sheet/exact-prompts/klarhimmel-features-image-cards.txt`.
+
+## Deliberately deferred
+
+- Mobile glass dock / bottom navigation — needs markup and navigation decisions.
+- Serif editorial headings on detail pages — brand typography decision.
+- WebGL/procedural hero field — performance budget and fallback review required; current animated WebP already gives motion at low cost.
+- Any framework, bundler, or new runtime dependency — project stack stays static HTML/CSS/JS.
+
+## Verify
+
+- Serve locally, compare hero stats, ticker edges, a job card hover/focus, and a detail TOC active state.
+- Run `npm run check:css` from `frontend-tools/`.
+- Review `git diff` before any commit. Nothing here is deployed by editing local files.

@@ -1,0 +1,72 @@
+Source: Klarhimmel UI — Steps, with image (registry block "steps-media")
+Page: https://ui.klarhimmel.com/blocks/steps/with-image (steps/media)
+Registry: https://ui.klarhimmel.com/r/steps-media.json
+Obtained: published registry file + rendered preview measured in Chrome.
+Chosen over Klarhimmel "Steps, horizontal" (implemented, then user asked
+for the component's own text styles/placement and its media implemented
+too) and over Aceternity Sticky Scroll/Timeline (too tall/complicated).
+Registry description: "A picture on one side that stays in view while
+three to six numbered steps run down the other."
+
+--- src/blocks/steps-media/index.tsx (verbatim) ---
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Section } from '../_shared/kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function StepsMedia({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+        <div className="mt-14 grid gap-12 @4xl:grid-cols-[1fr_1fr] @4xl:gap-16">
+          <div className="@4xl:sticky @4xl:top-8 @4xl:self-start">
+            <Media path={['media']} value={props.media} ratio="4 / 5" className="rounded-kh-xl border border-kh-line" />
+          </div>
+          <div>
+            <ol className="space-y-8">
+              {props.steps.map((s, i) => (
+                <li key={i} className="flex gap-5">
+                  <span aria-hidden className="flex size-10 shrink-0 items-center justify-center rounded-kh-pill border border-kh-line-strong bg-kh-surface text-kh-small font-semibold tabular-nums">
+                    {i + 1}
+                  </span>
+                  <div className="pt-1.5">
+                    <Text path={['steps', i, 'title']} value={s.title} as="h3" className="text-kh-heading font-semibold" />
+                    <Text path={['steps', i, 'description']} value={s.description} as="p" multiline className="mt-2 text-kh-body text-kh-muted" />
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-10">
+              <ActionLink path={['cta']} value={props.cta} />
+            </div>
+          </div>
+        </div>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(StepsMedia);
+
+--- Heading (c-proof-kit, verbatim structure) ---
+<div className="max-w-kh-narrow">
+  <p className="mb-4 text-kh-small font-medium text-kh-accent-ink">Eyebrow</p>
+  <h2 className="text-kh-title font-semibold">Title</h2>
+  <p className="mt-4 max-w-kh-lead text-kh-lead text-kh-muted">Description</p>
+</div>
+
+Rendered token sizes measured in the live preview (Chrome):
+- title (.text-kh-title): 44px, weight 600, line-height 49.28px, letter-spacing -1.32px
+- eyebrow (.text-kh-small): 14px, weight 500, margin-bottom 16px
+- description (.text-kh-lead): 19px / 29.45px, margin-top 16px, wrapper max-width 768px
+- step title (.text-kh-heading): 20px / 26px, weight 600, letter-spacing -0.24px
+- step description (.text-kh-body): 16px / 25.6px, margin-top 8px
+- number badge: 40px circle (size-10), 14px semibold tabular-nums
+- media: ratio 4 / 5, radius 22px (rounded-kh-xl), 1px border

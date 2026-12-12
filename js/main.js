@@ -746,7 +746,8 @@ function renderJobs() {
 // hid the strip for most of each day between scrapes.
 function renderTicker(jobs = []) {
   const t = document.getElementById('ticker');
-  if (!t) return;
+  const host = document.getElementById('closing-soon-marquee');
+  if (!t && !host) return;
   const wrap = document.getElementById('ticker-wrap');
   const seen = new Set();
   const picked = [];
@@ -766,26 +767,41 @@ function renderTicker(jobs = []) {
   }
   if (!picked.length) {
     if (wrap) wrap.hidden = true;
-    t.innerHTML = '';
+    if (t) t.innerHTML = '';
     return;
   }
-  const itemHTML = ({ job, days, title }) => {
-    const when = days === 0
+  const items = picked.map(({ job, days, title }) => ({
+    href: `job-details/${detailSlug(job)}/`,
+    title,
+    when: days === 0
       ? 'Closes today'
-      : `Closes ${fmtDate(job.lastDate, { day: 'numeric', month: 'short' })} · ${days}d left`;
-    return `<span><a href="job-details/${escapeHTML(detailSlug(job))}/"><b>${escapeHTML(title)}</b> ${escapeHTML(when)}</a></span>`;
-  };
-  const group = picked.map(itemHTML).join('');
-  // Duplicated group + margin-based spacing makes the -50% loop point exact.
-  // The copy is hidden from assistive tech and taken out of the tab order.
-  const duplicate = group.replaceAll('<a href=', '<a tabindex="-1" aria-hidden="true" href=');
-  t.innerHTML = group + duplicate;
+      : `Closes ${fmtDate(job.lastDate, { day: 'numeric', month: 'short' })} · ${days}d left`,
+  }));
   if (wrap) wrap.hidden = false;
-  // Constant scroll speed (~110px/s) whatever the strip's width.
-  requestAnimationFrame(() => {
-    const half = t.scrollWidth / 2;
-    if (half > 0) t.style.animationDuration = `${Math.min(90, Math.max(20, half / 110))}s`;
-  });
+  // Hand the items to the Magic UI Marquee component (mounted by the script
+  // in index.html). It may not have loaded yet, so stash the items for it —
+  // the React script reads window.__closingSoonItems on mount and also
+  // exposes window.mountClosingSoon for later updates.
+  window.__closingSoonItems = items;
+  if (typeof window.mountClosingSoon === 'function') {
+    window.mountClosingSoon(items);
+    return;
+  }
+  // Fallback (CDN/Babel unavailable): plain duplicated strip using the
+  // existing .ticker CSS animation, copy hidden from assistive tech.
+  const itemHTML = ({ href, title, when }) =>
+    `<span class="ticker-item"><a href="${escapeHTML(href)}"><b>${escapeHTML(title)}</b> ${escapeHTML(when)}</a></span>`;
+  const group = items.map(itemHTML).join('');
+  const duplicate = group.replaceAll('<a href=', '<a tabindex="-1" aria-hidden="true" href=');
+  if (host) host.innerHTML = `<div class="ticker" id="ticker">${group}${duplicate}</div>`;
+  const ft = document.getElementById('ticker');
+  if (ft) {
+    // Constant scroll speed (~110px/s) whatever the strip's width.
+    requestAnimationFrame(() => {
+      const half = ft.scrollWidth / 2;
+      if (half > 0) ft.style.animationDuration = `${Math.min(90, Math.max(20, half / 110))}s`;
+    });
+  }
 }
 
 // ---------- Count-up hero stats ----------
@@ -805,22 +821,27 @@ function animateCounts() {
   });
 }
 
-// Hero video motion contract (from the ThreeUI Sylva prompt verification list):
+// Hero/steps video motion contract (from the ThreeUI Sylva prompt verification list):
 // pause when the tab is hidden or reduced motion is requested; resume otherwise.
 document.addEventListener('DOMContentLoaded', () => {
-  const heroVideo = document.querySelector('.hero-video');
-  if (!heroVideo) return;
+  const motionVideos = document.querySelectorAll('.hero-video, .steps-journey-video');
+  if (!motionVideos.length) return;
   const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const syncHeroVideo = () => {
-    if (document.hidden || motionQuery.matches) {
-      heroVideo.pause();
-    } else {
-      heroVideo.play().catch(() => {});
-    }
+  const syncVideos = () => {
+    motionVideos.forEach(video => {
+      // The steps journey loop is decorative by explicit request: it pauses
+      // only when the tab is hidden, not on reduced-motion.
+      const reducePaused = video.classList.contains('hero-video') && motionQuery.matches;
+      if (document.hidden || reducePaused) {
+        video.pause();
+      } else {
+        video.play().catch(() => {});
+      }
+    });
   };
-  syncHeroVideo();
-  document.addEventListener('visibilitychange', syncHeroVideo);
-  if (motionQuery.addEventListener) motionQuery.addEventListener('change', syncHeroVideo);
+  syncVideos();
+  document.addEventListener('visibilitychange', syncVideos);
+  if (motionQuery.addEventListener) motionQuery.addEventListener('change', syncVideos);
 });
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -832,4 +853,18 @@ document.addEventListener('DOMContentLoaded', () => {
   renderJobs();
   animateCounts();
   document.getElementById('show-more-announcements')?.addEventListener('click', showMoreAnnouncements);
+});
+
+// Play decorative loops only while on screen (saves data/battery).
+document.addEventListener('DOMContentLoaded', () => {
+  const loops = document.querySelectorAll('.method-loop, .steps-journey-video');
+  if (!loops.length || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const video = entry.target;
+      if (entry.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    });
+  }, { threshold: 0.15 });
+  loops.forEach(video => io.observe(video));
 });

@@ -156,7 +156,7 @@ nav a:hover::after { width: 100%; }
   border: none;
 }
 .btn-primary {
-  background: linear-gradient(135deg, var(--saffron) 0%, var(--green) 160%);
+  background: linear-gradient(135deg, var(--saffron) 0%, #e07f1a 55%, rgba(19, 136, 8, .8) 185%);
   color: #fff;
   box-shadow: 0 6px 18px rgba(255,153,51,.35);
 }
@@ -1802,7 +1802,9 @@ footer {
   initial-value: 0deg;
   inherits: false;
 }
-header .btn-primary {
+header .btn-primary,
+.method-band .btn-primary,
+.steps-band .btn-primary {
   position: relative;
   overflow: hidden;
   isolation: isolate;
@@ -1810,14 +1812,16 @@ header .btn-primary {
   border-radius: 999px;
   color: var(--navy);
   background:
-    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 72%, rgba(19, 136, 8, .55) 100%) padding-box,
-    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 62%, var(--saffron) 78%, #ffffff 87%, var(--green) 95%, rgba(23, 43, 77, .18) 100%) border-box;
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 68%, rgba(19, 136, 8, .30) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(23, 43, 77, .18) 100%) border-box;
   -webkit-backdrop-filter: blur(12px) saturate(1.4);
   backdrop-filter: blur(12px) saturate(1.4);
   box-shadow: inset 0 1px rgba(255, 255, 255, .75), 0 10px 24px -14px rgba(18, 35, 66, .35);
   animation: browseBeamSpin 3.2s linear infinite;
 }
-header .btn-primary::after {
+header .btn-primary::after,
+.method-band .btn-primary::after,
+.steps-band .btn-primary::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -1827,16 +1831,32 @@ header .btn-primary::after {
   transform: translateX(-130%);
   transition: transform .6s var(--ease-out);
 }
-header .btn-primary:hover {
+header .btn-primary:hover,
+.method-band .btn-primary:hover,
+.steps-band .btn-primary:hover {
   color: #7a3d00;
   transform: translateY(-1px);
   box-shadow: inset 0 1px rgba(255, 255, 255, .85), 0 14px 28px -14px rgba(224, 127, 26, .55);
 }
-header .btn-primary:hover::after { transform: translateX(130%); }
+header .btn-primary:hover::after,
+.method-band .btn-primary:hover::after,
+.steps-band .btn-primary:hover::after { transform: translateX(130%); }
 @keyframes browseBeamSpin { to { --browse-angle: 360deg; } }
 @media (prefers-reduced-motion: reduce) {
-  header .btn-primary { animation: none; }
-  header .btn-primary::after { transition: none; }
+  header .btn-primary,
+  .method-band .btn-primary,
+  .steps-band .btn-primary { animation: none; }
+  header .btn-primary::after,
+  .method-band .btn-primary::after,
+  .steps-band .btn-primary::after { transition: none; }
+}
+/* Keep the label above the travelling beam/sheen layers so the light never
+   washes out the letters (beam buttons: navbar + steps CTA). */
+header .btn-primary .btn-label,
+.method-band .btn-primary .btn-label,
+.steps-band .btn-primary .btn-label {
+  position: relative;
+  z-index: 2;
 }
 
 /* ---------- Hero / States / Categories / Notifications revamp (local) ----------
@@ -1922,3 +1942,617 @@ header .btn-primary:hover::after { transform: translateX(130%); }
   .hero--editorial .hero-links a, .cat-chip-rail .chip { transition: none; }
 }
 
+/* ---------- Hero + Footer — HyperUI copy-paste components ----------
+   Hero: "Center (Dark)" banner (hyperui.dev/components/marketing/banners);
+   Footer: "Centered (Dark)" (hyperui.dev/components/marketing/footers).
+   Exact published code saved in frontend-sheet/exact-prompts/hyperui-*.txt.
+   Below are the Tailwind utilities those snippets use, mapped structurally
+   under .hyper-hero / .hyper-footer (site colours: navy ground, saffron
+   strong/buttons). Search form, stats and footer links keep their ids. */
+.hyper-hero { position: relative; padding: 0; }
+.hyper-hero .hyper-inner { width: 100%; max-width: 80rem; margin-inline: auto; padding: 3.5rem 1rem; }
+@media (min-width: 640px) { .hyper-hero .hyper-inner { padding: 5rem 1.5rem; } }
+@media (min-width: 1024px) { .hyper-hero .hyper-inner { padding: 6.5rem 2rem; } }
+.hyper-hero .hyper-center { max-width: 65ch; margin-inline: auto; text-align: center; }
+.hyper-hero .hero-kicker { justify-content: center; }
+.hyper-hero h1 { margin: 0; color: #fff; font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -.02em; }
+.hyper-hero h1 strong { color: var(--saffron); font-weight: 800; }
+.hyper-hero .hyper-sub { margin: 1rem auto 0; max-width: 52ch; color: #c9d4e6; font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.7; }
+.hyper-hero .hyper-cta { margin-top: 1.25rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+@media (min-width: 640px) { .hyper-hero .hyper-cta { margin-top: 1.5rem; } }
+.hyper-hero .hyper-btn-primary,
+.hyper-hero .hyper-btn-secondary {
+  display: inline-block; border-radius: .5rem; padding: .75rem 1.25rem;
+  font-size: .95rem; font-weight: 600; text-decoration: none;
+  transition: transform .2s var(--ease-out), box-shadow .2s var(--ease-out), background .2s var(--ease-out);
+}
+.hyper-hero .hyper-btn-primary {
+  color: #fff; border: 1px solid #e07f1a;
+  background: linear-gradient(135deg, var(--saffron), #e07f1a 55%, var(--green) 170%);
+  box-shadow: 0 10px 24px -12px rgba(224, 127, 26, .65);
+}
+.hyper-hero .hyper-btn-primary:hover { transform: translateY(-2px); }
+.hyper-hero .hyper-btn-secondary { color: #e8eef8; border: 1px solid rgba(255, 255, 255, .35); background: rgba(255, 255, 255, .07); }
+.hyper-hero .hyper-btn-secondary:hover { background: rgba(255, 255, 255, .15); transform: translateY(-2px); }
+.hyper-hero .search-bar { margin: 1.5rem auto 0; max-width: 46rem; text-align: left; }
+.hyper-hero .hero-stats { justify-content: center; }
+.hyper-hero .hero-links { justify-content: center; }
+.hyper-hero .hero-photo {
+  position: relative; margin: 2.5rem auto 0; max-width: 72rem;
+  border-radius: 22px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .22);
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, .65);
+}
+.hyper-hero .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 21/9; object-fit: cover; }
+.hyper-hero .hero-photo .hero-flag-caption { position: absolute; left: 16px; bottom: 16px; }
+@media (max-width: 640px) { .hyper-hero .hero-photo img { aspect-ratio: 4/3; } }
+
+.hyper-footer { border-top: 1px solid rgba(255, 255, 255, .14); }
+.hyper-footer .hyper-foot-inner { max-width: 64rem; margin-inline: auto; padding: 3rem 1rem; text-align: center; }
+@media (min-width: 640px) { .hyper-footer .hyper-foot-inner { padding-inline: 1.5rem; } }
+@media (min-width: 1024px) { .hyper-footer .hyper-foot-inner { padding-inline: 2rem; } }
+.hyper-footer .flex { display: flex; }
+.hyper-footer .justify-center { justify-content: center; }
+.hyper-footer .hyper-foot-logo {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: #fff; font-size: 1.55rem; font-weight: 850; letter-spacing: -.02em; text-decoration: none;
+}
+.hyper-footer .hyper-foot-desc { margin: 1rem auto 0; max-width: 46ch; color: #a9b8cf; font-size: .92rem; line-height: 1.65; }
+.hyper-footer .hyper-foot-nav { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 2rem; row-gap: .75rem; margin: 2rem 0 0; padding: 0; list-style: none; font-size: .875rem; }
+.hyper-footer .hyper-foot-nav a { color: #c7d2e4; text-decoration: none; }
+.hyper-footer .hyper-foot-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.hyper-footer .hyper-foot-legal { margin-top: 2rem; font-size: .875rem; color: #93a5c0; }
+.hyper-footer .hyper-foot-legal p { margin: 0; }
+.hyper-footer .hyper-foot-legal a { color: #c7d2e4; }
+.hyper-footer .hyper-foot-copy { margin-top: .6rem !important; color: #93a5c0; line-height: 1.6; }
+
+/* ---------- Closing Soon — Magic UI "Marquee" component ----------
+   Component code runs verbatim (script in index.html; exact source in
+   frontend-sheet/exact-prompts/magicui-marquee.tsx.txt). The Tailwind
+   utilities it emits are mapped below, scoped to #closing-soon-marquee:
+     wrapper: group flex gap-(--gap) overflow-hidden p-2 [--duration:40s] [--gap:1rem] flex-row
+     copies:  flex shrink-0 justify-around gap-(--gap) motion-reduce:animate-none
+              animate-marquee flex-row group-hover:[animation-play-state:paused] (pauseOnHover)
+   animate-marquee keyframes (Magic UI theme): to translateX(-100% - var(--gap)). */
+#closing-soon-marquee { flex: 1 1 auto; min-width: 0; }
+#closing-soon-marquee .ticker-marquee {
+  --duration: 40s;
+  --gap: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: var(--gap);
+  overflow: hidden;
+  padding: 2px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+#closing-soon-marquee .ticker-marquee > div {
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  justify-content: space-around;
+  gap: var(--gap);
+  animation: marquee var(--duration) linear infinite;
+}
+@keyframes marquee {
+  to { transform: translateX(calc(-100% - var(--gap))); }
+}
+#closing-soon-marquee .ticker-marquee:hover > div { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  /* Keep the copied component animating as-is (same treatment as the
+     Infinite Slider above): override the site catch-all kill-switch. */
+  #closing-soon-marquee .ticker-marquee > div {
+    animation: marquee var(--duration) linear infinite !important;
+  }
+}
+/* Ticker items (site content inside the component's children) */
+.ticker-item { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: .88rem; font-weight: 600; }
+.ticker-item::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: rgba(255, 255, 255, .7); flex: 0 0 auto; }
+.ticker-item a { color: inherit; text-decoration: none; }
+.ticker-item a:hover, .ticker-item a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.ticker-item b { color: #ffe0e0; font-weight: 850; }
+
+
+/* ---------- Hero headline accent — Magic UI "Aurora Text" ----------
+   Component code runs verbatim (script in index.html; exact source in
+   frontend-sheet/exact-prompts/magicui-aurora-text.txt). Scoped mapping of
+   its utilities: animate-aurora keyframes (Magic UI theme), bg-size 200% auto,
+   bg-clip-text, text-transparent. Gradient colours come from the component's
+   inline style (tricolor props passed at mount). */
+.hyper-hero .animate-aurora {
+  animation: aurora 8s ease-in-out infinite alternate;
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@keyframes aurora {
+  0% { background-position: 0% 50%; transform: rotate(-5deg) scale(0.9); }
+  25% { background-position: 50% 100%; transform: rotate(5deg) scale(1.1); }
+  50% { background-position: 100% 50%; transform: rotate(-3deg) scale(0.95); }
+  75% { background-position: 50% 0%; transform: rotate(3deg) scale(1.05); }
+  100% { background-position: 0% 50%; transform: rotate(-5deg) scale(0.9); }
+}
+.hyper-hero #aurora-headline .relative { position: relative; }
+.hyper-hero #aurora-headline .inline-block { display: inline-block; }
+
+/* Verified Sources: logos only — slim ribbon, no copy block. */
+.trust-ribbon { padding: 14px 18px; }
+
+
+/* ---------- Hero background — Aceternity "Wavy Background" ----------
+   Component runs verbatim as the hero background layer (script in
+   index.html; exact prompt in
+   frontend-sheet/exact-prompts/aceternity-wavy-background-prompt.md).
+   Its Tailwind utilities are mapped structurally under #hero-wavy-root:
+   container h-screen flex flex-col items-center justify-center,
+   canvas absolute inset-0 z-0, children wrapper relative z-10. */
+.hyper-hero { overflow: hidden; }
+.hyper-hero-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  padding: 4.5rem 1rem 2.5rem;
+}
+.hyper-hero .hyper-center {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 42rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  text-align: center;
+}
+#hero-wavy-root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+#hero-wavy-root > div {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#hero-wavy-root canvas { position: absolute; inset: 0; z-index: 0; }
+#hero-wavy-root > div > div { position: relative; z-index: 10; }
+
+/* ---------- Hero glass touches (badge/search) + Verified Sources ribbons ---------- */
+.hyper-hero .hero-badge {
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  backdrop-filter: blur(10px) saturate(1.4);
+}
+.hyper-hero .search-bar {
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+}
+/* Verified Sources sits right beneath the hero as its own section (no
+   overlap): white ribbon, highlighted heading, then the Infinite Slider. */
+.source-trust {
+  position: static;
+  margin-top: 0;
+  padding: 8px 0 12px;
+  background: transparent;
+}
+.source-trust .trust-ribbon {
+  padding: 18px 22px 20px;
+  border: 1px solid #e6ebf2;
+  border-radius: 20px;
+  background: #fff;
+  backdrop-filter: none;
+  box-shadow: 0 20px 45px -28px rgba(18, 35, 66, .35);
+}
+.trust-highlight {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: #17243a;
+}
+
+/* ---------- Header — Aceternity Floating Navbar glass pill ----------
+   Exact pill design copied from components/ui/floating-navbar.tsx (saved in
+   frontend-sheet/exact-prompts/aceternity-floating-navbar-prompt.md):
+   fixed centred pill, rounded-full border-white/10 bg-white/80 backdrop-blur-md,
+   links rounded-full px-4 py-2 text-sm hover:bg-neutral-100, divider h-5 w-px.
+   Applied to the static site header (the React component hides itself at
+   page top by design, which would remove the site header). */
+header {
+  position: fixed;
+  top: 1rem;
+  inset-inline: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  padding-inline: 12px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  pointer-events: none;
+}
+header .nav-wrap {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: .375rem .5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .45);
+  background: linear-gradient(rgba(255, 255, 255, .34), rgba(255, 255, 255, .16));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .55), 0 18px 40px -18px rgba(0, 0, 0, .45);
+  -webkit-backdrop-filter: blur(18px) saturate(1.7);
+  backdrop-filter: blur(18px) saturate(1.7);
+}
+header .logo { font-size: 1.3rem; padding-inline: .5rem; white-space: nowrap; }
+header nav ul { gap: .25rem; }
+header nav a {
+  padding: .5rem 1rem;
+  border-radius: 999px;
+  font-size: .875rem;
+  font-weight: 600;
+  color: #232323;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, .35);
+  white-space: nowrap;
+}
+header nav a:hover { background: rgba(255, 255, 255, .45); color: #000; }
+header .nav-divider { width: 1px; height: 1.25rem; background: rgba(23, 36, 58, .28); flex: 0 0 auto; }
+header .btn-primary { font-size: .875rem; padding: .5rem 1rem; white-space: nowrap; }
+.hyper-hero .hyper-hero-inner { padding-top: 7.5rem; }
+@media (max-width: 900px) {
+  header .nav-wrap { max-width: calc(100vw - 16px); overflow: hidden; border-radius: 26px; flex-wrap: wrap; justify-content: center; }
+  header nav { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; }
+  header nav::-webkit-scrollbar { display: none; }
+  header .logo { font-size: 1.05rem; }
+  header nav a { padding: .45rem .7rem; }
+  header .btn-primary { padding: .45rem .8rem; font-size: .8rem; }
+}
+
+
+
+/* ---------- Steps — Klarhimmel UI "Steps, with image" (full block) ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-steps-media.tsx.txt.
+   The block's markup/classes are pasted (heading eyebrow/title/description,
+   sticky 4/5 media, numbered steps, CTA slot); kh-* tokens are mapped to
+   their measured rendered values under .steps-band (accent -> site saffron,
+   ink -> navy). Media matches the published demo exactly: 4/5 box at every
+   width, absolutely-positioned cover image (demo file 960x1440). */
+.steps-band { padding: 3rem 0 3.5rem; }
+.steps-band .klar-media .max-w-kh-narrow { max-width: 768px; }
+.steps-band .klar-media .text-kh-accent-ink {
+  margin: 0 0 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+  color: #b95e06;
+}
+.steps-band .klar-media h2.text-kh-title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 49.28px;
+  letter-spacing: -1.32px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.steps-band .klar-media .text-kh-lead {
+  margin: 1rem 0 0;
+  max-width: 38rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  color: #5b6b82;
+}
+.steps-band .klar-media .mt-14 {
+  display: grid;
+  gap: 3rem;
+  margin-top: 3.5rem;
+}
+.steps-band .klar-media .kh-media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-radius: 22px;
+  background: #eef1f6;
+}
+.steps-band .klar-media .kh-media img,
+.steps-band .klar-media .kh-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (min-width: 1024px) {
+  .steps-band .klar-media .mt-14 {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+  .steps-band .klar-media .mt-14 > div:first-child {
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+  }
+}
+.steps-band .klar-media ol.space-y-8 {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.steps-band .klar-media ol.space-y-8 li { display: flex; gap: 1.25rem; }
+.steps-band .klar-media ol.space-y-8 li + li { margin-top: 2.5rem; }
+.steps-band .klar-media li > span {
+  display: flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #d7dde8;
+  border-radius: 999px;
+  background: #fff;
+  font-size: .875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--navy);
+}
+.steps-band .klar-media li > div { padding-top: .375rem; }
+.steps-band .klar-media h3.text-kh-heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  letter-spacing: -.012em;
+  font-weight: 600;
+  color: var(--navy);
+}
+.steps-band .klar-media .text-kh-body {
+  margin: .5rem 0 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #5b6b82;
+}
+.steps-band .klar-media .mt-10 { margin-top: 3rem; }
+
+@media (max-width: 640px) {
+  .steps-band .klar-media h2.text-kh-title {
+    font-size: 30px;
+    line-height: 33.6px;
+    letter-spacing: -.9px;
+  }
+}
+
+/* Steps heading holder — Klarhimmel "Call to action, band" (contrast panel,
+   copy-only form). Exact source:
+   frontend-sheet/exact-prompts/klarhimmel-cta-band.tsx.txt. Panel tokens map
+   to the site navy inverse tone; kh-* text sizes reuse the steps-media map
+   above (title 44px/30px mobile), colours flip to white/light on navy. */
+.steps-band .klar-media .klar-band {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  border-radius: 22px;
+  padding: 2.25rem 2rem;
+  color: #fff;
+  background:
+    radial-gradient(560px 300px at 8% 0%, rgba(255, 153, 51, .16), transparent 60%),
+    radial-gradient(520px 280px at 96% 100%, rgba(19, 136, 8, .14), transparent 60%),
+    linear-gradient(135deg, #0b1428 0%, #152746 100%);
+}
+.steps-band .klar-media .klar-band > div { min-width: 0; flex: 1; max-width: 44rem; }
+.steps-band .klar-media .klar-band .text-kh-accent-ink { color: #ffb066; }
+.steps-band .klar-media .klar-band h2.text-kh-title { color: #fff; }
+.steps-band .klar-media .klar-band .text-kh-lead {
+  margin-top: .75rem;
+  color: #c9d4e6;
+}
+@media (min-width: 1024px) {
+  .steps-band .klar-media .klar-band {
+    flex-direction: row;
+    align-items: center;
+    padding: 2.75rem 3rem;
+  }
+}
+
+/* Panel art beside the heading (theme-matched frame from the journey
+   animation): sits in the band's right action area on desktop, below the
+   text on small screens. */
+.steps-band .klar-media .klar-band-art {
+  flex: 0 0 auto;
+  width: min(330px, 100%);
+}
+.steps-band .klar-media .klar-band-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 16px;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .55);
+}
+@media (max-width: 1023px) {
+  .steps-band .klar-media .klar-band-art { width: min(300px, 100%); }
+}
+
+/* Panel doodle (HyperUI "Left with image" illustration, theme-recoloured):
+   transparent SVG beside the heading — no card, border or shadow. */
+.steps-band .klar-media .klar-band > .klar-band-doodle {
+  flex: 0 0 330px;
+  max-width: 330px;
+}
+.steps-band .klar-media .klar-band-doodle img {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  aspect-ratio: 4 / 3;
+}
+@media (max-width: 1023px) {
+  .steps-band .klar-media .klar-band > .klar-band-doodle {
+    flex: none;
+    width: min(300px, 100%);
+  }
+}
+
+/* Logo ribbon edge fades (clean marquee edges, card style above). */
+#verified-sources-slider {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+/* Verified Sources borderless full-width ribbon (user request): no card,
+   runs directly left to right edge to edge; slider keeps its edge fades. */
+.source-trust .trust-ribbon {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  padding-inline: 0;
+}
+.source-trust .trust-ribbon::before { display: none; }
+
+/* Verified Sources pulled tight under the hero (heading removed per user
+   request): minimal top spacing before the borderless ribbon. */
+.source-trust { padding-top: 8px; }
+.source-trust .trust-ribbon { padding-top: 8px; padding-bottom: 16px; }
+
+/* ---------- Method cards — Klarhimmel "Features, image cards" ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-features-image-cards.txt.
+   Markup/classes pasted (heading row + actions, equal 3-card grid, 4/3 media,
+   badge/title/line/text-link). kh-* tokens mapped under .method-band;
+   media slots hold small animated loops (videos 1-2, animated WebP 3). */
+.method-band .klar-cards > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.method-band .klar-cards > div:first-child > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 768px;
+}
+.method-band .klar-cards .font-kh-mono {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: #b95e06;
+}
+.method-band .klar-cards h2.text-kh-title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 49.28px;
+  letter-spacing: -1.32px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.method-band .klar-cards .text-kh-lead {
+  margin: 0;
+  max-width: 38rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  color: #5b6b82;
+}
+.method-band .klar-cards .flex-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; flex-shrink: 0; }
+@media (min-width: 900px) {
+  .method-band .klar-cards > div:first-child {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 640px) {
+  .method-band .klar-cards h2.text-kh-title {
+    font-size: 30px;
+    line-height: 33.6px;
+    letter-spacing: -.9px;
+  }
+}
+.method-band .klar-cards ul {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 3rem 0 0;
+  padding: 0;
+}
+@media (min-width: 900px) {
+  .method-band .klar-cards ul { grid-template-columns: repeat(3, 1fr); }
+}
+.method-band .klar-cards li {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e3e8f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px -20px rgba(18, 35, 66, .30);
+}
+.method-band .klar-cards .kh-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #eef1f6;
+}
+.method-band .klar-cards .kh-media video,
+.method-band .klar-cards .kh-media img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.method-band .klar-cards li > div:last-child {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: 1.5rem;
+}
+.method-band .klar-cards .rounded-full {
+  border-radius: 999px;
+  background: #fff2e2;
+  padding: .25rem .75rem;
+  font-size: .75rem;
+  color: #b95e06;
+}
+.method-band .klar-cards h3.text-kh-heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--navy);
+}
+.method-band .klar-cards .text-kh-body {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #5b6b82;
+}
+.method-band .klar-cards li a.mt-auto {
+  margin-top: auto;
+  padding-top: .5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 500;
+  color: #b95e06;
+  text-decoration: none;
+}
+.method-band .klar-cards li a.mt-auto:hover { text-decoration: underline; }
+.method-band .klar-cards li a.mt-auto svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+
+/* Method-section beam buttons: blended saffron->white->soft-green gradient
+   (user request: blend, not removal). */
+.method-band .btn-primary {
+  background:
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 68%, rgba(19, 136, 8, .30) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(23, 43, 77, .18) 100%) border-box;
+}

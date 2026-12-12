@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SarkariJobs+ Frontend Style Sheet</title>
+  <meta name="description" content="Local style previews and copyable implementation prompts mapped to SarkariJobs+ sections.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="tricolor" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Sarkari<span>Jobs</span><em>+</em> Frontend Sheet</a>
+      <nav aria-label="Style sheet">
+        <a href="stack.html">194 pattern stack</a>
+        <a href="../index.html">Live homepage</a>
+        <a href="../FRONTEND_STYLE_GUIDE.md">Current style guide</a>
+        <a href="#how">How to use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow"><i></i> Local research sheet · no production changes</span>
+      <h1>Latest UI patterns, <span class="hl">mapped to SarkariJobs+</span></h1>
+      <p class="lede">Public pattern research from 21st.dev and ThreeUI, translated into this project’s existing saffron, green, and navy system. Preview first, copy a prompt, then adapt one section at a time.</p>
+      <div class="stats" aria-label="Sheet summary">
+        <span class="stat">8 styles</span>
+        <span class="stat">21st.dev patterns</span>
+        <span class="stat">ThreeUI patterns</span>
+        <span class="stat">Static HTML/CSS/JS only</span>
+        <span class="stat">Reduced-motion ready</span>
+      </div>
+    </section>
+
+    <div class="controls" role="group" aria-label="Filter styles">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All styles</button>
+      <button class="filter" type="button" data-filter="21st" aria-pressed="false">21st patterns</button>
+      <button class="filter" type="button" data-filter="threeui" aria-pressed="false">ThreeUI patterns</button>
+      <button class="filter" type="button" data-filter="foundation" aria-pressed="false">Sarkari foundation</button>
+      <label class="search" style="display:none"><input id="search" type="search" placeholder="Search styles"></label>
+      <input class="search" id="search-input" type="search" aria-label="Search styles" placeholder="Search styles, sections, or tokens">
+    </div>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+
+    <section aria-labelledby="tokens-title">
+      <h2 id="tokens-title">Current Sarkari tokens used by every prompt</h2>
+      <div class="tokens-band">
+        <div class="token-card"><i style="background:#FF9933"></i><b>--saffron</b><span>#FF9933 · primary accent</span></div>
+        <div class="token-card"><i style="background:#138808"></i><b>--green</b><span>#138808 · live / success</span></div>
+        <div class="token-card"><i style="background:#172B4D"></i><b>--navy</b><span>#172B4D · structural colour</span></div>
+        <div class="token-card"><i style="background:#0A1128"></i><b>--bg-dark</b><span>#0A1128 · hero / footer</span></div>
+        <div class="token-card"><i style="background:#F5F7FA"></i><b>--off-white</b><span>#F5F7FA · page background</span></div>
+        <div class="token-card"><i style="background:linear-gradient(90deg,#FF9933,#fff 50%,#138808)"></i><b>--tricolor</b><span>Section rhythm and status</span></div>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How to use a prompt</h2>
+      <div class="how-grid">
+        <article><b>1. Pick one section</b><p>Start with one homepage or detail section. Do not apply a whole sheet at once; the current visual baseline is already coherent.</p></article>
+        <article><b>2. Paste the prompt</b><p>Give the prompt to your coding agent with this repository open. It tells the agent to preserve official links, dates, logos, and the static stack.</p></article>
+        <article><b>3. Preview locally</b><p>Serve the project locally, compare desktop and mobile, check reduced motion, then run the project CSS, HTML, and JS checks before any commit.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Sources:</strong> <a href="https://21st.dev/community/components/s/bento">21st bento patterns</a>, <a href="https://21st.dev/community/components/s/hero">21st heroes</a>, <a href="https://21st.dev/community/components/s/testimonials">21st testimonials</a>, <a href="https://threeui.com/hero/complete-shelf-landing-page">ThreeUI Complete Shelf</a>, and the public <a href="https://github.com/MengTo/threeui">ThreeUI Community repository</a>. Previews here are small original CSS recreations of the patterns, not copied component source or paid assets.</p>
+      <p>Guardrail: never invent dates, deadlines, vacancies, or official links. Keep real portal logos and source attribution visible.</p>
+    </div>
+  </footer>
+
+  <script type="application/json" id="style-data">
+[
+  {
+    "id": "bento-source-guide",
+    "source": "21st",
+    "sourceLabel": "21st · Bento pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/bento",
+    "sourceName": "21st Bento collection — Bento Product Features / Magnified Bento",
+    "title": "Bento source and category guide",
+    "description": "One large priority cell plus smaller proof, count, and action cells. Hierarchy comes from size and content type, not decoration.",
+    "applyTo": "Homepage categories, NCS source guide, trusted-source ribbon",
+    "preview": "bento",
+    "tokens": [
+      {"name": "Navy", "value": "#172B4D"},
+      {"name": "Saffron", "value": "#FF9933"},
+      {"name": "Green", "value": "#138808"},
+      {"name": "Radius", "value": "20px"}
+    ],
+    "prompt": "In this static SarkariJobs+ project, rebuild one homepage section as a responsive bento using the existing tokens only (--saffron #FF9933, --green #138808, --navy #172B4D, --bg-dark #0A1128, --off-white #F5F7FA). Use semantic ul/li cells: one large cell for the main source/action, one stat cell, one checklist cell, and one small link cell. Preserve real HTML text, official logos, source attribution, and accessible names. On mobile, reorder so the primary cell appears first and every cell becomes full width. Add visible focus states, prefers-reduced-motion support, and keep the existing hover lift restrained. Do not add a framework, bundler, generated logo, or invented facts."
+  },
+  {
+    "id": "aurora-hero",
+    "source": "21st",
+    "sourceLabel": "21st · Dark hero pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/hero",
+    "sourceName": "21st Hero collection — Minimalist Spotlight Hero / Hero Modern",
+    "title": "Dark aurora hero with search",
+    "description": "Deep navy field, soft saffron/green/blue glows, tight display type, and one dominant search control.",
+    "applyTo": "Homepage hero and guide-page heroes",
+    "preview": "aurora",
+    "tokens": [
+      {"name": "Hero navy", "value": "#0A1128"},
+      {"name": "Saffron glow", "value": "#FF9933"},
+      {"name": "Green glow", "value": "#138808"},
+      {"name": "Search", "value": "white pill"}
+    ],
+    "prompt": "Restyle the SarkariJobs+ hero as a dark aurora section while keeping its current content, real WebP background, 3D flag, search action, and stats. Layer radial saffron, green, and blue glows over --bg-dark, use a radial spotlight scrim plus left-to-right wash for text contrast, and keep the white search pill as the single dominant action. Headline: clamp size, tight negative tracking, text-wrap balance. Preserve the existing focus-within ring, staggered reveals, and reduced-motion behavior. Static HTML/CSS only; do not add WebGL to the homepage."
+  },
+  {
+    "id": "editorial-shelf",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Editorial pattern",
+    "sourceUrl": "https://threeui.com/hero/complete-shelf-landing-page",
+    "sourceName": "ThreeUI — Complete Shelf",
+    "title": "Editorial shelf detail panel",
+    "description": "Serif display type, ruled metadata, restrained copper-saffron accent, and one focused detail surface beside the subject.",
+    "applyTo": "Job detail pages, guide heroes, fact panels",
+    "preview": "shelf",
+    "tokens": [
+      {"name": "Paper", "value": "#F5F7FA"},
+      {"name": "Ink navy", "value": "#172B4D"},
+      {"name": "Copper accent", "value": "#C87046"},
+      {"name": "Serif", "value": "Iowan/Georgia"}
+    ],
+    "prompt": "Create an original editorial detail treatment for SarkariJobs+ detail pages: warm off-white surface, serif display heading with tight tracking, mono uppercase eyebrow, ruled two-column metadata list, and one saffron/copper accent. Keep breadcrumbs, official Apply links, dates, eligibility, and source attribution as real HTML. Use large index numerals sparingly, generous whitespace, and a sticky or side metadata panel on desktop that stacks cleanly on mobile. Do not copy ThreeUI code or assets; build the pattern with this project’s CSS variables and existing components."
+  },
+  {
+    "id": "procedural-field",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Procedural pattern",
+    "sourceUrl": "https://threeui.com/hero/betawise-landing-page",
+    "sourceName": "ThreeUI — Betawise Globe background pattern",
+    "title": "Procedural field background",
+    "description": "A quiet generated field behind the hero: dots, grain, and soft light with strict performance fallbacks.",
+    "applyTo": "Guide heroes and optional homepage atmosphere layer",
+    "preview": "field",
+    "tokens": [
+      {"name": "Deep navy", "value": "#05070D"},
+      {"name": "Saffron light", "value": "#FF9933"},
+      {"name": "Green light", "value": "#138808"},
+      {"name": "Motion", "value": "reduced-motion safe"}
+    ],
+    "prompt": "Add an optional procedural atmosphere layer to one SarkariJobs+ guide hero using Canvas 2D or CSS gradients first. Keep it behind content, cap device pixel ratio, pause when the page is hidden or the layer is offscreen, and render a static fallback for prefers-reduced-motion. Preserve readable text with a scrim and shadow. Do not load Three.js for this small effect, do not autoplay heavy animation, and verify mobile performance in Lighthouse before considering WebGL."
+  },
+  {
+    "id": "deadline-ticker",
+    "source": "foundation",
+    "sourceLabel": "Sarkari foundation · Glass ticker",
+    "title": "Glass deadline ticker",
+    "description": "A dark translucent marquee with a pulsing saffron label. The pattern is pause-on-hover and pause-on-focus.",
+    "applyTo": "Homepage deadline ticker and result alerts",
+    "preview": "ticker",
+    "tokens": [
+      {"name": "Ticker navy", "value": "#0A1128"},
+      {"name": "Saffron", "value": "#FF9933"},
+      {"name": "Text", "value": "#E2E8F0"},
+      {"name": "Motion", "value": "32s linear"}
+    ],
+    "prompt": "Refine the existing SarkariJobs+ deadline ticker without changing its data or destinations. Use a navy translucent bar, saffron pill label with a restrained pulse, real links for every deadline, and duplicate the track content only for the seamless loop with aria-hidden on the duplicate. Pause on hover and keyboard focus, stop motion under prefers-reduced-motion, and ensure wrapping titles remain readable on mobile. Keep dates exactly as supplied by the source data."
+  },
+  {
+    "id": "dashboard-cards",
+    "source": "21st",
+    "sourceLabel": "21st · Clean dashboard pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/card",
+    "sourceName": "21st Card collection — dashboard and pricing cards",
+    "title": "Clean job dashboard cards",
+    "description": "Light operational surfaces, status colour, tabular numerals, and scannable metadata for high-frequency browsing.",
+    "applyTo": "All-jobs, results, admit-card listings",
+    "preview": "dashboard",
+    "tokens": [
+      {"name": "Surface", "value": "#FFFFFF"},
+      {"name": "Line", "value": "#DFE6F0"},
+      {"name": "Live", "value": "#138808"},
+      {"name": "Urgent", "value": "#DC2626"}
+    ],
+    "prompt": "Turn the SarkariJobs+ listing cards into a calmer dashboard pattern: white surface, one status edge colour only, real portal monogram/logo, clamped title, source and category tags, dashed date row, and tabular countdown chips. Add a simple filter/search summary area above the grid without changing the underlying data. Cards must remain fully keyboard navigable, titles must not truncate official names misleadingly, and mobile must become one column. Use existing tokens and breakpoints; no framework or client-side data invention."
+  },
+  {
+    "id": "featured-trust",
+    "source": "21st",
+    "sourceLabel": "21st · Dark Bento Pricing pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/pricing-section",
+    "sourceName": "21st Pricing collection — Dark Bento Pricing / Bento Pricing",
+    "title": "Featured trusted-source panel",
+    "description": "One elevated source panel beside quieter supporting panels. Real marks stay real; counts and links stay factual.",
+    "applyTo": "Trusted-by ribbon, source guide, state/category shortcuts",
+    "preview": "trustpanel",
+    "tokens": [
+      {"name": "Featured", "value": "#FF9933"},
+      {"name": "Support", "value": "#F5F7FA"},
+      {"name": "Navy text", "value": "#172B4D"},
+      {"name": "Border", "value": "#DFE6F0"}
+    ],
+    "prompt": "Redesign the trusted-source area as one featured panel plus two quieter supporting panels. The featured panel may use the existing gradient hairline border and tricolor accent; supporting panels stay white with soft borders. Keep every official portal logo as the real asset, keep grayscale-to-colour hover only where already used, and preserve the non-affiliation note. Counts must come from existing data or be removed. Add focus-visible states and reduced-motion handling."
+  },
+  {
+    "id": "swiss-editorial",
+    "source": "foundation",
+    "sourceLabel": "Foundation · Editorial system",
+    "title": "Swiss editorial guide system",
+    "description": "Rules, mono labels, numbered sections, and a sticky tree-like contents rail for long factual pages.",
+    "applyTo": "Guides, detail prose, editorial policy, about pages",
+    "preview": "swiss",
+    "tokens": [
+      {"name": "Ink", "value": "#111827"},
+      {"name": "Rule", "value": "#D4D4D8"},
+      {"name": "Accent", "value": "#B85E00"},
+      {"name": "Mono", "value": "ui-monospace"}
+    ],
+    "prompt": "Apply a Swiss editorial system to SarkariJobs+ guide and detail prose: black rules, mono uppercase eyebrows, numbered sections, generous line-height, balanced headings, and a sticky contents rail with a single accent active marker. Keep the tricolor only as a thin structural signal, not decoration everywhere. Tables must scroll safely on mobile, long official names must wrap, and headings must keep clear anchor scroll margins. Static HTML/CSS only."
+  },
+  {
+    "id": "glass-dock",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Floating dock pattern",
+    "sourceUrl": "https://threeui.com/hero",
+    "sourceName": "ThreeUI Hero collection — Animated Top Dock pattern family",
+    "title": "Floating glass mobile dock",
+    "description": "A small frosted quick-action dock for search and primary sections on small screens.",
+    "applyTo": "Mobile homepage and all-jobs utility navigation",
+    "preview": "dock",
+    "tokens": [
+      {"name": "Glass", "value": "white 10%"},
+      {"name": "Blur", "value": "16px"},
+      {"name": "Border", "value": "white 18%"},
+      {"name": "Dock navy", "value": "#0A1128"}
+    ],
+    "prompt": "Prototype a mobile-only floating glass dock for SarkariJobs+ with Search, Jobs, Results, and Admit Cards actions. It must sit above the page without covering content, respect safe-area insets, use real links, expose 44px touch targets, and disappear or collapse on desktop. Use backdrop blur over a solid navy fallback, keep contrast above WCAG AA, and disable blur-heavy effects under reduced motion. Do not hide the existing header navigation."
+  }
+  ]
+  </script>
+
+  <script>
+    const styles = JSON.parse(document.getElementById("style-data").textContent);
+    const grid = document.getElementById("grid");
+    const previews = {
+      bento: `<div class="mock bento" aria-hidden="true"><div>Priority source<br><b>Check dates</b></div><div>40+ official portals</div><div>Verified links</div><div>States ▾</div></div>`,
+      aurora: `<div class="mock aurora" aria-hidden="true"><h3>Never miss a deadline.</h3><div class="searchmock"><span>Search jobs, results…</span><span>Search</span></div></div>`,
+      shelf: `<div class="mock shelf" aria-hidden="true"><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i><i class="book"></i></div>`,
+      field: `<div class="mock field" aria-hidden="true"><span>Quiet procedural field</span></div>`,
+      ticker: `<div class="mock ticker" aria-hidden="true"><div class="ticker-track"><span><b>● LIVE</b> SSC · Apply by 12 Aug</span><span>UPSC · Admit card out</span><span>Railway · Result</span><span><b>● LIVE</b> SSC · Apply by 12 Aug</span><span>UPSC · Admit card out</span><span>Railway · Result</span></div></div>`,
+      dashboard: `<div class="mock dashboard" aria-hidden="true"><div class="side"><i></i><i></i><i></i><i></i></div><div class="dash-main"><div class="kpi">LIVE<strong>128</strong></div><div class="kpi">RESULTS<strong>42</strong></div><div class="kpi">ADMIT CARDS<strong>17</strong></div><div class="chart"><i></i><i></i><i></i><i></i><i></i></div></div></div>`,
+      trustpanel: `<div class="mock trustpanel" aria-hidden="true"><div class="mini">States<b>28+</b>Browse</div><div class="mini featured">Official sources<b>40+</b>Verified</div><div class="mini">Categories<b>12</b>Explore</div></div>`,
+      swiss: `<div class="mock swiss" aria-hidden="true"><small>GUIDE / 01</small><h3>How to apply, step by step.</h3></div>`,
+      dock: `<div class="mock dock" aria-hidden="true"><div class="glassdock"><i></i><i></i><i></i></div></div>`
+    };
+
+    function swatch(token) {
+      const el = document.createElement("span");
+      el.className = "swatch";
+      const dot = document.createElement("i");
+      dot.style.background = token.value.startsWith("#") ? token.value : "#e2e8f0";
+      const text = document.createElement("span");
+      text.textContent = `${token.name} · ${token.value}`;
+      el.append(dot, text);
+      return el;
+    }
+
+    async function copyText(text, button) {
+      const original = button.textContent;
+      button.textContent = "Copying…";
+      let copied = false;
+      try {
+        await Promise.race([
+          navigator.clipboard.writeText(text),
+          new Promise((_, reject) => window.setTimeout(() => reject(new Error("clipboard timeout")), 800))
+        ]);
+        copied = true;
+      } catch {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.append(area);
+        area.focus();
+        area.select();
+        copied = document.execCommand("copy");
+        area.remove();
+      }
+      button.textContent = copied ? "Copied" : "Copy failed";
+      window.setTimeout(() => { button.textContent = original; }, 1800);
+    }
+
+    function render(filter = "all", query = "") {
+      grid.replaceChildren();
+      const q = query.trim().toLowerCase();
+      styles.forEach((style) => {
+        const matchesFilter = filter === "all" || style.source === filter;
+        const haystack = `${style.title} ${style.description} ${style.applyTo} ${style.tokens.map((t) => t.name + " " + t.value).join(" ")}`.toLowerCase();
+        if (!matchesFilter || (q && !haystack.includes(q))) return;
+
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const head = document.createElement("div");
+        head.className = "card-head";
+        const badge = document.createElement("span");
+        badge.className = `source${style.source === "threeui" ? " threeui" : style.source === "foundation" ? " foundation" : ""}`;
+        badge.textContent = style.sourceLabel;
+        const heading = document.createElement("h2");
+        heading.textContent = style.title;
+        const desc = document.createElement("p");
+        desc.textContent = style.description;
+        head.append(badge, heading, desc);
+
+        const preview = document.createElement("div");
+        preview.className = "preview";
+        preview.setAttribute("aria-hidden", "true");
+        preview.innerHTML = previews[style.preview] || "";
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        const tokens = document.createElement("div");
+        tokens.className = "tokens";
+        style.tokens.forEach((token) => tokens.append(swatch(token)));
+        const apply = document.createElement("p");
+        apply.className = "apply";
+        const applyLabel = document.createElement("b");
+        applyLabel.textContent = "Use on: ";
+        apply.append(applyLabel, document.createTextNode(style.applyTo));
+        meta.append(tokens, apply);
+
+        const actions = document.createElement("div");
+        actions.className = "actions";
+        const copyPrompt = document.createElement("button");
+        copyPrompt.type = "button";
+        copyPrompt.className = "copy";
+        copyPrompt.textContent = "Copy prompt";
+        copyPrompt.addEventListener("click", () => copyText(style.prompt, copyPrompt));
+        const copyTokens = document.createElement("button");
+        copyTokens.type = "button";
+        copyTokens.className = "copy secondary";
+        copyTokens.textContent = "Copy tokens";
+        copyTokens.addEventListener("click", () => copyText(style.tokens.map((t) => `${t.name}: ${t.value}`).join("\n"), copyTokens));
+        actions.append(copyPrompt, copyTokens);
+        if (style.sourceUrl) {
+          const sourceLink = document.createElement("a");
+          sourceLink.className = "copy secondary source-link";
+          sourceLink.href = style.sourceUrl;
+          sourceLink.target = "_blank";
+          sourceLink.rel = "noreferrer";
+          sourceLink.textContent = "View pattern";
+          if (style.sourceName) sourceLink.title = style.sourceName;
+          actions.append(sourceLink);
+        }
+
+        card.append(head, preview, meta, actions);
+        grid.append(card);
+      });
+
+      if (!grid.children.length) {
+        const empty = document.createElement("p");
+        empty.className = "apply";
+        empty.textContent = "No styles match that search.";
+        grid.append(empty);
+      }
+    }
+
+    const filterButtons = [...document.querySelectorAll(".filter")];
+    const search = document.getElementById("search-input");
+    let activeFilter = "all";
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        filterButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+        render(activeFilter, search.value);
+      });
+    });
+    search.addEventListener("input", () => render(activeFilter, search.value));
+    render();
+  </script>
+</body>
+</html>

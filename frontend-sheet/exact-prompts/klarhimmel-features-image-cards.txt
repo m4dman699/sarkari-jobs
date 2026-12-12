@@ -1,0 +1,27 @@
+Source: Klarhimmel UI — Features, image cards (registry block "features-image-cards")
+Page: https://ui.klarhimmel.com/blocks/features/image-cards
+Registry: https://ui.klarhimmel.com/r/features-image-cards.json
+Obtained: published registry file in Chrome. Chosen over Aceternity
+"Feature Grid With Motion And Tabs" (Pro/All-Access locked, not bypassed).
+Description: "Section heading with up to two buttons at its right, and two
+to six equal cards, each a picture on top with a small badge, a title, a
+line and a text link; three in a row on a wide container."
+
+Markup used (grid form, verbatim classes):
+- Header row: flex flex-col gap-8 @3xl:flex-row @3xl:items-end @3xl:justify-between
+  - Left: flex max-w-kh-narrow flex-col gap-4
+    - eyebrow: font-kh-mono text-kh-caption uppercase tracking-widest text-kh-accent-ink
+    - h2: text-kh-title
+    - description: text-kh-lead text-kh-muted
+  - Right actions (<=2): flex shrink-0 flex-wrap items-center gap-3
+- Cards: ul mt-12 grid gap-6 @3xl:grid-cols-3
+  - li: flex flex-col overflow-hidden rounded-kh-lg border border-kh-line bg-kh-surface shadow-kh-1
+  - Media: ratio 4/3, w-full (kh-media box)
+  - Body: flex flex-col items-start gap-3 p-6 flex-1
+    - badge: span rounded-full bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink
+    - title: h3 text-kh-heading
+    - description: p text-kh-body text-kh-muted
+    - link: mt-auto inline-flex items-center gap-2 pt-2 text-kh-body font-medium text-kh-accent-ink hover:underline + ArrowRight size-4
+
+Media slots hold small generated animated loops (method-notice.mp4,
+method-rules.mp4, method-authority.mp4) with the previous photos as posters.

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "bento-source-guide",
+    "title": "Bento source and category guide",
+    "source": "21st",
+    "sourceLabel": "21st · Bento pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/bento",
+    "sourceName": "21st Bento collection — Bento Product Features / Magnified Bento",
+    "description": "One large priority cell plus smaller proof, count, and action cells. Hierarchy comes from size and content type, not decoration.",
+    "applyTo": "Homepage categories, NCS source guide, trusted-source ribbon",
+    "preview": "bento",
+    "tokens": [
+      {
+        "name": "Navy",
+        "value": "#172B4D"
+      },
+      {
+        "name": "Saffron",
+        "value": "#FF9933"
+      },
+      {
+        "name": "Green",
+        "value": "#138808"
+      },
+      {
+        "name": "Radius",
+        "value": "20px"
+      }
+    ],
+    "prompt": "In this static SarkariJobs+ project, rebuild one homepage section as a responsive bento using the existing tokens only (--saffron #FF9933, --green #138808, --navy #172B4D, --bg-dark #0A1128, --off-white #F5F7FA). Use semantic ul/li cells: one large cell for the main source/action, one stat cell, one checklist cell, and one small link cell. Preserve real HTML text, official logos, source attribution, and accessible names. On mobile, reorder so the primary cell appears first and every cell becomes full width. Add visible focus states, prefers-reduced-motion support, and keep the existing hover lift restrained. Do not add a framework, bundler, generated logo, or invented facts."
+  },
+  {
+    "id": "aurora-hero",
+    "title": "Dark aurora hero with search",
+    "source": "21st",
+    "sourceLabel": "21st · Dark hero pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/hero",
+    "sourceName": "21st Hero collection — Minimalist Spotlight Hero / Hero Modern",
+    "description": "Deep navy field, soft saffron/green/blue glows, tight display type, and one dominant search control.",
+    "applyTo": "Homepage hero and guide-page heroes",
+    "preview": "aurora",
+    "tokens": [
+      {
+        "name": "Hero navy",
+        "value": "#0A1128"
+      },
+      {
+        "name": "Saffron glow",
+        "value": "#FF9933"
+      },
+      {
+        "name": "Green glow",
+        "value": "#138808"
+      },
+      {
+        "name": "Search",
+        "value": "white pill"
+      }
+    ],
+    "prompt": "Restyle the SarkariJobs+ hero as a dark aurora section while keeping its current content, real WebP background, 3D flag, search action, and stats. Layer radial saffron, green, and blue glows over --bg-dark, use a radial spotlight scrim plus left-to-right wash for text contrast, and keep the white search pill as the single dominant action. Headline: clamp size, tight negative tracking, text-wrap balance. Preserve the existing focus-within ring, staggered reveals, and reduced-motion behavior. Static HTML/CSS only; do not add WebGL to the homepage."
+  },
+  {
+    "id": "editorial-shelf",
+    "title": "Editorial shelf detail panel",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Editorial pattern",
+    "sourceUrl": "https://threeui.com/hero/complete-shelf-landing-page",
+    "sourceName": "ThreeUI — Complete Shelf",
+    "description": "Serif display type, ruled metadata, restrained copper-saffron accent, and one focused detail surface beside the subject.",
+    "applyTo": "Job detail pages, guide heroes, fact panels",
+    "preview": "shelf",
+    "tokens": [
+      {
+        "name": "Paper",
+        "value": "#F5F7FA"
+      },
+      {
+        "name": "Ink navy",
+        "value": "#172B4D"
+      },
+      {
+        "name": "Copper accent",
+        "value": "#C87046"
+      },
+      {
+        "name": "Serif",
+        "value": "Iowan/Georgia"
+      }
+    ],
+    "prompt": "Create an original editorial detail treatment for SarkariJobs+ detail pages: warm off-white surface, serif display heading with tight tracking, mono uppercase eyebrow, ruled two-column metadata list, and one saffron/copper accent. Keep breadcrumbs, official Apply links, dates, eligibility, and source attribution as real HTML. Use large index numerals sparingly, generous whitespace, and a sticky or side metadata panel on desktop that stacks cleanly on mobile. Do not copy ThreeUI code or assets; build the pattern with this project’s CSS variables and existing components."
+  },
+  {
+    "id": "procedural-field",
+    "title": "Procedural field background",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Procedural pattern",
+    "sourceUrl": "https://threeui.com/hero/betawise-landing-page",
+    "sourceName": "ThreeUI — Betawise Globe background pattern",
+    "description": "A quiet generated field behind the hero: dots, grain, and soft light with strict performance fallbacks.",
+    "applyTo": "Guide heroes and optional homepage atmosphere layer",
+    "preview": "field",
+    "tokens": [
+      {
+        "name": "Deep navy",
+        "value": "#05070D"
+      },
+      {
+        "name": "Saffron light",
+        "value": "#FF9933"
+      },
+      {
+        "name": "Green light",
+        "value": "#138808"
+      },
+      {
+        "name": "Motion",
+        "value": "reduced-motion safe"
+      }
+    ],
+    "prompt": "Add an optional procedural atmosphere layer to one SarkariJobs+ guide hero using Canvas 2D or CSS gradients first. Keep it behind content, cap device pixel ratio, pause when the page is hidden or the layer is offscreen, and render a static fallback for prefers-reduced-motion. Preserve readable text with a scrim and shadow. Do not load Three.js for this small effect, do not autoplay heavy animation, and verify mobile performance in Lighthouse before considering WebGL."
+  },
+  {
+    "id": "deadline-ticker",
+    "title": "Glass deadline ticker",
+    "source": "foundation",
+    "sourceLabel": "Sarkari foundation · Glass ticker",
+    "sourceUrl": null,
+    "sourceName": null,
+    "description": "A dark translucent marquee with a pulsing saffron label. The pattern is pause-on-hover and pause-on-focus.",
+    "applyTo": "Homepage deadline ticker and result alerts",
+    "preview": "ticker",
+    "tokens": [
+      {
+        "name": "Ticker navy",
+        "value": "#0A1128"
+      },
+      {
+        "name": "Saffron",
+        "value": "#FF9933"
+      },
+      {
+        "name": "Text",
+        "value": "#E2E8F0"
+      },
+      {
+        "name": "Motion",
+        "value": "32s linear"
+      }
+    ],
+    "prompt": "Refine the existing SarkariJobs+ deadline ticker without changing its data or destinations. Use a navy translucent bar, saffron pill label with a restrained pulse, real links for every deadline, and duplicate the track content only for the seamless loop with aria-hidden on the duplicate. Pause on hover and keyboard focus, stop motion under prefers-reduced-motion, and ensure wrapping titles remain readable on mobile. Keep dates exactly as supplied by the source data."
+  },
+  {
+    "id": "dashboard-cards",
+    "title": "Clean job dashboard cards",
+    "source": "21st",
+    "sourceLabel": "21st · Clean dashboard pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/card",
+    "sourceName": "21st Card collection — dashboard and pricing cards",
+    "description": "Light operational surfaces, status colour, tabular numerals, and scannable metadata for high-frequency browsing.",
+    "applyTo": "All-jobs, results, admit-card listings",
+    "preview": "dashboard",
+    "tokens": [
+      {
+        "name": "Surface",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Line",
+        "value": "#DFE6F0"
+      },
+      {
+        "name": "Live",
+        "value": "#138808"
+      },
+      {
+        "name": "Urgent",
+        "value": "#DC2626"
+      }
+    ],
+    "prompt": "Turn the SarkariJobs+ listing cards into a calmer dashboard pattern: white surface, one status edge colour only, real portal monogram/logo, clamped title, source and category tags, dashed date row, and tabular countdown chips. Add a simple filter/search summary area above the grid without changing the underlying data. Cards must remain fully keyboard navigable, titles must not truncate official names misleadingly, and mobile must become one column. Use existing tokens and breakpoints; no framework or client-side data invention."
+  },
+  {
+    "id": "featured-trust",
+    "title": "Featured trusted-source panel",
+    "source": "21st",
+    "sourceLabel": "21st · Dark Bento Pricing pattern",
+    "sourceUrl": "https://21st.dev/community/components/s/pricing-section",
+    "sourceName": "21st Pricing collection — Dark Bento Pricing / Bento Pricing",
+    "description": "One elevated source panel beside quieter supporting panels. Real marks stay real; counts and links stay factual.",
+    "applyTo": "Trusted-by ribbon, source guide, state/category shortcuts",
+    "preview": "trustpanel",
+    "tokens": [
+      {
+        "name": "Featured",
+        "value": "#FF9933"
+      },
+      {
+        "name": "Support",
+        "value": "#F5F7FA"
+      },
+      {
+        "name": "Navy text",
+        "value": "#172B4D"
+      },
+      {
+        "name": "Border",
+        "value": "#DFE6F0"
+      }
+    ],
+    "prompt": "Redesign the trusted-source area as one featured panel plus two quieter supporting panels. The featured panel may use the existing gradient hairline border and tricolor accent; supporting panels stay white with soft borders. Keep every official portal logo as the real asset, keep grayscale-to-colour hover only where already used, and preserve the non-affiliation note. Counts must come from existing data or be removed. Add focus-visible states and reduced-motion handling."
+  },
+  {
+    "id": "swiss-editorial",
+    "title": "Swiss editorial guide system",
+    "source": "foundation",
+    "sourceLabel": "Foundation · Editorial system",
+    "sourceUrl": null,
+    "sourceName": null,
+    "description": "Rules, mono labels, numbered sections, and a sticky tree-like contents rail for long factual pages.",
+    "applyTo": "Guides, detail prose, editorial policy, about pages",
+    "preview": "swiss",
+    "tokens": [
+      {
+        "name": "Ink",
+        "value": "#111827"
+      },
+      {
+        "name": "Rule",
+        "value": "#D4D4D8"
+      },
+      {
+        "name": "Accent",
+        "value": "#B85E00"
+      },
+      {
+        "name": "Mono",
+        "value": "ui-monospace"
+      }
+    ],
+    "prompt": "Apply a Swiss editorial system to SarkariJobs+ guide and detail prose: black rules, mono uppercase eyebrows, numbered sections, generous line-height, balanced headings, and a sticky contents rail with a single accent active marker. Keep the tricolor only as a thin structural signal, not decoration everywhere. Tables must scroll safely on mobile, long official names must wrap, and headings must keep clear anchor scroll margins. Static HTML/CSS only."
+  },
+  {
+    "id": "glass-dock",
+    "title": "Floating glass mobile dock",
+    "source": "threeui",
+    "sourceLabel": "ThreeUI · Floating dock pattern",
+    "sourceUrl": "https://threeui.com/hero",
+    "sourceName": "ThreeUI Hero collection — Animated Top Dock pattern family",
+    "description": "A small frosted quick-action dock for search and primary sections on small screens.",
+    "applyTo": "Mobile homepage and all-jobs utility navigation",
+    "preview": "dock",
+    "tokens": [
+      {
+        "name": "Glass",
+        "value": "white 10%"
+      },
+      {
+        "name": "Blur",
+        "value": "16px"
+      },
+      {
+        "name": "Border",
+        "value": "white 18%"
+      },
+      {
+        "name": "Dock navy",
+        "value": "#0A1128"
+      }
+    ],
+    "prompt": "Prototype a mobile-only floating glass dock for SarkariJobs+ with Search, Jobs, Results, and Admit Cards actions. It must sit above the page without covering content, respect safe-area insets, use real links, expose 44px touch targets, and disappear or collapse on desktop. Use backdrop blur over a solid navy fallback, keep contrast above WCAG AA, and disable blur-heavy effects under reduced motion. Do not hide the existing header navigation."
+  }
+]

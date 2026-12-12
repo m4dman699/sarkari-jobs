@@ -1,0 +1,79 @@
+Source: Klarhimmel UI — Steps, horizontal (registry block "steps-horizontal")
+Page: https://ui.klarhimmel.com/blocks/steps/horizontal
+Registry: https://ui.klarhimmel.com/r/steps-horizontal.json
+Obtained: published registry file in Chrome. Chosen over HyperUI grouped
+steps (too plain), HyperUI progress-bar variants (no descriptions), Beste
+numbered cards (tall when stacked), Aceternity Timeline/Sticky Scroll
+(tall scroll-driven). Registry description: "Three to five steps in a
+single row, on one continuous line with a marker on each. In narrow
+containers the same line runs down the left as a vertical list. Short
+steps only; use the timeline for long ones."
+
+--- src/blocks/steps-horizontal/index.tsx (verbatim) ---
+import { Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Opt, Section, useEditing } from '../_shared/kit';
+import { cn } from '../../lib/utils';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+// One continuous rule: the list's left border (stacked) or top border (row), with a marker per step sitting on it.
+// Class strings are written out per count so Tailwind sees them; the row starts at the width where the steps fit.
+const LAYOUT = {
+  3: {
+    ol: '@3xl:grid-cols-3 @3xl:gap-x-8 @3xl:border-l-0 @3xl:border-t @3xl:pl-0',
+    li: '@3xl:pt-8',
+    dot: '@3xl:-top-[5px] @3xl:-left-px',
+  },
+  4: {
+    ol: '@4xl:grid-cols-4 @4xl:gap-x-8 @4xl:border-l-0 @4xl:border-t @4xl:pl-0',
+    li: '@4xl:pt-8',
+    dot: '@4xl:-top-[5px] @4xl:-left-px',
+  },
+  5: {
+    ol: '@5xl:grid-cols-5 @5xl:gap-x-8 @5xl:border-l-0 @5xl:border-t @5xl:pl-0',
+    li: '@5xl:pt-8',
+    dot: '@5xl:-top-[5px] @5xl:-left-px',
+  },
+} as const;
+
+function StepsHorizontal({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const editing = useEditing();
+  const n = Math.min(5, Math.max(3, props.steps.length)) as 3 | 4 | 5;
+  const L = LAYOUT[n];
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+        <ol className={`mt-14 grid gap-10 border-l border-kh-line-strong pl-8 ${L.ol}`}>
+          {props.steps.map((s, i) => (
+            <li key={i} className={`relative ${L.li}`}>
+              <span aria-hidden className={`absolute -left-[37px] top-1.5 size-[9px] rounded-kh-pill bg-kh-accent ${L.dot}`} />
+              <Opt path={['steps', i, 'label']} value={s.label} className="text-kh-small font-medium text-kh-accent-ink" placeholder="Label" />
+              <Text path={['steps', i, 'title']} value={s.title} as="h3" className={cn((s.label || editing) && 'mt-3', 'text-kh-heading font-semibold')} />
+              <Opt path={['steps', i, 'description']} value={s.description} multiline className="mt-2 text-kh-small text-kh-muted" placeholder="Description" />
+            </li>
+          ))}
+        </ol>
+        <div className="mt-12">
+          <ActionLink path={['cta']} value={props.cta} />
+        </div>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(StepsHorizontal);
+
+--- spec defaults (verbatim) ---
+steps: [
+  { label: 'Step one', title: 'Name the first step', description: 'Say what the reader does in the first step and what to have ready.' },
+  { label: 'Step two', title: 'Name the second step', description: 'Say what the reader does in the second step and what it saves them.' },
+  { label: 'Step three', title: 'Name the third step', description: 'Say what the reader does in the third step and where it ends up.' },
+  { label: 'Step four', title: 'Name the fourth step', description: 'Say what the reader gets once the last step is done.' },
+]

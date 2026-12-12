@@ -1,0 +1,9 @@
+Source: HyperUI — Banner "Left with image" (Light), illustration SVG
+Page: https://hyperui.dev/components/marketing/banners
+Obtained: published code block in Chrome (pre index 4; SVG viewBox 0 0 1024 768).
+The doodle illustration beside the heading is extracted to
+assets/steps-doodle.svg with theme adjustments only: shirt fill #FF5678 ->
+site saffron #FF9933, currentColor line-work -> near-white #F4F8FF (for the
+navy panel), coordinates rounded to 1 decimal and whitespace minified
+(101KB -> 74KB). Used transparent (no card/border/shadow) beside the steps
+section title, per user request matching the frontend-site demo design.
