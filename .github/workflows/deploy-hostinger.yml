@@ -97,6 +97,10 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
+      # Hostinger SFTP rejects/throttles bursts of simultaneous connections:
+      # with all 4 shards + the site job connecting at once, some shards die
+      # ~40s in. Two at a time keeps the upload reliable.
+      max-parallel: 2
       matrix:
         shard: [0, 1, 2, 3]
     env:
