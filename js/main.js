@@ -403,8 +403,7 @@ function jobCardHTML(j) {
       ${j.publishedDate ? `<div class="dates"><span>Posted: <b>${escapeHTML(fmtDate(j.publishedDate))}</b></span></div>` : ''}
       ${exam ? `<div class="dates"><span>Exam date: <b>${escapeHTML(fmtDate(exam))}</b></span></div>` : ''}
       ${link
-        ? `<a class="btn btn-outline" style="margin-top:10px; text-align:center; font-size:.85rem;"
-             href="${escapeHTML(link)}" target="_blank" rel="noopener nofollow">Open official recruitment link ↗</a>`
+        ? `<a class="btn btn-primary" href="${escapeHTML(link)}" target="_blank" rel="noopener nofollow"><span class="btn-label">Open official recruitment link ↗</span></a>`
         : '<span class="link-unavailable" aria-label="Official link unavailable">Official link not available yet</span>'}
       <a class="announcement-guide" href="job-details/${detailSlug(j)}/">View job details →</a>
     </article>`;
@@ -432,8 +431,7 @@ function announcementCardHTML(item) {
       ${item.examDate ? `<div class="dates"><span>Exam date: <b>${escapeHTML(fmtDate(item.examDate))}</b></span></div>` : ''}
       ${item.detail && !item.publisher ? `<p class="announcement-detail">${escapeHTML(cleanText(item.detail))}</p>` : ''}
       ${link
-        ? `<a class="btn btn-outline" style="margin-top:10px; text-align:center; font-size:.85rem;"
-             href="${escapeHTML(link)}" target="_blank" rel="noopener nofollow">Open official link ↗</a>`
+        ? `<a class="btn btn-primary" href="${escapeHTML(link)}" target="_blank" rel="noopener nofollow"><span class="btn-label">Open official link ↗</span></a>`
         : '<span class="link-unavailable">Official link not available yet</span>'}
       <a class="announcement-guide" href="${escapeHTML(guidePath)}">Read the full details →</a>
     </article>`;
@@ -867,4 +865,73 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.15 });
   loops.forEach(video => io.observe(video));
+});
+
+// BorderGlow (React Bits): pointer-tracking edge glow + one sweep on entry.
+// Port of BorderGlow.tsx logic (exact source saved in frontend-sheet/exact-prompts/reactbits-border-glow.txt).
+document.addEventListener('DOMContentLoaded', () => {
+  const cards = document.querySelectorAll('.border-glow-card');
+  if (!cards.length) return;
+  const centerOf = el => { const r = el.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+  const edgeProximity = (el, x, y) => {
+    const [cx, cy] = centerOf(el);
+    const dx = x - cx, dy = y - cy;
+    let kx = Infinity, ky = Infinity;
+    if (dx !== 0) kx = cx / Math.abs(dx);
+    if (dy !== 0) ky = cy / Math.abs(dy);
+    return Math.min(Math.max(1 / Math.min(kx, ky), 0), 1);
+  };
+  const cursorAngle = (el, x, y) => {
+    const [cx, cy] = centerOf(el);
+    const dx = x - cx, dy = y - cy;
+    if (dx === 0 && dy === 0) return 0;
+    let deg = Math.atan2(dy, dx) * (180 / Math.PI) + 90;
+    if (deg < 0) deg += 360;
+    return deg;
+  };
+  cards.forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left, y = e.clientY - rect.top;
+      card.style.setProperty('--edge-proximity', (edgeProximity(card, x, y) * 100).toFixed(3));
+      card.style.setProperty('--cursor-angle', cursorAngle(card, x, y).toFixed(3) + 'deg');
+    });
+  });
+  const easeOutCubic = x => 1 - Math.pow(1 - x, 3);
+  const easeInCubic = x => x * x * x;
+  const animateValue = ({ start = 0, end = 100, duration = 1000, delay = 0, ease = easeOutCubic, onUpdate, onEnd }) => {
+    const t0 = performance.now() + delay;
+    let frame = 0;
+    const tick = () => {
+      const t = Math.min((performance.now() - t0) / duration, 1);
+      onUpdate(start + (end - start) * ease(t));
+      if (t < 1) frame = requestAnimationFrame(tick);
+      else if (onEnd) onEnd();
+    };
+    const timer = setTimeout(() => { frame = requestAnimationFrame(tick); }, delay);
+    return () => { clearTimeout(timer); cancelAnimationFrame(frame); };
+  };
+  const sweep = card => {
+    const angleStart = 110, angleEnd = 465;
+    card.classList.add('sweep-active');
+    card.style.setProperty('--cursor-angle', angleStart + 'deg');
+    animateValue({ duration: 500, onUpdate: v => card.style.setProperty('--edge-proximity', `${v}`) });
+    animateValue({ ease: easeInCubic, duration: 1500, end: 50, onUpdate: v => {
+      card.style.setProperty('--cursor-angle', `${(angleEnd - angleStart) * (v / 100) + angleStart}deg`);
+    }});
+    animateValue({ ease: easeOutCubic, delay: 1500, duration: 2250, start: 50, end: 100, onUpdate: v => {
+      card.style.setProperty('--cursor-angle', `${(angleEnd - angleStart) * (v / 100) + angleStart}deg`);
+    }});
+    animateValue({ ease: easeInCubic, delay: 2500, duration: 1500, start: 100, end: 0,
+      onUpdate: v => card.style.setProperty('--edge-proximity', `${v}`),
+      onEnd: () => card.classList.remove('sweep-active') });
+  };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { sweep(entry.target); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.35 });
+    cards.forEach(card => io.observe(card));
+  }
 });
