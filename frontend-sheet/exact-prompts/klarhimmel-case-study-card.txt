@@ -1,0 +1,99 @@
+Source: Klarhimmel UI - case-study-card (registry block)
+Registry: https://ui.klarhimmel.com/r/case-study-card.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/case-study-card.json.
+
+--- src/blocks/case-study-card/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, media, t } from '../_shared/schema';
+
+const schema = z.object({
+  eyebrow: t(60),
+  title: t(120),
+  description: t(300).optional(),
+  /** The first case is the lead: a full-width card with its picture beside the text, so a set of cards opens with one that differs (the rest fill rows of three best at 4 or 7 items). */
+  featured: z.boolean().optional(),
+  items: z.array(z.object({ client: t(60), figure: t(24), label: t(60), summary: t(240), link, media })).min(1).max(12),
+});
+
+export const spec = defineSpec({
+  type: 'case-study-card',
+  aliases: ['case-study/card'],
+  name: 'Case studies, cards',
+  category: 'case-study',
+  role: 'body',
+  description: 'A collection of up to twelve project cards in a responsive three-column grid: image, client, a headline figure with its label, a short summary and a link. featured makes the first one a full-width lead card with its picture beside the text.',
+  schema,
+  defaults: {
+    eyebrow: 'Name the topic',
+    title: 'Say what the work changed for clients',
+    items: [
+      { client: 'Name a client', figure: '00%', label: 'Name what improved', summary: 'Say what the client had before and what they have now, in one sentence.', link: { label: 'Read more', href: '#first' }, media: { src: '', alt: 'Show a report with one overall score and what it found' } },
+      { client: 'Name a client', figure: '0x', label: 'Name what improved', summary: 'Say what the client had before and what they have now, in one sentence.', link: { label: 'Read more', href: '#second' }, media: { src: '', alt: 'Show a calendar view with one day chosen' } },
+      { client: 'Name a client', figure: '00', label: 'Name what improved', summary: 'Say what the client had before and what they have now, in one sentence.', link: { label: 'Read more', href: '#third' }, media: { src: '', alt: 'Show a calendar view with one day chosen' } },
+    ],
+  },
+});
+
+
+--- src/blocks/case-study-card/index.tsx ---
+import { ArrowRight } from 'lucide-react';
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { Container, Section, useEditing } from '../_shared/kit';
+import { FOCUS } from '../_shared/d-chrome-kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { safeHref } from '../../ui/button';
+import { cn } from '../../lib/utils';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+const COLS = { 1: '', 2: '@2xl:grid-cols-2', 3: '@2xl:grid-cols-2 @4xl:grid-cols-3' } as const;
+
+function CaseStudyCard({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const editing = useEditing();
+  const n = Math.min(3, Math.max(1, props.items.length)) as 1 | 2 | 3;
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+        <ul className={cn('mt-14 grid gap-5', COLS[n])}>
+          {props.items.map((item, i) => {
+            const linked = Boolean(item.link.label && item.link.href);
+            const Wrapper = linked ? 'a' : 'div';
+            const lead = props.featured && i === 0 && n > 1;
+            return (
+            <li key={i} className={cn('flex flex-col rounded-kh-xl border border-kh-line bg-kh-surface', lead && 'col-span-full', linked && 'transition-[transform,box-shadow,border-color] hover:-translate-y-1 hover:border-kh-accent hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none')}>
+              <Wrapper {...(linked ? { href: safeHref(item.link.href), 'aria-label': item.figure || item.client || item.link.label } : {})} className={cn('flex flex-1 flex-col overflow-hidden rounded-kh-xl', lead && '@3xl:grid @3xl:grid-cols-2', linked && FOCUS)}>
+              <div className={cn('rounded-none border-b border-kh-line', lead && '@3xl:border-b-0 @3xl:border-r @3xl:[&_.kh-media]:h-full')}>
+                <Media path={['items', i, 'media']} value={item.media} ratio="16 / 10" />
+              </div>
+              <article className={cn('flex flex-1 flex-col p-7', lead && '@3xl:justify-center @3xl:p-10')}>
+                <Text path={['items', i, 'client']} value={item.client} as="p" className="text-kh-small font-medium text-kh-muted" />
+                <p className="mt-5 flex flex-wrap items-baseline gap-x-3">
+                  <Text path={['items', i, 'figure']} value={item.figure} as="span" className={cn('font-semibold tabular-nums', lead ? 'text-kh-display' : 'text-kh-title')} />
+                  <Text path={['items', i, 'label']} value={item.label} as="span" className="text-kh-small text-kh-muted" />
+                </p>
+                <Text path={['items', i, 'summary']} value={item.summary} as="p" className="mt-4 text-kh-body text-kh-muted" />
+                {(item.link.label || editing) && (
+                  <div className="mt-auto inline-flex min-h-11 items-center gap-2 self-start pt-6 text-kh-small font-medium">
+                    <Text path={['items', i, 'link', 'label']} value={item.link.label} as="span" placeholder="Label" />
+                    <ArrowRight aria-hidden className="size-4" />
+                  </div>
+                )}
+              </article>
+              </Wrapper>
+            </li>
+          ); })}
+        </ul>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(CaseStudyCard);
+
+

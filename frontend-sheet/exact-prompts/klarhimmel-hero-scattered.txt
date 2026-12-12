@@ -1,0 +1,94 @@
+Source: Klarhimmel UI - Hero, scattered cards (registry block "hero-scattered")
+Page: https://ui.klarhimmel.com/blocks/hero/scattered
+Registry: https://ui.klarhimmel.com/r/hero-scattered.json
+Obtained: published registry file in Chrome.
+
+--- src/blocks/hero-scattered/index.tsx (verbatim) ---
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Gate, Icon, Opt, Section, useEditing } from '../_shared/kit';
+import { useHeadingId } from '../_shared/c-proof-kit';
+import { cn } from '../../lib/utils';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+// Three columns at @3xl (1fr, 1.3fr, 1fr): the text spans three rows in the middle, the pieces sit left and right; on a phone the text is first and the rest stack.
+function HeroScattered({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const editing = useEditing();
+  const showStat = editing || !!(props.statValue || props.statLabel);
+  const showQuote = editing || !!props.quote;
+  const showCard = editing || !!(props.cardTitle || props.cardText);
+  return (
+    <Section labelledBy={id} className="relative overflow-hidden">
+      <div className="px-kh-gutter">
+        <div className="mx-auto grid max-w-kh-page grid-cols-1 items-center gap-10 @3xl:grid-cols-[1fr_minmax(0,1.3fr)_1fr] @3xl:gap-8">
+          <div className="order-first flex flex-col items-center gap-6 text-center @3xl:order-none @3xl:col-start-2 @3xl:row-span-3 @3xl:row-start-1">
+            <Opt path={['eyebrow']} value={props.eyebrow} className="font-kh-mono text-kh-caption uppercase tracking-widest text-kh-accent-ink" placeholder="Eyebrow" />
+            <div id={id}>
+              <Text path={['title']} value={props.title} as="h2" className="font-kh-display text-kh-title text-balance text-kh-ink" />
+            </div>
+            <Opt path={['description']} value={props.description} multiline className="max-w-kh-narrow text-kh-lead text-kh-muted" placeholder="Description" />
+            <Gate label={props.primary?.label || props.secondary?.label}>
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                {props.primary && <ActionLink path={['primary']} value={props.primary} size="md" className="rounded-kh-pill" />}
+                {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant="secondary" size="md" className="rounded-kh-pill" />}
+              </div>
+            </Gate>
+          </div>
+
+          <figure className="@3xl:col-start-1 @3xl:row-start-1 @3xl:self-start">
+            <Media path={['picture']} value={props.picture} ratio="4 / 3" className="w-full -rotate-3 rounded-kh-lg shadow-kh-2" />
+            <Opt path={['caption']} value={props.caption} as="figcaption" className="mt-3 text-kh-caption text-kh-muted" placeholder="Caption" />
+          </figure>
+
+          {showStat && (
+            <div className="rounded-kh-xl border border-kh-line bg-kh-surface p-6 text-center shadow-kh-2 @3xl:col-start-3 @3xl:row-start-1 @3xl:self-end">
+              <Opt path={['statValue']} value={props.statValue} className="font-kh-display text-kh-heading text-kh-ink" placeholder="Figure" />
+              <Opt path={['statLabel']} value={props.statLabel} className="text-kh-small text-kh-muted" placeholder="Label" />
+            </div>
+          )}
+
+          {showQuote && (
+            <figure className="rounded-kh-lg bg-kh-surface-2 p-6 shadow-kh-1 @3xl:col-start-1 @3xl:row-start-2">
+              <Text path={['quote']} value={props.quote} as="blockquote" multiline className="text-kh-body text-kh-ink" />
+              <figcaption className="mt-4 flex items-center gap-3">
+                <Media path={['quotePicture']} value={props.quotePicture} ratio="1 / 1" className="size-12 shrink-0 overflow-hidden rounded-full" />
+                <Opt path={['quoteAuthor']} value={props.quoteAuthor} as="span" className="text-kh-small font-semibold text-kh-ink" placeholder="Name" />
+              </figcaption>
+            </figure>
+          )}
+
+          <div className="justify-self-end w-3/4 @3xl:col-start-3 @3xl:row-start-2">
+            <Media path={['pictureTwo']} value={props.pictureTwo} ratio="1 / 1" className="w-full rotate-3 rounded-kh-xl shadow-kh-3" />
+          </div>
+
+          {(props.badges.length > 0) && (
+            <ul className="flex flex-wrap items-center gap-2 @3xl:col-start-1 @3xl:row-start-3">
+              {props.badges.map((b, i) => (
+                <li key={i} className={cn('rounded-kh-pill px-3 py-1 font-kh-mono text-kh-caption', i === 0 ? 'bg-kh-accent-soft text-kh-accent-ink' : 'border border-kh-line text-kh-muted')}>
+                  <Text path={['badges', i]} value={b} as="span" />
+                </li>
+              ))}
+            </ul>
+          )}
+
+          {showCard && (
+            <div className="flex flex-col gap-4 rounded-kh-lg border border-kh-line bg-kh-surface p-6 shadow-kh-1 @3xl:col-start-3 @3xl:row-start-3">
+              <span className="flex size-10 items-center justify-center rounded-kh-pill bg-kh-accent-soft text-kh-accent-ink">
+                <Icon name={props.cardIcon} />
+              </span>
+              <Opt path={['cardTitle']} value={props.cardTitle} as="h3" className="font-kh-display text-kh-heading text-kh-ink" placeholder="Heading" />
+              <Opt path={['cardText']} value={props.cardText} className="text-kh-small text-kh-muted" placeholder="Text" />
+            </div>
+          )}
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(HeroScattered);

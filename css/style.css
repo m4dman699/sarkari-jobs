@@ -2910,3 +2910,802 @@ header .btn-primary { font-size: .875rem; padding: .5rem 1rem; white-space: nowr
   text-shadow: 0 1px 14px rgba(4, 9, 22, .6), 0 0 2px rgba(4, 9, 22, .45);
 }
 .hyper-hero h1 { text-shadow: 0 2px 22px rgba(4, 9, 22, .45); }
+
+/* Section doodle artifacts (Open Doodles, CC0 — varied per section to fill
+   blank space cleanly): reading figure in hero, strolling under state pills,
+   sitting figure at Categories header. Decorative only (aria-hidden). */
+.hero-doodle {
+  position: absolute;
+  left: 2.5rem;
+  bottom: 5.5rem;
+  width: 210px;
+  z-index: 2;
+  pointer-events: none;
+}
+.hero-doodle img { display: block; width: 100%; height: auto; }
+@media (max-width: 1100px) { .hero-doodle { display: none; } }
+.states-doodle { margin-top: 20px; width: min(280px, 82%); }
+.states-doodle img { display: block; width: 100%; height: auto; }
+#categories { position: relative; }
+.cat-doodle {
+  position: absolute;
+  right: 1.5rem;
+  top: 1.5rem;
+  width: 190px;
+  pointer-events: none;
+}
+@media (max-width: 1023px) { .cat-doodle { display: none; } }
+
+/* Doodle placement fixes: hero doodle upper-left beside headline (not below
+   the fold); states doodle flipped for variety vs the steps-panel original. */
+.hero-doodle { top: 6.5rem; bottom: auto; }
+.states-doodle img { transform: scaleX(-1); }
+
+.states-doodle img { transform: none; }
+
+/* Small hero doodle bits surrounding the centred copy (desktop only). */
+.hero-doodle-bit { position: absolute; z-index: 2; pointer-events: none; }
+.hero-doodle-bit svg { display: block; width: 100%; height: auto; }
+.hero-doodle-bit.bit-papers { left: 3.5rem; top: 21rem; width: 104px; }
+.hero-doodle-bit.bit-search { right: 3rem; top: 7.5rem; width: 118px; }
+.hero-doodle-bit.bit-cap { right: 3.5rem; bottom: 6rem; width: 112px; }
+@media (max-width: 1100px) { .hero-doodle-bit { display: none; } }
+
+/* Animated doodles: gentle float / walk-bob / rock loops per placement. */
+@keyframes doodleFloat {
+  from { transform: translateY(0) rotate(-1deg); }
+  to { transform: translateY(-10px) rotate(1.2deg); }
+}
+@keyframes doodleWalk {
+  0%, 100% { transform: translate(0, 0) rotate(-1deg); }
+  25% { transform: translate(4px, -5px) rotate(1deg); }
+  50% { transform: translate(0, -1px) rotate(-1deg); }
+  75% { transform: translate(-4px, -5px) rotate(1deg); }
+}
+@keyframes doodleRock {
+  from { transform: rotate(-2.2deg); }
+  to { transform: rotate(2.2deg); }
+}
+@keyframes doodleBob {
+  from { transform: translateY(0); }
+  to { transform: translateY(-7px); }
+}
+.hero-doodle img { animation: doodleFloat 5s ease-in-out infinite alternate; }
+.hero-doodle-bit.bit-papers svg { animation: doodleFloat 4s ease-in-out infinite alternate; }
+.hero-doodle-bit.bit-search svg { animation: doodleBob 3.2s ease-in-out infinite alternate; }
+.hero-doodle-bit.bit-cap svg { animation: doodleFloat 4.6s ease-in-out infinite alternate-reverse; }
+.states-doodle img { animation: doodleWalk 1.6s ease-in-out infinite; transform-origin: 50% 85%; }
+.cat-doodle img { animation: doodleRock 3.8s ease-in-out infinite alternate; transform-origin: 50% 90%; }
+.klar-band-doodle img { animation: doodleFloat 5.5s ease-in-out infinite alternate; }
+/* Decorative doodle loops keep playing under reduced-motion (explicit user
+   request for animated doodles; overrides the global animation kill-switch). */
+@media (prefers-reduced-motion: reduce) {
+  .hero-doodle img { animation: doodleFloat 5s ease-in-out infinite alternate !important; }
+  .hero-doodle-bit.bit-papers svg { animation: doodleFloat 4s ease-in-out infinite alternate !important; }
+  .hero-doodle-bit.bit-search svg { animation: doodleBob 3.2s ease-in-out infinite alternate !important; }
+  .hero-doodle-bit.bit-cap svg { animation: doodleFloat 4.6s ease-in-out infinite alternate-reverse !important; }
+  .states-doodle img { animation: doodleWalk 1.6s ease-in-out infinite !important; }
+  .cat-doodle img { animation: doodleRock 3.8s ease-in-out infinite alternate !important; }
+  .klar-band-doodle img { animation: doodleFloat 5.5s ease-in-out infinite alternate !important; }
+}
+
+/* ---------- Results hero — Klarhimmel "Hero, card cover" ----------
+   Same system as guides hub (exact source: frontend-sheet/exact-prompts/klarhimmel-hero-card-cover.txt).
+   Full-bleed photo band, centred frosted card, beam primary + glass secondary,
+   ruled stats strip inside the card. */
+.hub-hero--cover {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0;
+  border-bottom: 3px solid var(--hub-accent, #FF9933);
+}
+.hub-hero--cover::before,
+.hub-hero--cover::after { display: none; }
+.g-cover-media { position: absolute; inset: 0; z-index: -1; }
+.g-cover-media img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.g-cover-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 17, 37, .34), rgba(7, 17, 37, .18) 45%, rgba(7, 17, 37, .42));
+}
+.g-cover-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: clamp(26px, 4.5vw, 52px) 0;
+}
+.g-cover-crumbs { align-self: flex-start; color: #dbe6f8; text-shadow: 0 1px 8px rgba(0, 0, 0, .55); }
+.g-cover-crumbs a { color: #fff; }
+.g-cover-card {
+  width: 100%;
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 30px 70px -28px rgba(0, 0, 0, .5);
+}
+.hub-hero--cover .hub-kicker { align-self: flex-start; margin: 0; }
+.hub-hero--cover h1 {
+  margin: 0;
+  max-width: 24ch;
+  font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+  color: var(--navy);
+}
+.hub-hero--cover .g-hero-accent { color: #c2570b; }
+.hub-hero--cover .hub-lede { margin: 0; max-width: 56ch; color: #41547a; line-height: 1.65; }
+.g-hero-actions-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.hub-hero--cover .btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  color: var(--navy);
+  background:
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 68%, rgba(19, 136, 8, .30) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(23, 43, 77, .18) 100%) border-box;
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .75), 0 10px 24px -14px rgba(18, 35, 66, .35);
+  animation: browseBeamSpin 3.2s linear infinite;
+}
+.hub-hero--cover .btn-primary .btn-label { position: relative; z-index: 2; }
+.hub-hero--cover .g-hero-action-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .8rem 1.5rem;
+  border: 1px solid rgba(23, 36, 58, .3);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .45);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: background .25s, transform .25s;
+}
+.hub-hero--cover .g-hero-action-secondary:hover { background: rgba(255, 255, 255, .75); transform: translateY(-1px); }
+.g-hub-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: .5rem 0 0;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid #e5eaf2;
+}
+.g-hub-stats div { display: flex; flex-direction: column; gap: .35rem; }
+.g-hub-stats dd { margin: 0; font-size: 1.25rem; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; color: var(--navy); }
+.g-hub-stats dt { margin: 0; font-size: .85rem; color: #67788f; }
+@media (max-width: 640px) {
+  .g-hub-stats { gap: 1rem; }
+  .g-hub-stats dd { font-size: 1.02rem; }
+  .g-hub-stats dt { font-size: .72rem; }
+  .hub-hero--cover .g-hero-actions-row .btn { flex: 1 1 100%; }
+}
+
+/* Results cover hero clears the floating header. */
+.hub-hero--cover .g-cover-wrap { padding-top: 104px; }
+@media (max-width: 900px) {
+  .hub-hero--cover .g-cover-wrap { padding-top: 92px; }
+}
+
+/* ---------- Results hero — Klarhimmel "Hero, scattered cards" ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-hero-scattered.txt.
+   Three-column grid (1fr / 1.3fr / 1fr at desktop): centred copy spans
+   three rows; tilted picture, stat card, quote card, upright picture,
+   badges and icon card scatter around it on the navy band. */
+.hub-hero--scattered { position: relative; overflow: hidden; padding: clamp(30px, 4.5vw, 56px) 0 clamp(38px, 5vw, 64px); }
+.hub-hero--scattered .hub-crumbs { display: inline-block; margin-bottom: 18px; }
+.r-scattered-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+.r-scattered-center { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center; }
+.r-scattered-eyebrow {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .75rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #ffb066;
+}
+.hub-hero--scattered h1 {
+  margin: 0;
+  max-width: 20ch;
+  font-size: clamp(2.3rem, 4.6vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+  color: #fff;
+}
+.hub-hero--scattered .g-hero-accent { color: #ff9933; }
+.r-scattered-lede { margin: 0; max-width: 42rem; font-size: 1.1875rem; line-height: 1.6; color: #c9d4e6; }
+.r-scattered-actions { justify-content: center; margin-top: .5rem; }
+.hub-hero--scattered .btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  color: var(--navy);
+  background:
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 68%, rgba(19, 136, 8, .30) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(23, 43, 77, .18) 100%) border-box;
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .75), 0 10px 24px -14px rgba(18, 35, 66, .35);
+  animation: browseBeamSpin 3.2s linear infinite;
+}
+.hub-hero--scattered .btn-primary .btn-label { position: relative; z-index: 2; }
+.hub-hero--scattered .g-hero-action-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: .8rem 1.5rem; border: 1px solid rgba(255, 255, 255, .32); border-radius: 999px;
+  background: rgba(255, 255, 255, .07); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  color: #eef2fb; font-weight: 700; font-size: .95rem; text-decoration: none;
+  transition: background .25s, transform .25s;
+}
+.hub-hero--scattered .g-hero-action-secondary:hover { background: rgba(255, 255, 255, .16); transform: translateY(-1px); }
+.r-scattered-pic1 img {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;
+  border-radius: 18px; transform: rotate(-3deg);
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, .55);
+}
+.r-scattered-pic1 figcaption { margin-top: .75rem; font-size: .8rem; line-height: 1.5; color: #a9b8d6; }
+.r-scattered-stat {
+  padding: 1.5rem; border-radius: 22px; text-align: center;
+  border: 1px solid rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .94);
+  box-shadow: 0 24px 50px -22px rgba(0, 0, 0, .5);
+}
+.r-scattered-stat-value { margin: 0; font-size: 1.25rem; font-weight: 600; color: var(--navy); }
+.r-scattered-stat-label { margin: .35rem 0 0; font-size: .85rem; color: #67788f; }
+.r-scattered-quote {
+  margin: 0; padding: 1.5rem; border-radius: 18px;
+  background: rgba(255, 255, 255, .10); box-shadow: 0 16px 36px -20px rgba(0, 0, 0, .45);
+}
+.r-scattered-quote blockquote { margin: 0; font-size: 1rem; line-height: 1.6; color: #eef2fb; }
+.r-scattered-quote figcaption { margin-top: 1rem; display: flex; align-items: center; gap: .75rem; }
+.r-scattered-quote figcaption img { width: 48px; height: 48px; border-radius: 999px; object-fit: contain; background: #fff; padding: 5px; flex: 0 0 auto; }
+.r-scattered-quote figcaption span { font-size: .85rem; font-weight: 600; color: #dbe6f8; }
+.r-scattered-pic2 { width: 75%; justify-self: end; }
+.r-scattered-pic2 img {
+  width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;
+  border-radius: 22px; transform: rotate(3deg);
+  box-shadow: 0 28px 56px -22px rgba(0, 0, 0, .55);
+}
+.r-scattered-badges { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.r-scattered-badges li {
+  border-radius: 999px; padding: .3rem .8rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .72rem;
+  border: 1px solid rgba(255, 255, 255, .25); color: #c9d4e6;
+}
+.r-scattered-badges li.is-first { background: #fff2df; border-color: transparent; color: #8a4b00; }
+.r-scattered-card {
+  display: flex; flex-direction: column; gap: 1rem;
+  padding: 1.5rem; border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .94);
+  box-shadow: 0 20px 44px -22px rgba(0, 0, 0, .5);
+}
+.r-scattered-icon {
+  display: flex; width: 2.5rem; height: 2.5rem; align-items: center; justify-content: center;
+  border-radius: 999px; background: #fff2df; color: #b95e06;
+}
+.r-scattered-icon svg { width: 1.25rem; height: 1.25rem; }
+.r-scattered-card h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; font-weight: 600; color: var(--navy); }
+.r-scattered-card p { margin: 0; font-size: .9rem; line-height: 1.6; color: #5b6b82; }
+@media (min-width: 1024px) {
+  .r-scattered-grid { grid-template-columns: 1fr minmax(0, 1.3fr) 1fr; gap: 2rem; }
+  .r-scattered-center { grid-column: 2; grid-row: 1 / span 3; }
+  .r-scattered-pic1 { grid-column: 1; grid-row: 1; align-self: start; }
+  .r-scattered-stat { grid-column: 3; grid-row: 1; align-self: end; }
+  .r-scattered-quote { grid-column: 1; grid-row: 2; }
+  .r-scattered-pic2 { grid-column: 3; grid-row: 2; }
+  .r-scattered-badges { grid-column: 1; grid-row: 3; }
+  .r-scattered-card { grid-column: 3; grid-row: 3; }
+}
+@media (max-width: 640px) {
+  .r-scattered-actions .btn { flex: 1 1 100%; }
+  .r-scattered-pic2 { width: 100%; justify-self: stretch; }
+}
+
+.r-scattered-pic1 img, .r-scattered-pic2 img { height: auto; }
+
+/* Scattered hero alignment: row tops line up, hero nudged up a little. */
+.hub-hero--scattered { padding-top: clamp(22px, 3.5vw, 44px); }
+.r-scattered-stat,
+.r-scattered-quote,
+.r-scattered-pic2,
+.r-scattered-badges,
+.r-scattered-card { align-self: start; }
+
+/* Scattered hero breadcrumb clears the floating header. */
+.hub-hero--scattered .hub-crumbs { margin-top: 44px; }
+@media (max-width: 900px) {
+  .hub-hero--scattered .hub-crumbs { margin-top: 58px; }
+}
+
+/* Scattered hero tightened: less dead space under the bottom row. */
+.hub-hero--scattered { padding-bottom: clamp(20px, 3vw, 36px); }
+.r-scattered-grid { gap: 1.25rem; }
+.r-scattered-pic1 img { aspect-ratio: 16 / 9; }
+.r-scattered-pic2 { width: 60%; }
+.r-scattered-quote { padding: 1.25rem; }
+.hub-hero--admit .g-hero-accent { color: #1e7a34; }
+
+/* Small results-themed doodle bits in the scattered hero's open corners
+   (spaced apart, desktop only — never over text/cards). */
+.r-doodle-bit { position: absolute; z-index: 1; pointer-events: none; }
+.r-doodle-bit svg { display: block; width: 100%; height: auto; }
+.r-doodle-bit.bit-medal { top: .6rem; right: 2.2rem; width: 54px; }
+.r-doodle-bit.bit-list { left: 2.6rem; bottom: .8rem; width: 72px; }
+.r-doodle-bit.bit-cal { left: 43%; bottom: .6rem; width: 62px; }
+@media (max-width: 1023px) { .r-doodle-bit { display: none; } }
+
+/* ---------- Category cards — React Bits "SpotlightCard" technique ----------
+   Exact source: frontend-sheet/exact-prompts/reactbits-spotlightcard-js-css.txt.
+   Radial spotlight follows the pointer (--mx/--my set in main.js). */
+.cat-card { position: relative; }
+.cat-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 153, 51, .16), transparent 65%);
+  opacity: 0;
+  transition: opacity .3s ease-out;
+  pointer-events: none;
+  z-index: 0;
+}
+.cat-card:hover::before { opacity: 1; }
+.cat-card > :not(.cat-card-art) { position: relative; z-index: 1; }
+
+/* ---------- Job cards compact pass ---------- */
+.job-card { padding: 18px; gap: 10px; }
+.job-card h3 { -webkit-line-clamp: 2; font-size: 1.06rem; }
+.job-card .dates { font-size: .8rem; }
+
+/* ---------- Scattered stat card — Klarhimmel "Stats, cards" ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-stats-cards.txt.
+   Label on top (small medium muted), big tabular value, accent Live badge,
+   description below (kh-title/kh-small tokens mapped, light surface). */
+.r-scattered-stat {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem;
+  border: 1px solid #e3e8f0;
+  border-radius: 22px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 20px 44px -22px rgba(0, 0, 0, .45);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.r-scattered-stat:hover { transform: translateY(-3px); box-shadow: 0 26px 50px -22px rgba(0, 0, 0, .55); }
+.r-stat-label { margin: 0; font-size: .875rem; font-weight: 500; color: #67788f; }
+.r-stat-value {
+  margin: .75rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--navy);
+}
+.r-stat-badge {
+  background: #fff2df;
+  color: #8a4b00;
+  border-radius: 999px;
+  padding: .25rem .7rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+.r-stat-desc { margin: .5rem 0 0; font-size: .875rem; color: #67788f; }
+
+/* ---------- Scattered info card — Aceternity "Card Hover Effect" ----------
+   Exact source: frontend-sheet/exact-prompts/aceternity-card-hover-effect-prompt.md.
+   Hover halo layer (wrapper p-2 ring, fades in .15s) + card border appears
+   on group-hover. Light surface adapted for the navy hero. */
+.r-scattered-card { position: relative; border: 1px solid transparent; transition: border-color .3s ease; }
+.r-scattered-card::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, rgba(255, 153, 51, .38), rgba(19, 136, 8, .30));
+  opacity: 0;
+  transition: opacity .15s ease-out;
+  pointer-events: none;
+}
+.r-scattered-card:hover::before { opacity: 1; }
+.r-scattered-card:hover { border-color: #3d4c63; }
+.r-scattered-card > * { position: relative; z-index: 1; }
+
+/* ---------- Info card — Magic UI "Magic Card" (gradient mode) ----------
+   Exact source: frontend-sheet/exact-prompts/magicui-magic-card.tsx.txt.
+   Mouse-tracking spotlight fill + gradient border ring (vanilla port of the
+   component's pointer logic; --mx/--my set in main.js). */
+.r-scattered-card::before {
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 153, 51, .20), rgba(19, 136, 8, .10) 45%, transparent 70%);
+  opacity: 0;
+  transition: opacity .35s ease-out;
+}
+.r-scattered-card:hover::before { opacity: 1; }
+.r-scattered-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), #FF9933, rgba(255, 153, 51, .55) 35%, rgba(19, 136, 8, .65) 75%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity .35s ease-out;
+  pointer-events: none;
+}
+.r-scattered-card:hover::after { opacity: 1; }
+.r-scattered-card:hover { border-color: transparent; }
+
+/* ---------- Scattered hero cards — different styles per page ----------
+   Catalogue sources: Results info = Magic UI "Border Beam" (W2.2, prompt in
+   exact-prompts/magicui-border-beam-prompt.md; same @property conic-beam
+   technique as the navbar Browse-jobs beam above); Admit info = Magic UI
+   "Glare Hover" (W2.5, glare follows pointer via --mx/--my); Admit stat =
+   React Bits "TiltedCard" technique (W3.2, pointer tilt + glare wash).
+   Results stat count-up (W2.8 Number Ticker) is JS in main.js. */
+.hub-hero--scattered:not(.hub-hero--admit) .r-scattered-card::before { background: none; }
+.hub-hero--scattered:not(.hub-hero--admit) .r-scattered-card:hover::before { opacity: 0; }
+.hub-hero--scattered:not(.hub-hero--admit) .r-scattered-card::after {
+  padding: 2px;
+  background: conic-gradient(from var(--browse-angle), transparent 0deg, transparent 210deg, #FF9933 285deg, #ffffff 315deg, rgba(19, 136, 8, .85) 340deg, transparent 360deg);
+  opacity: 1;
+  animation: browseBeamSpin 3.6s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hub-hero--scattered:not(.hub-hero--admit) .r-scattered-card::after { animation: none; }
+}
+.hub-hero--admit .r-scattered-card::before {
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 176, 66, .28), rgba(255, 153, 51, .12) 45%, transparent 70%);
+}
+.hub-hero--admit .r-scattered-card::after { display: none; }
+.hub-hero--admit .r-scattered-icon { background: #e2f5e7; color: #15803d; }
+.hub-hero--admit .r-stat-badge { background: #e2f5e7; color: #14632e; }
+.hub-hero--admit .r-scattered-stat {
+  position: relative;
+  overflow: hidden;
+  transform: perspective(800px) rotateX(var(--tilt-rx, 0deg)) rotateY(var(--tilt-ry, 0deg));
+  transition: transform .18s ease-out, box-shadow .3s ease;
+}
+.hub-hero--admit .r-scattered-stat::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(31, 138, 62, .10), transparent 65%);
+  opacity: 0;
+  transition: opacity .3s ease;
+  pointer-events: none;
+}
+.hub-hero--admit .r-scattered-stat:hover::before { opacity: 1; }
+.hub-hero--admit .r-scattered-stat > * { position: relative; z-index: 1; }
+
+/* ---------- Scattered photo cards — exact catalogue components ----------
+   No invented styles: each slot uses the published component identified for it.
+   Results pic1 = Magic UI ShineBorder (W2.4; theme props: shineColor
+   saffron/white/green, borderWidth 2, duration 8s).
+   Results pic2 = Magic UI NeonGradientCard (W2.3; default borderSize 2 /
+   radius 20, neonColors prop swapped to saffron/green; inner padding removed
+   so the photo fills the frame — content swap only).
+   Admit pic1 = React Bits TiltedCard (W3.2; same port as guides sector cards:
+   rotateX (0.5-py)*10, rotateY (px-0.5)*12, glare gradient, rim ring).
+   Admit pic2 = Aceternity DirectionAwareHover (W1.10; exact getDirection
+   formula, variants offsets, bg-black/40 shade, bottom-left text; overlay
+   copy is this pages own existing words).
+   Scattered-layout rotation (-3deg/3deg) sits on each wrapper, as in the
+   Klarhimmel hero-scattered layout the photos already use. */
+.sb-wrap { display: block; position: relative; transform: rotate(-3deg); }
+.r-scattered-pic1 .sb-wrap img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; transform: none; }
+.sb-shine {
+  --border-width: 2px; --duration: 8s;
+  position: absolute; inset: 0; border-radius: 18px; padding: var(--border-width);
+  background-image: radial-gradient(transparent, transparent, #FF9933, #ffffff, #138808, transparent, transparent);
+  background-size: 300% 300%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  pointer-events: none; will-change: background-position;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sb-shine { animation: shine var(--duration) infinite linear; }
+}
+@keyframes shine {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  to { background-position: 0% 0%; }
+}
+.neon-card {
+  --border-size: 2px; --border-radius: 22px;
+  --neon-first-color: #FF9933; --neon-second-color: #138808;
+  position: relative; z-index: 10; border-radius: var(--border-radius);
+  transform: rotate(3deg);
+}
+.neon-inner {
+  position: relative; border-radius: calc(var(--border-radius) - var(--border-size));
+}
+.neon-inner::before, .neon-inner::after {
+  content: ''; position: absolute; top: calc(var(--border-size) * -1); left: calc(var(--border-size) * -1);
+  z-index: -1; display: block;
+  width: calc(100% + var(--border-size) * 2); height: calc(100% + var(--border-size) * 2);
+  border-radius: var(--border-radius);
+  background-image: linear-gradient(0deg, var(--neon-first-color), var(--neon-second-color));
+  background-size: 100% 200%;
+  animation: background-position-spin 3000ms infinite alternate;
+}
+.neon-inner::after { filter: blur(28px); opacity: .8; }
+@keyframes background-position-spin {
+  0% { background-position: top center; }
+  100% { background-position: bottom center; }
+}
+.neon-card img {
+  display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transform: none;
+  border-radius: calc(var(--border-radius) - var(--border-size));
+}
+.pic-scatter { display: block; perspective: 900px; transform: rotate(-3deg); }
+.rc-tilt {
+  position: relative; border-radius: 18px; transform-style: preserve-3d;
+  will-change: transform; touch-action: pan-y pinch-zoom;
+}
+.r-scattered-pic1 .pic-scatter img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 18px; transform: none;
+}
+.rc-tilt::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit;
+  background: radial-gradient(farthest-corner circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, calc(var(--glare, 0) * .34)) 0%, rgba(255, 255, 255, calc(var(--glare, 0) * .108)) 36%, rgba(255, 255, 255, 0) 60%);
+  mix-blend-mode: screen; pointer-events: none;
+}
+.rc-rim {
+  position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08), inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+.daw-wrap {
+  position: relative; overflow: hidden; border-radius: 22px; transform: rotate(3deg);
+}
+.daw-wrap img {
+  display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
+  transform: scale(1.15); transition: transform .2s ease-out;
+}
+.daw-wrap[data-dir="top"]:hover img { transform: scale(1.15) translateY(20px); }
+.daw-wrap[data-dir="bottom"]:hover img { transform: scale(1.15) translateY(-20px); }
+.daw-wrap[data-dir="left"]:hover img { transform: scale(1.15) translateX(20px); }
+.daw-wrap[data-dir="right"]:hover img { transform: scale(1.15) translateX(-20px); }
+.daw-shade {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, .4);
+  opacity: 0; transition: opacity .5s ease; pointer-events: none;
+}
+.daw-wrap:hover .daw-shade { opacity: 1; }
+.daw-text {
+  position: absolute; left: 1rem; bottom: 1rem; z-index: 40; max-width: 85%;
+  color: #fff; opacity: 0; pointer-events: none;
+  transition: transform .5s ease-out, opacity .5s ease-out;
+}
+.daw-title { margin: 0; font-weight: 700; font-size: 1.05rem; line-height: 1.35; }
+.daw-sub { margin: .25rem 0 0; font-size: .85rem; line-height: 1.45; opacity: .92; }
+.daw-wrap[data-dir="top"]:hover .daw-text { transform: translateY(-20px); opacity: 1; }
+.daw-wrap[data-dir="bottom"]:hover .daw-text { transform: translateY(2px); opacity: 1; }
+.daw-wrap[data-dir="left"]:hover .daw-text { transform: translateX(-2px); opacity: 1; }
+.daw-wrap[data-dir="right"]:hover .daw-text { transform: translateX(20px); opacity: 1; }
+
+/* ---------- Steps sections revamp — slide-to-reveal, exact catalogue sources ----------
+   Journey (Results+Admit): Aceternity ContainerScroll (steps-research S2,
+   aceternity-container-scroll-prompt.md): perspective 1000px, card rotateX
+   20->0, scale desktop 1.05->1 / mobile 0.7->0.9, exact layered boxShadow,
+   border-4 #6C6C6C, bg #222, radius 30, inner bg-gray-100. Deviations logged:
+   header translate capped at -32px (source -100 in its 80rem stage) and the
+   scroll progress is computed from this section rect (source stage is a
+   fixed 60/80rem container; ours is content-height).
+   Results merit: Magic UI AnimatedList (S3, magicui-animated-list-prompt.md)
+   slide/scale-in rows. Deviations: revealed once in page order (source loops
+   reversed timed items for demos) at delay prop 400ms.
+   Admit checklist: React Bits ScrollStack (S4, reactbits-scrollstack-js-css.txt)
+   with its own props useWindowScroll=true, smoothScroll=false, snap=false;
+   card height 13rem via the component item style prop (source default 20rem). */
+.animated-list { display: flex; flex-direction: column; align-items: center; gap: 1rem; width: 100%; max-width: 44rem; margin: 0 auto; }
+.al-item { width: 100%; margin: 0 auto; opacity: 0; transform: scale(0); }
+.al-item.al-show { opacity: 1; transform: scale(1); transition: transform .45s cubic-bezier(.34, 1.56, .64, 1), opacity .35s ease; }
+.al-row {
+  display: flex; align-items: center; gap: 1rem; text-align: left;
+  border: 1px solid #e3e8f0; background: #fff; border-radius: 1rem;
+  padding: 1rem 1.25rem; box-shadow: 0 10px 30px -18px rgba(0, 0, 0, .35);
+}
+.al-num {
+  flex: 0 0 auto; width: 2.5rem; height: 2.5rem; border-radius: 999px;
+  background: #fff2df; color: #8a4b00; font-weight: 700; font-size: .85rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.al-row p { margin: 0; color: var(--navy); font-weight: 500; line-height: 1.5; }
+.scroll-stack { position: relative; width: 100%; }
+.scroll-stack__inner { position: relative; padding-inline: clamp(1rem, 6%, 5rem); }
+.scroll-stack__slot { position: sticky; }
+.scroll-stack-card {
+  position: relative; box-sizing: border-box; width: 100%;
+  padding: 2.5rem; border-radius: 28px; background: #ffffff; color: #18181b;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.06), 0 -12px 40px -16px rgb(0 0 0 / 0.35), 0 24px 48px -24px rgb(0 0 0 / 0.4);
+  transform-origin: 50% 0; will-change: transform;
+}
+.scroll-stack-card__shade {
+  position: absolute; inset: 0; border-radius: inherit; background: #000;
+  opacity: var(--scroll-stack-dim, 0); pointer-events: none;
+}
+.ssi-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 3rem; height: 3rem; border-radius: 999px; background: #e2f5e7; color: #14632e;
+  font-weight: 800; font-size: 1rem;
+}
+.ssi-text { margin: 1.25rem 0 0; font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.45; font-weight: 600; color: #18181b; max-width: 34rem; }
+
+
+/* ---------- Steps sections v2 — Flowbite Stepper + slide-in, compact artifacts ----------
+   Journey: Flowbite "Stepper timeline" snippet (S10, flowbite-stepper-timeline.html.txt)
+   structure mapped to CSS (circle + connector bar + title per step; dates/buttons
+   omitted as content slots), with slide-in reveal on view. The previous 3D
+   ContainerScroll slab was removed at user request.
+   Merit rows / checklist cards: compact padding + per-step artifact icons
+   matching each written step (icon strokes follow the site icon convention);
+   checklist card height reduced via its inline style prop to 9.5rem. */
+.fb-steps-section .diagram-copy { position: relative; }
+.journey-art { position: absolute; right: 0; top: -1rem; width: 170px; height: auto; pointer-events: none; }
+@media (max-width: 900px) { .journey-art { display: none; } }
+.fb-stepper { display: flex; align-items: flex-start; list-style: none; margin: 2.25rem 0 0; padding: 0; }
+.fb-stepper li.fb-step { position: relative; flex: 1 1 0; min-width: 0; }
+.fb-stepper.is-linked li.fb-step { opacity: .45; transform: translateY(6px); }
+.fb-stepper.is-linked li.fb-step.is-revealed { opacity: 1; transform: none; transition: opacity .45s ease, transform .45s ease; }
+.fb-stepper.is-linked li.fb-step.is-active .fb-step-dot,
+.fb-stepper.is-linked li.fb-step.is-done .fb-step-dot { background: #0a1128; border-color: #0a1128; color: #fff; }
+.fb-step-top { display: flex; align-items: center; }
+.fb-step-dot {
+  z-index: 1; flex: 0 0 auto; width: 2rem; height: 2rem; border-radius: 999px;
+  background: #fff; border: 1px solid #dfe7f2; color: #14213b;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 850; font-size: .72rem;
+}
+.fb-step-dot.is-first { background: #0a1128; border-color: #0a1128; color: #fff; }
+.fb-step-bar { display: block; width: 100%; height: 1px; background: #dfe7f2; position: relative; }
+.fb-step-bar::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--saffron), #f5a13d); transform: scaleX(var(--fill, 0)); transform-origin: left center; }
+.fb-step-title { margin: .8rem .75rem 0 0; font-size: .88rem; line-height: 1.5; font-weight: 600; color: #41547a; }
+@media (max-width: 639px) {
+  .fb-stepper { flex-direction: column; gap: 1.1rem; }
+  .fb-step-bar { display: none; }
+  .fb-step-title { margin-top: .45rem; }
+}
+.al-row { padding: .8rem 1rem; gap: .85rem; }
+.al-art {
+  margin-left: auto; flex: 0 0 auto; width: 2.6rem; height: 2.6rem; border-radius: 999px;
+  background: #eef2fb; color: #b95e06; display: flex; align-items: center; justify-content: center;
+}
+.al-art svg { width: 1.3rem; height: 1.3rem; }
+@media (max-width: 560px) {
+  .al-art { width: 2.2rem; height: 2.2rem; }
+  .al-art svg { width: 1.1rem; height: 1.1rem; }
+}
+.scroll-stack-card { padding: 1.75rem; }
+.ssi-art {
+  position: absolute; right: 1.75rem; top: 50%; transform: translateY(-50%);
+  width: 6rem; height: 6rem; color: #15803d; opacity: .13; pointer-events: none;
+}
+.ssi-art svg { display: block; width: 100%; height: 100%; }
+@media (max-width: 640px) {
+  .ssi-art { width: 4.25rem; height: 4.25rem; right: 1.25rem; opacity: .1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fb-stepper.is-linked li.fb-step.is-revealed { transition: none; }
+}
+
+@media (max-width: 640px) {
+  .scroll-stack-card { height: auto !important; min-height: 9.5rem; }
+  .ssi-text { font-size: 1.15rem; }
+}
+
+/* Checklist cards size to their text (fixed 9.5rem height clipped 3-line steps) */
+.scroll-stack-card { height: auto !important; min-height: 9.5rem; }
+
+/* Checklist cards a bit more compact: smaller text, chip and watermark */
+.scroll-stack-card { padding: 1.4rem 1.6rem; min-height: 8.5rem; }
+.ssi-num { width: 2.5rem; height: 2.5rem; font-size: .9rem; }
+.ssi-text { margin-top: .9rem; font-size: clamp(1.05rem, 1.8vw, 1.3rem); line-height: 1.4; }
+.ssi-art { width: 4.25rem; height: 4.25rem; right: 1.4rem; }
+@media (max-width: 640px) {
+  .scroll-stack-card { padding: 1.25rem 1.35rem; }
+  .ssi-text { font-size: 1.02rem; }
+  .ssi-art { width: 3.25rem; height: 3.25rem; right: 1rem; }
+}
+
+/* Checklist cards — transparent glass style */
+.scroll-stack-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, .62), rgba(255, 255, 255, .38));
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, .65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .75), 0 18px 40px -18px rgba(15, 35, 70, .28);
+}
+
+/* Scattered heroes on phones/tablets: the desktop collage becomes a long
+   fragmented stack (both photos + stat + quote + pills + info >1700px), so
+   compact it: drop the second decorative photo, tighten cards, and put the
+   two actions side by side instead of stacked full-width. */
+@media (max-width: 1023px) {
+  .r-scattered-grid { gap: 1rem; }
+  .r-scattered-pic2 { display: none; }
+  .r-scattered-stat { padding: 1.25rem; }
+  .r-stat-value { font-size: 2.1rem; }
+  .r-scattered-card { padding: 1.25rem; }
+  .r-scattered-quote { padding: 1.1rem; }
+}
+@media (max-width: 640px) {
+  .r-scattered-actions .btn { flex: 1 1 0; padding: .8rem .6rem; font-size: .88rem; }
+}
+
+@media (max-width: 640px) {
+  .r-scattered-actions .btn { white-space: nowrap; font-size: .82rem; padding: .75rem .5rem; }
+}
+
+/* Results merit steps — same ScrollStack glass cards as Admit checklist,
+   saffron-tinted details for this page */
+.merit-stack .ssi-num { background: #fff2df; color: #8a4b00; }
+.merit-stack .ssi-art { color: #b95e06; }
+
+/* Checklist/merit cards on mobile — sleek in-flow layout (no text/art overlap):
+   number chip + artifact chip share a top row, text flows full-width below
+   (the researched row pattern from Flowbite user-profile / Magic AnimatedList
+   rows used on this site, instead of an absolute watermark). */
+@media (max-width: 640px) {
+  .scroll-stack-card { display: flex; flex-wrap: wrap; align-items: center; }
+  .scroll-stack-card .ssi-num { order: 1; }
+  .scroll-stack-card .ssi-art {
+    order: 2; position: static; transform: none; margin-left: auto;
+    width: 2.4rem; height: 2.4rem; border-radius: 999px; opacity: .85;
+    background: rgba(255, 255, 255, .55); border: 1px solid rgba(255, 255, 255, .7);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .scroll-stack-card .ssi-art svg { width: 1.25rem; height: 1.25rem; }
+  .scroll-stack-card .ssi-text { order: 3; flex-basis: 100%; max-width: none; margin-top: .7rem; }
+}
+
+/* Journey step titles — Aceternity Text Generate Effect (exact source in
+   exact-prompts/aceternity-text-generate-effect-prompt.md): words start
+   opacity-0 + blur(10px), animate to opacity 1 + blur(0) with 0.2s stagger
+   and 0.5s duration. Trigger adapted from mount to scroll-into-view (the
+   source is a hero component; these titles sit below the fold). */
+.tg-word { opacity: 0; filter: blur(10px); }
+.tg-word.tg-in { opacity: 1; filter: blur(0px); transition: opacity .5s ease, filter .5s ease; }
+
+/* Admit hero doodle bits — same corner system as Results (medal/list/calendar),
+   imagery matched to admit-card text: hall ticket, printer, reporting clock. */
+.hub-hero--admit .r-doodle-bit.bit-ticket { top: .6rem; right: 2.2rem; width: 58px; }
+.hub-hero--admit .r-doodle-bit.bit-print { left: 2.6rem; bottom: .8rem; width: 72px; }
+.hub-hero--admit .r-doodle-bit.bit-clock { left: 43%; bottom: .6rem; width: 62px; }

@@ -1,0 +1,144 @@
+Source: Klarhimmel UI - features-bento-cards (registry block)
+Registry: https://ui.klarhimmel.com/r/features-bento-cards.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/features-bento-cards.json.
+
+--- src/blocks/features-bento-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, icon, link, media, t } from '../_shared/schema';
+
+const pictureCard = z.object({
+  /** The picture fills the top of the card, the text sits below it. */
+  media,
+  title: t(40),
+  description: t(180),
+});
+
+const iconCard = z.object({
+  icon,
+  title: t(40),
+  description: t(200),
+});
+
+const schema = z.object({
+  title: t(60),
+  description: t(160),
+  /** Row one, left: a tall card with a picture on top. */
+  lead: pictureCard,
+  /** Row one, right: exactly two icon cards, stacked. */
+  sideCards: z.array(iconCard).min(2).max(2),
+  /** Row two: a wide card with a picture on the left, text and a full-width button on the right. */
+  wide: z.object({ media, title: t(40), description: t(180), action: link }),
+  /** Row three, left: exactly two icon cards, stacked. */
+  stackCards: z.array(iconCard).min(2).max(2),
+  /** Row three, right: a tall card with a picture above its text. */
+  tall: pictureCard,
+});
+
+export const spec = defineSpec({
+  type: 'features-bento-cards',
+  aliases: ['features/bento-cards'],
+  name: 'Features, bento cards',
+  category: 'features',
+  role: 'body',
+  description: 'A centred heading and line over a bento grid of bordered cards in three rows: a tall picture card beside two icon cards, a wide picture card with a full-width button, then two icon cards beside a tall picture card. Every row stacks on a phone.',
+  schema,
+  defaults: {
+    title: 'Say what the benefits add up to',
+    description: 'Say in one or two sentences what changes for the reader and what the reader can do about it.',
+    lead: { media: { src: '', alt: 'Show the shift the reader is living through' }, title: 'Name the shift', description: 'Say in two lines what is changing and what the reader sees of it.' },
+    sideCards: [
+      { icon: 'zap', title: 'Name the first benefit', description: 'Say in a sentence or two what the reader gains and how soon.' },
+      { icon: 'shield', title: 'Name the second benefit', description: 'Say in a sentence or two what the reader gains and what it protects.' },
+    ],
+    wide: { media: { src: '', alt: 'Show the idea at the centre of the offer' }, title: 'Name the central idea', description: 'Say in two lines what the idea is and why the old way is not enough.', action: { label: 'Take the next step', href: '#next' } },
+    stackCards: [
+      { icon: 'chart', title: 'Name the third benefit', description: 'Say in a sentence or two what the reader gets back from it.' },
+      { icon: 'layers', title: 'Name the fourth benefit', description: 'Say in a sentence or two how the reader can measure it.' },
+    ],
+    tall: { media: { src: '', alt: 'Show what the reader misses without this' }, title: 'Name the cost of waiting', description: 'Say in two lines what the reader loses by not acting.' },
+  },
+});
+
+
+--- src/blocks/features-bento-cards/index.tsx ---
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Icon, Section } from '../_shared/kit';
+import { useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+const card = 'overflow-hidden rounded-kh-lg border border-kh-line bg-kh-surface';
+
+function PictureCard({ path, c }: { path: (string | number)[]; c: Props['lead'] }) {
+  return (
+    <article className={`${card} flex flex-col`}>
+      <Media path={[...path, 'media']} value={c.media} ratio="4 / 3" className="w-full" />
+      <div className="flex flex-col gap-2 p-7">
+        <Text path={[...path, 'title']} value={c.title} as="h3" className="text-kh-heading font-semibold" />
+        <Text path={[...path, 'description']} value={c.description} as="p" multiline className="text-kh-muted" />
+      </div>
+    </article>
+  );
+}
+
+function IconCard({ path, c }: { path: (string | number)[]; c: Props['sideCards'][number] }) {
+  return (
+    <article className={`${card} flex flex-1 flex-col justify-center gap-3 p-7`}>
+      <span className="grid size-12 place-items-center rounded-kh-md bg-kh-accent-soft text-kh-accent">
+        <Icon name={c.icon} />
+      </span>
+      <Text path={[...path, 'title']} value={c.title} as="h3" className="mt-2 text-kh-heading font-semibold" />
+      <Text path={[...path, 'description']} value={c.description} as="p" multiline className="text-kh-muted" />
+    </article>
+  );
+}
+
+function FeaturesBentoCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id}>
+      <div className="mx-auto w-full max-w-[75rem] px-kh-gutter">
+        <div id={id}>
+          <Text path={['title']} value={props.title} as="h2" className="text-center text-kh-display font-semibold leading-[1.1] tracking-tight" />
+        </div>
+        <Text path={['description']} value={props.description} as="p" multiline className="mx-auto mt-4 max-w-kh-lead text-center text-kh-lead text-kh-muted" />
+        <div className="mt-12 flex flex-col gap-5">
+          <div className="grid gap-5 @4xl:grid-cols-5">
+            <div className="flex flex-col @4xl:col-span-2 [&>article]:flex-1">
+              <PictureCard path={['lead']} c={props.lead} />
+            </div>
+            <div className="flex flex-col gap-5 @4xl:col-span-3">
+              {props.sideCards.slice(0, 2).map((c, i) => <IconCard key={i} path={['sideCards', i]} c={c} />)}
+            </div>
+          </div>
+          <article className={`${card} grid @4xl:grid-cols-2`}>
+            <Media path={['wide', 'media']} value={props.wide.media} ratio="4 / 3" className="h-full w-full" />
+            <div className="flex flex-col gap-2 p-7">
+              <Text path={['wide', 'title']} value={props.wide.title} as="h3" className="text-kh-heading font-semibold" />
+              <Text path={['wide', 'description']} value={props.wide.description} as="p" multiline className="text-kh-muted" />
+              <div className="mt-auto pt-10 [&_a]:w-full [&_a]:justify-center">
+                <ActionLink path={['wide', 'action']} value={props.wide.action} variant="primary" className="w-full justify-center" />
+              </div>
+            </div>
+          </article>
+          <div className="grid gap-5 @4xl:grid-cols-5">
+            <div className="flex flex-col gap-5 @4xl:col-span-3">
+              {props.stackCards.slice(0, 2).map((c, i) => <IconCard key={i} path={['stackCards', i]} c={c} />)}
+            </div>
+            <div className="flex flex-col @4xl:col-span-2 [&>article]:flex-1">
+              <PictureCard path={['tall']} c={props.tall} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(FeaturesBentoCards);
+
+

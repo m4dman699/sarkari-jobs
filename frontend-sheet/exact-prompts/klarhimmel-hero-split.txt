@@ -1,0 +1,100 @@
+Source: Klarhimmel UI - Hero, split (registry block "hero-split", default variant)
+Page: https://ui.klarhimmel.com/blocks/hero/split
+Registry: https://ui.klarhimmel.com/r/hero-split.json
+Obtained: published registry file in Chrome.
+
+--- src/blocks/hero-split/index.tsx (verbatim) ---
+import { useId } from 'react';
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, CommandBlock, Container, Eyebrow, Icon, Opt, Section, useEditing, Gate } from '../_shared/kit';
+import { spec } from './spec';
+import { cn } from '../../lib/utils';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function HeroSplit({ props }: BlockProps<Props>) {
+  const id = useId();
+  const editing = useEditing();
+  const under = props.actionsUnderMedia === true;
+  const stats = props.stats ?? [];
+  const tall = props.tall === true && !under;
+  const points = props.points ?? [];
+  const cards = props.statsLook === 'cards' && stats.length > 0 && !under;
+  const below = props.actionsBelow === true && !under && !cards;
+  const actions = (
+    <>
+      <Gate label={props.primary?.label || props.secondary?.label}>
+      <div className={below || under || cards ? 'flex flex-wrap gap-3' : 'mt-8 flex flex-wrap gap-3'}>
+        <ActionLink path={['primary']} value={props.primary} />
+        <ActionLink path={['secondary']} value={props.secondary} variant="secondary" />
+      </div>
+      </Gate>
+      <Opt path={['note']} value={props.note} className="mt-4 text-kh-small text-kh-muted" placeholder="Reassurance line" />
+    </>
+  );
+  return (
+    <Section labelledBy={id} className={cn('pt-16 @3xl:pt-24', tall && 'flex min-h-svh items-center')}>
+      <Container className={cn('grid grid-cols-1 items-center gap-12', under ? '@4xl:grid-cols-[1fr_1.2fr] @4xl:items-start' : tall ? '@4xl:grid-cols-[1.4fr_1fr]' : '@4xl:grid-cols-[1.05fr_1fr]', '@4xl:gap-16')}>
+        <div>
+          <Eyebrow path={['eyebrow']} value={props.eyebrow} />
+          <div id={id}>
+            <Text path={['title']} value={props.title} as="h1" className={props.titleSize === 'display' ? 'text-kh-display font-semibold' : 'text-kh-title font-semibold'} />
+          </div>
+          <Opt path={['description']} value={props.description} as="p" multiline className="mt-6 max-w-kh-lead whitespace-pre-line text-kh-lead text-kh-muted" placeholder="Description" />
+          {(props.command || editing) && <CommandBlock path={['command']} value={props.command ?? ''} className="mt-8 max-w-md" />}
+          {!below && !under && !cards && actions}
+          {points.length > 0 && (
+            <ul className="mt-10 grid gap-6 border-t border-kh-line pt-8">
+              {points.map((pt, i) => (
+                <li key={i} className="flex gap-4">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-kh bg-kh-accent-soft text-kh-accent-ink"><Icon name={pt.icon} /></span>
+                  <div className="flex min-w-0 flex-col gap-1">
+                    <Text path={['points', i, 'title']} value={pt.title} as="h3" className="font-kh-display text-kh-heading text-kh-ink" />
+                    <Text path={['points', i, 'description']} value={pt.description} as="p" className="text-kh-body text-kh-muted" />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+          {stats.length > 0 && !cards && (
+            <dl className={cn('mt-10 grid gap-6 border-t border-kh-line pt-8', stats.length === 4 ? 'grid-cols-2' : 'grid-cols-3')}>
+              {stats.map((s, i) => (
+                <div key={i} className="flex flex-col gap-2">
+                  <Text path={['stats', i, 'value']} value={s.value} as="dd" className="text-kh-heading font-semibold" />
+                  <Text path={['stats', i, 'label']} value={s.label} as="dt" className="order-1 text-kh-small text-kh-muted" />
+                </div>
+              ))}
+            </dl>
+          )}
+        </div>
+        {under ? (
+          <div className="flex flex-col gap-6">
+            <Media path={['media']} value={props.media} priority ratio="4 / 3" className="rounded-kh-xl border border-kh-line shadow-kh-3" />
+            {actions}
+          </div>
+        ) : (
+          <Media path={['media']} value={props.media} priority ratio={tall ? '4 / 5' : '4 / 3'} className="rounded-kh-xl border border-kh-line shadow-kh-3" />
+        )}
+        {cards && (
+          <>
+            <dl className="grid grid-cols-1 gap-6 @2xl:grid-cols-3">
+              {stats.map((s, i) => (
+                <div key={i} className="flex flex-col gap-2 rounded-kh-lg border border-kh-line bg-kh-surface p-6 shadow-kh-1">
+                  <Text path={['stats', i, 'value']} value={s.value} as="dd" className="text-kh-heading font-semibold" />
+                  <Text path={['stats', i, 'label']} value={s.label} as="dt" className="order-1 text-kh-small text-kh-muted" />
+                </div>
+              ))}
+            </dl>
+            <div className="@4xl:justify-self-end">{actions}</div>
+          </>
+        )}
+        {below && <div className="@4xl:col-span-2 border-t border-kh-line pt-8">{actions}</div>}
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(HeroSplit);

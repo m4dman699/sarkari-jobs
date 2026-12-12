@@ -1,0 +1,39 @@
+Source: HyperUI - Marketing Cards "Property (Dark)" (published code block body)
+Page: https://hyperui.dev/components/marketing/cards#component-1-dark
+Example file: https://hyperui.dev/examples/marketing/cards/1-dark.html
+Obtained: published example/code source fetched from hyperui.dev (docs page loads this file in its code block).
+
+--- body ---
+<a href="https://hyperui.dev/cdn-cgi/content?id=pYdVDjpA3XQLOcAI6TGAAqa96Hfbj4L0LLaLM9ToYM4-1797096899.1244707-1.2.1.1-8k7L7nCp5Q5JxGZmKR.lsK3K.dCDWhnpVg2bAGoFt6viEt6yMwXsXZH9WCzWfjvC" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <article
+      class="relative overflow-hidden rounded-xl bg-white ring-1 ring-gray-200 transition-shadow hover:shadow-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-indigo-600 dark:bg-gray-900 dark:ring-gray-700 dark:has-[a:focus-visible]:outline-indigo-300"
+    >
+      <img
+        alt=""
+        src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&q=80&w=1160"
+        class="aspect-4/3 w-full object-cover"
+      />
+      <div class="p-5">
+        <p class="text-2xl font-semibold text-gray-900 dark:text-white">$485,000</p>
+        <h3 class="mt-1 text-sm text-gray-600 dark:text-gray-300">
+          <a href="#" class="after:absolute after:inset-0 focus-visible:outline-none"
+            >14 Harbour Street, Bristol BS1 4RB</a
+          >
+        </h3>
+        <dl class="mt-4 flex gap-6 border-t border-gray-200 pt-4 text-sm dark:border-gray-700">
+          <div>
+            <dt class="text-gray-500 dark:text-gray-400">Bedrooms</dt>
+            <dd class="mt-0.5 font-medium text-gray-900 dark:text-white">3</dd>
+          </div>
+          <div>
+            <dt class="text-gray-500 dark:text-gray-400">Bathrooms</dt>
+            <dd class="mt-0.5 font-medium text-gray-900 dark:text-white">2</dd>
+          </div>
+          <div>
+            <dt class="text-gray-500 dark:text-gray-400">Floor area</dt>
+            <dd class="mt-0.5 font-medium text-gray-900 dark:text-white">112 m²</dd>
+          </div>
+        </dl>
+      </div>
+    </article>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68e7ba38941cdbc',t:'MTc5NzA5Njg5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68e7ba38941cdbc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

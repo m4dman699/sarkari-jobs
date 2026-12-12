@@ -1,0 +1,77 @@
+Source: Klarhimmel UI - Content, split text (registry block)
+Registry: https://ui.klarhimmel.com/r/content-split-text.json
+Page: https://ui.klarhimmel.com/blocks/content/split-text
+Obtained: published registry JSON (steps research round 3).
+
+--- src/blocks/content-split-text/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, icon, t } from '../_shared/schema';
+
+const schema = z.object({
+  title: t(80),
+  /** Blank lines draw as paragraph gaps. */
+  body: t(900),
+  items: z.array(z.object({ icon, title: t(40), description: t(160) })).min(1).max(4),
+});
+
+export const spec = defineSpec({
+  type: 'content-split-text',
+  aliases: ['content/split-text'],
+  name: 'Content, text and perks card',
+  category: 'content',
+  role: 'body',
+  description: 'A heading and a few short paragraphs on the left, a bordered card on the right with up to four icon, title and description points. On a phone the card sits under the text and each icon sits above its title.',
+  schema,
+  defaults: {
+    title: 'Name the place or the idea',
+    body: 'Say in two sentences how the service works and what the customer does first.\n\nSay in two or three sentences where it is, what is near and what the customer can do there.\n\nSay in one sentence how to reach you with a question.',
+    items: [
+      { icon: 'clock', title: 'Name the first perk', description: 'Say what the customer gets and what they no longer have to do, in a sentence.' },
+      { icon: 'globe', title: 'Name the second perk', description: 'Say what the customer gets and what they no longer have to do, in a sentence.' },
+      { icon: 'heart', title: 'Name the third perk', description: 'Say what the customer gets and what they no longer have to do, in a sentence.' },
+    ],
+  },
+});
+
+
+--- src/blocks/content-split-text/index.tsx ---
+import { Text, withHeadingLevel } from '../../editing';
+import { Container, Icon, Section } from '../_shared/kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function ContentSplitText({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id} className="!py-12 @4xl:!py-16">
+      <Container className="grid items-start gap-3 @4xl:grid-cols-2 @4xl:gap-20 @4xl:max-w-none">
+        <div>
+          <Heading id={id} title={props.title} />
+          <Text path={['body']} value={props.body} as="p" multiline className="mt-6 whitespace-pre-line text-kh-body leading-relaxed text-kh-ink-2" />
+        </div>
+        <ul className="grid gap-8 rounded-kh-lg border border-kh-line bg-kh-surface px-8 py-6 @4xl:gap-8 @4xl:px-10 @4xl:py-10">
+          {props.items.map((item, i) => (
+            <li key={i} className="grid gap-4 @4xl:grid-cols-[3rem_1fr] @4xl:gap-x-5">
+              <span className="text-kh-accent-ink">
+                <Icon name={item.icon} className="size-8" />
+              </span>
+              <div className="min-w-0">
+                <Text path={['items', i, 'title']} value={item.title} as="p" className="text-kh-body font-semibold" />
+                <Text path={['items', i, 'description']} value={item.description} as="p" className="mt-1.5 text-kh-small text-kh-muted" />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(ContentSplitText);
+
+

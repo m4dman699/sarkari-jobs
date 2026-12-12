@@ -54,7 +54,7 @@
   <!-- The hero background is the LCP image; make it discoverable in the initial
        HTML at high priority instead of waiting for CSS to request it. -->
   <link rel="preload" as="image" href="assets/realistic/hero-aspirants.webp" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=20261212-layout49">
+  <link rel="stylesheet" href="css/style.css?v=20261212-layout58">
   <link rel="stylesheet" href="css/ncs-spotlight.css?v=20261125-complete4">
   <script src="js/ncs-spotlight.js?v=20261122-career-tools" defer></script>
 </head>
@@ -91,6 +91,10 @@
   <section class="hero hero--editorial hyper-hero">
     <div id="hero-wavy-root" aria-hidden="true"></div>
     <div id="hero-beams-root" aria-hidden="true"></div>
+    <div class="hero-doodle" aria-hidden="true"><img src="assets/doodle-hero3.svg?v=2" alt="" width="240" height="180" loading="lazy" decoding="async"></div>
+    <div class="hero-doodle-bit bit-papers" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="22" width="30" height="38" rx="4" transform="rotate(-12 33 41)"/><path d="M26 34h14M26 43h14" transform="rotate(-12 33 41)"/><rect x="66" y="14" width="30" height="38" rx="4" transform="rotate(10 81 33)"/><path d="M74 26h14M74 35h14" transform="rotate(10 81 33)"/><path d="M48 66l2.5 6.5L57 75l-6.5 2.5L48 84l-2.5-6.5L39 75l6.5-2.5z" fill="#FF9933" stroke="none"/></svg></div>
+    <div class="hero-doodle-bit bit-search" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="18" width="46" height="58" rx="5" fill="rgba(255,153,51,.18)"/><path d="M32 32h26M32 43h26M32 54h18" stroke="#FFB066" stroke-width="4"/><circle cx="82" cy="56" r="19" stroke="#8FE3A0" stroke-width="6" fill="rgba(255,255,255,.08)"/><path d="M96 70l14 14" stroke="#8FE3A0" stroke-width="8"/></svg></div>
+    <div class="hero-doodle-bit bit-cap" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none" stroke="#F4F8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 22L12 42l48 20 48-20z" fill="#FF9933" stroke="none"/><path d="M36 52v16c0 6 10 12 24 12s24-6 24-12V52" fill="rgba(255,255,255,.10)"/><path d="M98 46v22" stroke="#FFB066"/><circle cx="98" cy="74" r="5" fill="#FFB066" stroke="none"/><path d="M18 78h22M88 80h20" stroke="#8FE3A0" stroke-width="4"/></svg></div>
     <div class="hyper-hero-inner">
       <div class="hyper-center">
         <p class="hero-badge reveal d1">🇮🇳 All 28 States · Central · PSU Jobs</p>
@@ -286,6 +290,7 @@
 
   <!-- ============ CATEGORIES ============ -->
   <section class="block" id="categories">
+      <div class="cat-doodle" aria-hidden="true"><img src="assets/doodle-cats3.svg?v=2" alt="" width="240" height="180" loading="lazy" decoding="async"></div>
     <div class="container">
       <div class="section-head">
         <h2>Browse by Category</h2>
@@ -371,6 +376,7 @@
           <a class="pill" data-state="tamil-nadu" href="state.html#tamil-nadu"><span class="pill-bg" aria-hidden="true"></span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 3h-4zM9.5 8.5h5M8.5 12.5h7M7 16.5h10M5.5 20.5h13M12 6v14.5"/></svg><span class="pill-label">Tamil Nadu</span></a>
           <a class="pill" data-state="delhi" href="state.html#delhi"><span class="pill-bg" aria-hidden="true"></span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V11a7 6 0 0 1 14 0v10M7.5 7.5h9M9.5 21v-6.5a2.5 2.2 0 0 1 5 0V21M3 21h18"/></svg><span class="pill-label">Delhi</span></a>
         </div>
+          <div class="states-doodle" aria-hidden="true"><img src="assets/doodle-states3.svg?v=2" alt="" width="240" height="180" loading="lazy" decoding="async"></div>
       </div>
     </div>
   </section>
@@ -599,7 +605,7 @@
   </footer>
 
   <script src="js/states-data.js"></script>
-  <script src="js/main.js?v=20261212-stepsvideo5"></script>
+  <script src="js/main.js?v=20261212-stepsvideo6"></script>
 
   <!-- Verified Sources: the pasted 21st.dev "Infinite Slider" React component,
        run as-is in the browser (deps via CDN import map). The static logo list

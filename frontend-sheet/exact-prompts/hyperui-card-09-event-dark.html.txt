@@ -1,0 +1,43 @@
+Source: HyperUI - Marketing Cards "Event (Dark)" (published code block body)
+Page: https://hyperui.dev/components/marketing/cards#component-6-dark
+Example file: https://hyperui.dev/examples/marketing/cards/6-dark.html
+Obtained: published example/code source fetched from hyperui.dev (docs page loads this file in its code block).
+
+--- body ---
+<a href="https://hyperui.dev/cdn-cgi/content?id=tsuuZOBbvSPpRNdSDSgB2eWy4yHOms29kx0k2_MvCTY-1797096899.5956328-1.2.1.1-NFB7IXnuUSEVmpMLFvyjkDfeZj4YpRCgTHvPxi_jvFEcCPDHt4ycR.TzoghNdiuM" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <article
+      class="relative flex gap-4 rounded-xl bg-white p-5 ring-1 ring-gray-200 transition-shadow hover:shadow-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-indigo-600 dark:bg-gray-900 dark:ring-gray-700 dark:has-[a:focus-visible]:outline-indigo-300"
+    >
+      <div
+        class="flex size-16 shrink-0 flex-col items-center justify-center rounded-lg bg-indigo-50 text-indigo-700 dark:bg-indigo-800 dark:text-indigo-200"
+      >
+        <span class="text-xs font-medium uppercase">Mar</span
+        ><span class="text-2xl font-semibold">14</span>
+      </div>
+      <div class="min-w-0">
+        <h3 class="font-semibold text-gray-900 dark:text-white">
+          <a href="#" class="after:absolute after:inset-0 focus-visible:outline-none"
+            >Spring workshop: planning with data</a
+          >
+        </h3>
+        <p class="mt-1 flex items-center gap-1.5 text-sm text-gray-600 dark:text-gray-300">
+          <svg
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-4"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"
+            /></svg
+          ><time datetime="2026-03-14T10:00">Saturday, 10:00 am</time>
+        </p>
+        <p class="mt-1 text-sm text-gray-600 dark:text-gray-300">Bristol Arts Centre · Free</p>
+      </div>
+    </article>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68e7ba67807c678',t:'MTc5NzA5Njg5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68e7ba67807c678',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

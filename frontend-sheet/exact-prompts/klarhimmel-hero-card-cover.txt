@@ -1,0 +1,48 @@
+Source: Klarhimmel UI - Hero, card cover (registry block "hero-card-cover", align=start, cardAt=center, no fullHeight)
+Page: https://ui.klarhimmel.com/blocks/hero/card-cover
+Registry: https://ui.klarhimmel.com/r/hero-card-cover.json
+Obtained: published registry file in Chrome.
+
+--- src/blocks/hero-card-cover/index.tsx (verbatim) ---
+import { useContext } from 'react';
+import { HeadingLevelContext, Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Opt, Section, Gate } from '../_shared/kit';
+import { useHeadingId } from '../_shared/c-proof-kit';
+import { cn } from '../../lib/utils';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function HeroCardCover({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const H = `h${useContext(HeadingLevelContext)?.level ?? '1'}` as 'h1' | 'h2';
+  const center = props.align === 'center';
+  const card_ = (
+        <div className={cn('relative z-10 flex w-full min-w-0 max-w-kh-narrow flex-col gap-6 rounded-kh-xl border border-kh-line bg-kh-surface/90 p-6 shadow-kh-2 @md:p-10', center && 'text-center')}>
+            <Opt path={['eyebrow']} value={props.eyebrow} as="p" className="font-kh-mono text-kh-caption uppercase tracking-wide text-kh-accent-ink" placeholder="Eyebrow" />
+            <div id={id}>
+              <Text path={['title']} value={props.title} as={H} className="font-kh-display text-kh-display text-balance text-kh-ink" />
+            </div>
+            <Text path={['description']} value={props.description} as="p" multiline className="text-kh-lead text-kh-muted" />
+            <Gate label={props.primary?.label || props.secondary?.label}>
+            <div className={cn('flex flex-wrap gap-3', center && 'justify-center')}>
+              <ActionLink path={['primary']} value={props.primary} />
+              {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant="secondary" />}
+            </div>
+            </Gate>
+          </div>
+  );
+  return (
+    <Section labelledBy={id} className="p-0">
+      <div className={cn('relative isolate flex items-center justify-center overflow-hidden bg-kh-canvas px-kh-gutter py-kh-section', props.fullHeight && 'min-h-svh')}>
+        <Media path={['media']} value={props.media} ratio="16/9" priority className="absolute inset-0 -z-10 h-full rounded-none" />
+        {props.cardAt === 'start' ? <div className="relative z-10 mx-auto flex w-full max-w-kh-page">{card_}</div> : card_}
+      </div>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(HeroCardCover);

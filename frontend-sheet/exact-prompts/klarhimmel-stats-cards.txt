@@ -1,0 +1,78 @@
+Source: Klarhimmel UI - Stats, cards
+Registry: https://ui.klarhimmel.com/r/stats-cards.json
+
+--- index.tsx ---
+import { ActionLink, Container, Section, useEditing } from '../_shared/kit';
+import { Text, withHeadingLevel } from '../../editing';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { Badge } from '../../ui/badge';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+const COLS = { 2: '@2xl:grid-cols-2', 3: '@2xl:grid-cols-2 @4xl:grid-cols-3', 4: '@2xl:grid-cols-2 @4xl:grid-cols-4' } as const;
+
+function StatsCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const editing = useEditing();
+  const n = Math.min(4, Math.max(2, props.items.length)) as 2 | 3 | 4;
+  if (props.look === 'centered') {
+    return (
+      <Section labelledBy={id}>
+        <Container className="flex flex-col gap-12 @3xl:gap-16">
+          <Heading id={id} title={props.title} description={props.description} align="center" />
+          <dl className={`grid gap-6 ${n === 2 ? '@2xl:grid-cols-2' : n === 3 ? '@2xl:grid-cols-3' : '@2xl:grid-cols-2 @4xl:grid-cols-4'}`}>
+            {props.items.map((item, i) => (
+              <div key={i} className="flex flex-col-reverse justify-end gap-3 rounded-kh-xl border border-kh-line bg-kh-surface p-8 shadow-kh-1">
+                <dt className="text-kh-small text-kh-muted">
+                  <Text path={['items', i, 'label']} value={item.label} as="span" />
+                </dt>
+                <dd>
+                  <Text path={['items', i, 'value']} value={item.value} as="span" className="text-kh-display font-semibold tabular-nums" />
+                </dd>
+              </div>
+            ))}
+          </dl>
+          {props.actions && (
+            <div className="flex flex-col items-center justify-center gap-3 @md:flex-row">
+              <ActionLink path={['actions', 'primary']} value={{ label: props.actions.primary?.label ?? '', href: props.actions.primary?.href ?? '' }} size="md" />
+              <ActionLink path={['actions', 'secondary']} value={{ label: props.actions.secondary?.label ?? '', href: props.actions.secondary?.href ?? '' }} variant="secondary" size="md" />
+            </div>
+          )}
+        </Container>
+      </Section>
+    );
+  }
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} title={props.title} description={props.description} />
+        <dl className={`mt-14 grid gap-4 ${COLS[n]}`}>
+          {props.items.map((item, i) => (
+            <div key={i} className="flex flex-col rounded-kh-xl border border-kh-line bg-kh-surface p-7">
+              <dt className="text-kh-small font-medium text-kh-muted">
+                <Text path={['items', i, 'label']} value={item.label} as="span" />
+              </dt>
+              <dd className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2">
+                <Text path={['items', i, 'value']} value={item.value} as="span" className="text-kh-title font-semibold tabular-nums" />
+                {(item.delta || editing) && (
+                  <Badge tone="accent">
+                    <Text path={['items', i, 'delta']} value={item.delta} as="span" placeholder="Change" />
+                  </Badge>
+                )}
+              </dd>
+              <dd className="mt-3 text-kh-small text-kh-muted">
+                <Text path={['items', i, 'description']} value={item.description} as="span" />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(StatsCards);

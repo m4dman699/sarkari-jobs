@@ -1,0 +1,85 @@
+Source: Klarhimmel UI - cta-card (registry block)
+Registry: https://ui.klarhimmel.com/r/cta-card.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/cta-card.json.
+
+--- src/blocks/cta-card/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, t } from '../_shared/schema';
+
+const schema = z.object({
+  eyebrow: t(60),
+  title: t(120),
+  description: t(300),
+  primary: link,
+  secondary: link,
+  points: z.array(t(80)).max(4),
+  note: t(120),
+  // panel: 'plain' draws the section straight on the page, with no tinted card and a headline at ordinary heading size.
+  panel: z.enum(['card', 'plain']).optional(),
+});
+
+export const spec = defineSpec({
+  type: 'cta-card',
+  aliases: ['cta/card'],
+  sourceRuns: ['rmwj0yvlcef4224'],
+  name: 'Call to action, card',
+  category: 'cta',
+  role: 'body',
+  description: 'A contained, rounded card with a centred headline, two actions and a row of short reassurances (no card needed, cancel any time). Sits inside the page column instead of spanning it.',
+  schema,
+  defaults: {
+    eyebrow: 'Name the section',
+    title: 'Say what the visitor can do next',
+    description: 'Say in a sentence or two what the first step is, what it costs and how fast it goes.',
+    primary: { label: 'Main action', href: '/signup' },
+    secondary: { label: 'Second action', href: '/contact' },
+    points: ['First reassurance', 'Second reassurance', 'Third reassurance'],
+    note: 'Say who already uses it, with a number',
+  },
+});
+
+
+--- src/blocks/cta-card/index.tsx ---
+import { Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Opt, Section, Eyebrow } from '../_shared/kit';
+import { CheckItem, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function CtaCard({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const plain = props.panel === 'plain';
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <div className={plain ? 'mx-auto max-w-kh-narrow py-8 text-center' : 'mx-auto max-w-kh-narrow rounded-kh-xl border border-kh-line bg-kh-accent-soft px-6 py-14 text-center @2xl:px-14 @2xl:py-20'}>
+          <Eyebrow path={['eyebrow']} value={props.eyebrow} />
+          <div id={id}>
+            <Text path={['title']} value={props.title} as="h2" className={plain ? 'text-kh-heading font-semibold' : 'text-kh-title font-semibold'} />
+          </div>
+          <Opt path={['description']} value={props.description} multiline className="mx-auto mt-4 max-w-kh-lead text-kh-lead text-kh-muted" placeholder="Description" />
+          <div className="mt-9 flex flex-wrap justify-center gap-3">
+            <ActionLink path={['primary']} value={props.primary} />
+            <ActionLink path={['secondary']} value={props.secondary} variant="secondary" />
+          </div>
+          {props.points.length > 0 && (
+            <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2">
+              {props.points.map((p, i) => (
+                <CheckItem key={i} path={['points', i]} value={p} />
+              ))}
+            </ul>
+          )}
+          <Opt path={['note']} value={props.note} className="mt-6 text-kh-caption text-kh-muted" placeholder="Note" />
+        </div>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(CtaCard);
+
+

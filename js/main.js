@@ -935,3 +935,208 @@ document.addEventListener('DOMContentLoaded', () => {
     cards.forEach(card => io.observe(card));
   }
 });
+
+// SpotlightCard technique (React Bits): pointer-following radial highlight.
+document.addEventListener('pointermove', e => {
+  const card = e.target.closest && e.target.closest('.cat-card');
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+  card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+});
+
+// Magic Card technique (Magic UI): track pointer for spotlight fill + border.
+document.addEventListener('pointermove', e => {
+  const card = e.target.closest && e.target.closest('.r-scattered-card, .admit-tilt');
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+  card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+});
+
+// Scattered hero cards, different per page:
+// Results stat — Number Ticker technique (Magic UI W2.8): count up on load.
+document.querySelectorAll('.r-stat-number[data-count]').forEach(el => {
+  const target = parseInt(el.dataset.count, 10) || 0;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const dur = 1500;
+  let start = null;
+  const step = t => {
+    if (!start) start = t;
+    const p = Math.min(1, (t - start) / dur);
+    const eased = 1 - Math.pow(1 - p, 4);
+    el.textContent = Math.round(target * eased);
+    if (p < 1) requestAnimationFrame(step); else el.textContent = target;
+  };
+  el.textContent = '0';
+  requestAnimationFrame(step);
+});
+// Admit stat — TiltedCard technique (React Bits W3.2): pointer tilt, fine pointers only.
+if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  document.querySelectorAll('.admit-tilt').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width;
+      const py = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--tilt-rx', ((0.5 - py) * 10).toFixed(2) + 'deg');
+      card.style.setProperty('--tilt-ry', ((px - 0.5) * 12).toFixed(2) + 'deg');
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.setProperty('--tilt-rx', '0deg');
+      card.style.setProperty('--tilt-ry', '0deg');
+    });
+  });
+}
+
+// Admit pic1 — TiltedCard technique (React Bits W3.2, same port as guides
+// sector cards): pointer tilt + glare tracking.
+document.querySelectorAll('.rc-tilt').forEach(card => {
+  card.addEventListener('pointermove', e => {
+    const r = card.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width;
+    const py = (e.clientY - r.top) / r.height;
+    card.style.transform = 'rotateX(' + ((0.5 - py) * 10).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * 12).toFixed(2) + 'deg)';
+    card.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+    card.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+    card.style.setProperty('--glare', '1');
+  });
+  card.addEventListener('pointerleave', () => {
+    card.style.transform = '';
+    card.style.setProperty('--glare', '0');
+  });
+});
+// Admit pic2 — DirectionAwareHover (Aceternity W1.10): exact getDirection
+// formula from the source; direction drives the image/text variant offsets.
+document.querySelectorAll('.daw-wrap').forEach(wrap => {
+  wrap.addEventListener('pointerenter', e => {
+    const r = wrap.getBoundingClientRect();
+    const w = r.width, h = r.height;
+    const x = e.clientX - r.left - (w / 2) * (w > h ? h / w : 1);
+    const y = e.clientY - r.top - (h / 2) * (h > w ? w / h : 1);
+    const d = Math.round(Math.atan2(y, x) / 1.57079633 + 5) % 4;
+    wrap.dataset.dir = ['top', 'right', 'bottom', 'left'][d] || 'left';
+  });
+});
+
+// Steps revamp (slide-to-reveal):
+// Journey — scroll-to-reveal stepper: Flowbite Stepper structure (S10) driven
+// by the Aceternity Sticky Scroll progress logic (S2): scroll progress through
+// the strip (not the whole section) maps to step units; connector bars fill
+// and dots/titles activate as their unit is reached. Dots activate half a
+// unit early so the final step completes while the strip is centred in view.
+// On mobile (vertical stepper) each step activates as it enters the reading zone.
+document.querySelectorAll('.fb-stepper').forEach(el => {
+  const items = Array.from(el.querySelectorAll('li.fb-step'));
+  const bars = Array.from(el.querySelectorAll('.fb-step-bar'));
+  if (!items.length) return;
+  el.classList.add('is-linked');
+  let queued = false;
+  const clamp01 = v => Math.min(1, Math.max(0, v));
+  const update = () => {
+    queued = false;
+    const vh = window.innerHeight;
+    if (window.matchMedia('(max-width: 639px)').matches) {
+      items.forEach(li => {
+        const on = li.getBoundingClientRect().top < vh * 0.72;
+        li.classList.toggle('is-active', on);
+        li.classList.toggle('is-done', on);
+        li.classList.toggle('is-revealed', on);
+      });
+      bars.forEach(bar => bar.style.setProperty('--fill', '1'));
+      return;
+    }
+    const r = el.getBoundingClientRect();
+    const p = clamp01((vh * 0.85 - r.top) / (vh * 0.4));
+    const units = p * (items.length - 1);
+    items.forEach((li, i) => {
+      li.classList.toggle('is-active', units >= i - 0.5);
+      li.classList.toggle('is-done', units > i + 0.5);
+      li.classList.toggle('is-revealed', units >= i - 0.35);
+    });
+    bars.forEach((bar, i) => {
+      bar.style.setProperty('--fill', clamp01(units - i).toFixed(3));
+    });
+  };
+  const schedule = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  update();
+});
+// Results merit — AnimatedList (Magic UI): items spring in one by one on view.
+document.querySelectorAll('.animated-list').forEach(list => {
+  const items = list.querySelectorAll('.al-item');
+  if (!items.length) return;
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      io.disconnect();
+      items.forEach((it, i) => window.setTimeout(() => it.classList.add('al-show'), i * 400));
+    });
+  }, { threshold: 0.25 });
+  io.observe(list);
+});
+// Admit checklist — ScrollStack (React Bits): sticky slots, earlier cards
+// scale down + dim as the next covers them (window-scroll config; the
+// component smooth-scroll/snap options are left off).
+document.querySelectorAll('[data-scroll-stack]').forEach(root => {
+  const inner = root.querySelector('.scroll-stack__inner');
+  if (!inner) return;
+  const settings = { stackPosition: 0.15, itemStackDistance: 24, itemScale: 0.05, baseScale: 0.8, dimAmount: 0.2 };
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    const slots = Array.from(inner.querySelectorAll('[data-stack-slot]'));
+    if (!slots.length) return;
+    const vh = window.innerHeight;
+    const stackTop = settings.stackPosition * vh;
+    const offset = settings.itemStackDistance;
+    const heights = slots.map(s => s.offsetHeight);
+    const tops = slots.map(s => s.getBoundingClientRect().top);
+    const depths = slots.map(() => 0);
+    let lastCover = 0;
+    for (let j = 1; j < slots.length; j++) {
+      const pinBefore = stackTop + (j - 1) * offset;
+      const start = pinBefore + heights[j - 1];
+      const span = Math.max(1, start - pinBefore - offset);
+      const cover = Math.min(1, Math.max(0, (start - tops[j]) / span));
+      for (let i = 0; i < j; i++) depths[i] += cover;
+      lastCover = cover;
+    }
+    slots.forEach((slot, i) => {
+      const card = slot.querySelector('.scroll-stack-card');
+      if (!card) return;
+      const depth = depths[i];
+      const scale = Math.max(Math.min(settings.baseScale, 1), 1 - depth * settings.itemScale);
+      card.style.transform = depth < 0.0005 ? '' : 'perspective(1200px) rotateX(0deg) rotate(0deg) scale(' + scale.toFixed(4) + ')';
+      card.style.setProperty('--scroll-stack-dim', (1 - Math.pow(1 - settings.dimAmount, depth)).toFixed(3));
+    });
+  };
+  const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  update();
+});
+
+// Journey titles — Text Generate Effect (Aceternity): split into words, then
+// reveal each word (opacity/blur) with 0.2s stagger when the title scrolls in.
+document.querySelectorAll('.fb-step-title').forEach(title => {
+  const words = title.textContent.trim().split(/\s+/);
+  if (!words.length) return;
+  title.textContent = '';
+  const spans = words.map(word => {
+    const sp = document.createElement('span');
+    sp.className = 'tg-word';
+    sp.textContent = word + ' ';
+    title.appendChild(sp);
+    return sp;
+  });
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      io.disconnect();
+      spans.forEach((sp, idx) => window.setTimeout(() => sp.classList.add('tg-in'), idx * 200));
+    });
+  }, { threshold: 0.35 });
+  io.observe(title);
+});

@@ -1,0 +1,139 @@
+Source: Klarhimmel UI - products-stepped-cards (registry block)
+Registry: https://ui.klarhimmel.com/r/products-stepped-cards.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/products-stepped-cards.json.
+
+--- src/blocks/products-stepped-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, media, t } from '../_shared/schema';
+
+const item = z.object({
+  media,
+  /** A small label above the name. Left empty it is not drawn. */
+  badge: t(24),
+  name: t(60).min(1),
+  description: t(160),
+  /** Short lines of what the item includes. Empty list draws no list. */
+  points: z.array(t(60)).max(4),
+  price: t(16),
+  period: t(40),
+  /** The card's own action. Left without a label it is not drawn. */
+  cta: link,
+});
+
+const schema = z.object({
+  /** Open cards sit on the page and step by 6 rem; boxed cards sit in bordered tiles and step a whole row. */
+  look: z.enum(['open', 'boxed']),
+  eyebrow: t(60),
+  title: t(120).min(1),
+  description: t(240),
+  /** Three cards, each lower than the last. */
+  items: z.array(item).min(2).max(3),
+  /** The two actions under the cards, at the right. Both may be left empty. */
+  primary: link,
+  secondary: link.optional(),
+});
+
+const one = (n: string) => ({
+  media: { src: '', alt: `Show the ${n} item` },
+  badge: 'Label',
+  name: `Name the ${n} item`,
+  description: 'Say in one line what it gives the visitor.',
+  points: ['Name one thing inside', 'Name one thing inside'],
+  price: '00',
+  period: 'per period',
+  cta: { label: '', href: '' },
+});
+
+export const spec = defineSpec({
+  type: 'products-stepped-cards',
+  aliases: ['products/stepped-cards'],
+  sourceRuns: ['rmwj1ciwz668346', 'rmwj10zqk46d35c'],
+  name: 'Products, stepped cards',
+  category: 'products',
+  role: 'body',
+  description: 'A heading with a lead at the top left, then three cards in a row that each sit lower than the one before, so they read as a diagonal. A card holds a picture, an optional badge, a name, a line, a short checklist, a price and its own action; the look is open or boxed. Two actions can close the section at the right. On a phone the cards stack with no steps.',
+  schema,
+  defaults: {
+    look: 'open',
+    eyebrow: 'Section name',
+    title: 'Say what the visitor can choose from',
+    description: 'Say in one sentence what the items have in common.',
+    items: [one('first'), one('second'), one('third')],
+    primary: { label: 'Main action', href: '#start' },
+    secondary: { label: 'Second action', href: '#contact' },
+  },
+});
+
+
+--- src/blocks/products-stepped-cards/index.tsx ---
+import { Check } from 'lucide-react';
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Opt, Section, nowrapIfShort } from '../_shared/kit';
+import { useHeadingId } from '../_shared/c-proof-kit';
+import { cn } from '../../lib/utils';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+// Open: the heading above a row of three, card two 6 rem lower and card three 12 rem lower. Boxed: the heading spans two columns
+// and each card takes its own row, one column further right. On a phone one column, no steps.
+const OPEN_STEP = ['', '@3xl:mt-24', '@3xl:mt-48'];
+const BOXED_PLACE = ['@3xl:col-start-1 @3xl:row-start-2', '@3xl:col-start-2 @3xl:row-start-3', '@3xl:col-start-3 @3xl:row-start-4'];
+
+function ProductsSteppedCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const boxed = props.look === 'boxed';
+  return (
+    <Section labelledBy={id}>
+      <div className="px-kh-gutter">
+        <div className={cn('mx-auto grid max-w-kh-page grid-cols-1 gap-x-8 @3xl:grid-cols-3', boxed ? 'gap-y-12 @3xl:gap-y-16' : 'items-start gap-y-10')}>
+          <div className={cn('max-w-kh-narrow', boxed ? '@3xl:col-span-2 @3xl:row-start-1' : '@3xl:col-span-3 pb-6')}>
+            <Opt path={['eyebrow']} value={props.eyebrow} className="font-kh-mono text-kh-caption uppercase tracking-wider text-kh-accent-ink" placeholder="Eyebrow" />
+            <div id={id}>
+              <Text path={['title']} value={props.title} as="h2" className="mt-4 font-kh-display text-kh-title text-kh-ink" />
+            </div>
+            <Opt path={['description']} value={props.description} multiline className="mt-4 text-kh-lead text-kh-ink-2" placeholder="Description" />
+          </div>
+          {props.items.map((it, i) => (
+            <article key={i} className={cn('flex flex-col', boxed ? ['rounded-kh-xl border border-kh-line bg-kh-surface p-6 shadow-kh-1', BOXED_PLACE[i]] : ['gap-5', OPEN_STEP[i]])}>
+              <Media path={['items', i, 'media']} value={it.media} ratio="4 / 3" className={cn('w-full rounded-kh-lg', !boxed && 'shadow-kh-2')} />
+              <Opt path={['items', i, 'badge']} value={it.badge} as="span" className={cn('self-start rounded-kh-pill bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink', boxed && 'mt-6')} placeholder="Badge" />
+              <Text path={['items', i, 'name']} value={it.name} as="h3" className={cn('font-kh-display text-kh-heading text-kh-ink', boxed && 'mt-6')} />
+              <Opt path={['items', i, 'description']} value={it.description} multiline className={cn('text-kh-body text-kh-muted', boxed && 'mt-2')} placeholder="Description" />
+              {it.points.length > 0 && (
+                <ul className={cn('flex flex-col gap-2 text-kh-small text-kh-ink-2', boxed && 'mt-4')}>
+                  {it.points.map((p, j) => (
+                    <li key={j} className="flex items-center gap-2">
+                      <Check className="size-4 shrink-0 text-kh-accent" aria-hidden="true" />
+                      <Text path={['items', i, 'points', j]} value={p} as="span" />
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {(it.price || it.period) && (
+                <p className={cn('mt-auto flex items-baseline gap-2', boxed && 'pt-4')}>
+                  <Opt path={['items', i, 'price']} value={it.price} as="span" className={cn(nowrapIfShort(it.price), 'font-kh-display text-kh-title text-kh-ink')} placeholder="Price" />
+                  <Opt path={['items', i, 'period']} value={it.period} as="span" className="text-kh-small text-kh-muted" placeholder="Period" />
+                </p>
+              )}
+              <div className={cn(boxed ? 'mt-6' : '-mt-1')}>
+                <ActionLink path={['items', i, 'cta']} value={it.cta} size="md" className="rounded-kh-pill" />
+              </div>
+            </article>
+          ))}
+          <div className="flex flex-wrap justify-end gap-3 @3xl:col-span-3">
+            {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant="secondary" size="md" className="rounded-kh-pill" />}
+            <ActionLink path={['primary']} value={props.primary} size="md" className="rounded-kh-pill" />
+          </div>
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(ProductsSteppedCards);
+
+

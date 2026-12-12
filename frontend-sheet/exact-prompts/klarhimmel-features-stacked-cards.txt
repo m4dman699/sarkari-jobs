@@ -1,0 +1,104 @@
+Source: Klarhimmel UI - features-stacked-cards (registry block)
+Registry: https://ui.klarhimmel.com/r/features-stacked-cards.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/features-stacked-cards.json.
+
+--- src/blocks/features-stacked-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, media, t } from '../_shared/schema';
+
+// Skeleton from scripts/harvest/pairs.ts: replace the fields with what the captured section holds, keep the rules (ui/CLAUDE.md).
+// Every default is an instruction about as long as real content, in general words; a picture's default src is empty.
+const item = z.object({
+  badge: t(24),
+  title: t(60),
+  description: t(160),
+  media,
+});
+
+const schema = z.object({
+  eyebrow: t(40),
+  title: t(100),
+  description: t(240),
+  primary: link,
+  /** An optional nested object needs a default, or the editor's round trip fails. */
+  secondary: link.optional(),
+  /** A list is an array field, never a slot. */
+  items: z.array(item).min(2).max(6),
+});
+
+export const spec = defineSpec({
+  type: 'features-stacked-cards',
+  aliases: ['features/stacked-cards'],
+  sourceRuns: ['rmwj00glfa5a748', 'rmwj0r19jbec658'],
+  name: 'Features, stacked cards',
+  category: 'features',
+  role: 'body',
+  description: 'An intro column (eyebrow, heading, lead, two actions) pinned beside a tall column of picture cards, each with a badge, name and line. On a phone the intro sits above the stacked cards.',
+  schema,
+  defaults: {
+    eyebrow: 'Name the group in two or three words',
+    title: 'Say what this group of items is about',
+    description: 'Open with one or two short lines that tell the reader why these items belong together.',
+    primary: { label: 'Main action', href: '#primary' },
+    secondary: { label: 'Other action', href: '#secondary' },
+    items: [
+      { badge: 'Label', title: 'Name the first item', description: 'Describe the first item in a line or two: its purpose and its main benefit.', media: { src: '', alt: 'Show the first item' } },
+      { badge: 'Label', title: 'Name the second item', description: 'Describe the second item in a line or two: its purpose and its main benefit.', media: { src: '', alt: 'Show the second item' } },
+      { badge: 'Label', title: 'Name the third item', description: 'Describe the third item in a line or two: its purpose and its main benefit.', media: { src: '', alt: 'Show the third item' } },
+      { badge: 'Label', title: 'Name the fourth item', description: 'Describe the fourth item in a line or two: its purpose and its main benefit.', media: { src: '', alt: 'Show the fourth item' } },
+    ],
+  },
+});
+
+
+--- src/blocks/features-stacked-cards/index.tsx ---
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Opt, Section } from '../_shared/kit';
+import { useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+// Skeleton from scripts/harvest/pairs.ts: rebuild the captured arrangement here; what is already written passes the repo's checks.
+// Container queries only (@md:, @4xl:), kh- tokens only, var(--kh-*) in arbitrary values, no state or effects, icons from lucide-react.
+function FeaturesStackedCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <div className="grid grid-cols-1 gap-12 @4xl:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] @4xl:gap-20">
+          <div className="flex flex-col gap-6 @4xl:sticky @4xl:top-12 @4xl:self-start">
+            <Opt path={['eyebrow']} value={props.eyebrow} as="p" className="font-kh-mono text-kh-caption uppercase tracking-widest text-kh-accent-ink" placeholder="Eyebrow" />
+            <div id={id}>
+              <Text path={['title']} value={props.title} as="h2" className="font-kh-display text-kh-title" />
+            </div>
+            <Text path={['description']} value={props.description} as="p" multiline className="text-kh-lead text-kh-muted" />
+            <div className="flex flex-wrap items-center gap-3">
+              <ActionLink path={['primary']} value={props.primary} size="md" className="rounded-kh-pill" />
+              {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant="secondary" size="md" className="rounded-kh-pill" />}
+            </div>
+          </div>
+          <ul className="flex flex-col gap-8">
+            {props.items.map((it, i) => (
+              <li key={i} className="flex flex-col gap-5 rounded-kh-xl border border-kh-line bg-kh-surface p-4 shadow-kh-1 @md:p-5">
+                <Media path={['items', i, 'media']} value={it.media} ratio="4 / 3" className="w-full rounded-kh-lg" />
+                <div className="flex flex-col gap-2 px-1 pb-1">
+                  <Opt path={['items', i, 'badge']} value={it.badge} as="span" className="w-fit rounded-kh-pill bg-kh-accent-soft px-3 py-1 font-kh-mono text-kh-caption text-kh-accent-ink" placeholder="Badge" />
+                  <Text path={['items', i, 'title']} value={it.title} as="h3" className="font-kh-display text-kh-heading" />
+                  <Text path={['items', i, 'description']} value={it.description} as="p" multiline className="text-kh-body text-kh-muted" />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(FeaturesStackedCards);
+
+

@@ -1,0 +1,89 @@
+Source: Klarhimmel UI - comparison-cards (registry block)
+Registry: https://ui.klarhimmel.com/r/comparison-cards.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/comparison-cards.json.
+
+--- src/blocks/comparison-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, t } from '../_shared/schema';
+
+const schema = z.object({
+  eyebrow: t(60),
+  title: t(120),
+  description: t(300),
+  /** Each card says who it is right for. The first is yours. */
+  cards: z
+    .array(z.object({ heading: t(60), points: z.array(t(100)).min(2).max(4) }))
+    .min(2)
+    .max(3),
+  /** An optional closing line that admits when the alternative is the better choice. */
+  honest: t(200).optional(),
+  cta: link,
+});
+
+export const spec = defineSpec({
+  type: 'comparison-cards',
+  aliases: ['comparison/cards'],
+  name: 'Comparison, who it is for',
+  category: 'comparison',
+  role: 'body',
+  description: 'Two or three cards that each say who a choice is right for ("Choose us if", "Choose a spreadsheet if") with a few reasons, and an optional honest closing line. For comparisons where the answer depends on the reader, not a feature count.',
+  schema,
+  defaults: {
+    eyebrow: 'Name the topic',
+    title: 'Say how to choose',
+    description: 'Say honestly what the choice depends on and what to weigh, in one or two sentences.',
+    cards: [
+      { heading: 'Say when to pick the first', points: ['Name a first need', 'Name a second need, in a short line', 'Name a third need, in a short line'] },
+      { heading: 'Say when to pick the second', points: ['Name a first need, with its details', 'Name a second need, briefly', 'Name a third need, in a short line'] },
+      { heading: 'Say when to pick the third', points: ['Name a first need, with its details', 'Name a second need, in a short line'] },
+    ],
+    honest: 'Say honestly when another option is the better choice, and when it makes sense to come back.',
+    cta: { label: 'Main action', href: '#fit' },
+  },
+});
+
+
+--- src/blocks/comparison-cards/index.tsx ---
+import { Check } from 'lucide-react';
+import { Text, withHeadingLevel } from '../../editing';
+import { cn } from '../../lib/utils';
+import { ActionLink, Container, Opt, Section } from '../_shared/kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function ComparisonCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+        <ul className={cn('mt-12 grid gap-6', props.cards.length === 2 ? '@3xl:grid-cols-2' : '@3xl:grid-cols-3')}>
+          {props.cards.map((c, i) => (
+            <li key={i} className={cn('flex flex-col gap-5 rounded-kh-xl border p-8', i === 0 ? 'border-kh-accent bg-kh-accent-soft' : 'border-kh-line bg-kh-surface')}>
+              <Text path={['cards', i, 'heading']} value={c.heading} as="h3" className="text-kh-heading font-semibold" />
+              <ul className="flex flex-col gap-3">
+                {c.points.map((p, k) => (
+                  <li key={k} className="flex items-start gap-2 text-kh-body">
+                    <Check aria-hidden className="mt-1 size-4 shrink-0 text-kh-accent-ink" />
+                    <Text path={['cards', i, 'points', k]} value={p} as="span" />
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+        <Opt path={['honest']} value={props.honest} className="mt-10 max-w-kh-lead text-kh-body text-kh-muted" placeholder="An honest closing line" />
+        <ActionLink path={['cta']} value={props.cta} variant="primary" size="lg" className="mt-8" />
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(ComparisonCards);
+
+

@@ -1,0 +1,167 @@
+Source: Kokonut UI - marker-text (registry)
+Registry: https://kokonutui.com/r/marker-text.json
+Page: https://kokonutui.com/docs/texts/marker-text
+Obtained: official registry JSON (steps research round 3).
+
+--- /components/kokonutui/marker-text.tsx ---
+"use client";
+
+/**
+ * @author: @dorianbaffier
+ * @description: Marker Text
+ * @version: 1.0.0
+ * @date: 2026-10-21
+ * @license: MIT
+ * @website: https://kokonutui.com
+ * @github: https://github.com/kokonut-labs/kokonutui
+ */
+
+import { RotateCcw } from "lucide-react";
+import {
+  createContext,
+  type ElementType,
+  type ReactNode,
+  useCallback,
+  useContext,
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
+import { cn } from "@/lib/utils";
+
+export type MarkType = "highlight" | "underline" | "circle" | "box" | "strike";
+
+export interface MarkProps {
+  children: ReactNode;
+  /** How the phrase is marked. */
+  type?: MarkType;
+  /** Any CSS color. Each type has its own default. */
+  color?: string;
+  /** Pen width in px. Defaults to a width that suits the font size. */
+  strokeWidth?: number;
+  className?: string;
+}
+
+export interface MarkerTextProps {
+  children: ReactNode;
+  /**
+   * Controlled. `true` draws the marks, `false` hides them. Leave it out and
+   * they draw once, the first time the text is mostly on screen.
+   */
+  show?: boolean;
+  /** Milliseconds between one mark finishing and the next one starting. */
+  gap?: number;
+  /** Called after the last mark lands. */
+  onDrawn?: () => void;
+  as?: ElementType;
+  className?: string;
+}
+
+type Pt = [number, number];
+
+interface Rect {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
+interface Stroke {
+  key: string;
+  /** The ink, a filled outline. */
+  shape: string;
+  /** The pen's path, used as a mask that uncovers the ink as it travels. */
+  pen: string;
+  penWidth: number;
+  length: number;
+  color: string;
+  /** Behind the text (highlights) or over it (everything else). */
+  under: boolean;
+  /** Highlighter ink is see-through; pens are solid. */
+  alpha: number;
+  delay: number;
+  duration: number;
+}
+
+interface Entry {
+  el: HTMLElement;
+  type: MarkType;
+  color?: string;
+  strokeWidth?: number;
+}
+
+const DEFAULT_COLOR: Record<MarkType, string> = {
+  highlight: "#facc15",
+  underline: "#f97316",
+  circle: "#2563eb",
+  box: "#16a34a",
+  strike: "#dc2626",
+};
+
+// How fast the pen travels, in px per ms. A hand slows down on long strokes,
+// so durations are clamped rather than strictly proportional.
+const PEN_SPEED = 0.9;
+const HIGHLIGHT_SPEED = 1.15;
+const MIN_MS = 260;
+const MAX_MS = 820;
+// Lifting the pen between two lines of the same mark.
+const LINE_GAP = 60;
+// A hand accelerates into a stroke and eases out of it.
+const PEN_EASE = "cubic-bezier(0.45, 0.05, 0.25, 1)";
+// The layers are 1px boxes that overflow, so masks need an explicit region.
+const MASK_SPAN = 20_000;
+
+/** Deterministic noise, so a resize redraws the same wobble. */
+function random(seed: number) {
+  let n = seed;
+  return () => {
+    n += 1;
+    const x = Math.sin(n * 12.9898 + seed * 78.233) * 43_758.5453;
+    return x - Math.floor(x);
+  };
+}
+
+function hash(text: string) {
+  let h = 7;
+  for (const char of text) {
+    h = (h * 31 + (char.codePointAt(0) ?? 0)) % 1_000_003;
+  }
+  return h;
+}
+
+const r1 = (n: number) => Math.round(n * 10) / 10;
+
+function polyline(points: Pt[]) {
+  return points
+    .map(([x, y], i) => `${i === 0 ? "M" : "L"}${r1(x)} ${r1(y)}`)
+    .join("");
+}
+
+function lengthOf(points: Pt[]) {
+  let total = 0;
+  for (let i = 1; i < points.length; i++) {
+    total += Math.hypot(
+      points[i][0] - points[i - 1][0],
+      points[i][1] - points[i - 1][1]
+    );
+  }
+  return total;
+}
+
+/**
+ * A pen stroke as a filled shape: the centre line offset to both sides by
+ * half the width at each point, with round ends. Unlike an SVG stroke, the
+ * width can change along the way, which is what makes it read as ink.
+ */
+function outline(points: Pt[], widths: number[]) {
+  const left: Pt[] = [];
+  const right: Pt[] = [];
+  const last = points.length - 1;
+  for (let i = 0; i <= last; i++) {
+    const prev = points[Math.max(0, i - 1)];
+    const next = points[Math.min(last, i + 1)];
+    const dx = next[0] - prev[0];
+    const dy = next[1] - prev[1]
+

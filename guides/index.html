@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sector-by-sector government job guides | SarkariJobs+</title>
 <meta name="description" content="Plain-language guides to government job sectors: which qualification unlocks which post, every selection stage, and the live listings tracked right now.">
@@ -11,7 +11,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Sector guides","url":"https://sarkarijobsplus.com/guides/","hasPart":[{"@type":"Article","headline":"Banking jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/banking/"},{"@type":"Article","headline":"Defence jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/defence/"},{"@type":"Article","headline":"Employment News jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/employment/"},{"@type":"Article","headline":"IT & Technical jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/it-technical/"},{"@type":"Article","headline":"Judiciary jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/judiciary/"},{"@type":"Article","headline":"Medical & Health jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/medical/"},{"@type":"Article","headline":"Police jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/police/"},{"@type":"Article","headline":"Railways jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/railways/"},{"@type":"Article","headline":"Revenue & Tax jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/revenue/"},{"@type":"Article","headline":"SSC jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/ssc/"},{"@type":"Article","headline":"Teaching jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/teaching/"},{"@type":"Article","headline":"UPSC jobs: eligibility and selection stages","url":"https://sarkarijobsplus.com/guides/upsc/"}]}</script>
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../js/analytics-config.js?v=20261022"></script><script src="../js/analytics.js" defer></script>
-<link rel="stylesheet" href="../css/style.css?v=20261212-layout5"><link rel="stylesheet" href="../css/guide.css?v=20261125-final">
+<link rel="stylesheet" href="../css/style.css?v=20261212-layout58"><link rel="stylesheet" href="../css/guide.css?v=20261212-guideshero13">
 </head>
 <body>
 <div class="tricolor-strip"></div>
@@ -25,19 +25,24 @@
 </ul></nav>
 </div></header>
 <main>
-<section class="g-hero g-hero--hub" style="--g-accent:#FF9933">
-<div class="container g-hub-hero-grid">
-<div class="g-hub-hero-copy">
-<nav class="g-crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Sector guides</span></nav>
+<section class="g-hero g-hero--cover" style="--g-accent:#FF9933" aria-labelledby="guide-hero-title">
+<div class="g-cover-media" aria-hidden="true"><video class="guides-hero-video" autoplay muted loop playsinline preload="metadata" poster="../assets/generated/guide-hub-study.webp" src="../assets/guides-hero-journey6.mp4"></video></div>
+<div class="container g-cover-wrap">
+<nav class="g-crumbs g-cover-crumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><span>Sector guides</span></nav>
+<div class="g-cover-card">
 <p class="g-kicker"><svg class="g-ic g-hero-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>Career guides</p>
-<h1>Choose a career path, not just a job title.</h1>
+<h1 id="guide-hero-title">Choose a <span class="g-hero-accent">career path</span>, not just a job title.</h1>
 <p class="g-lede">Start with your qualification. See the roles it can lead to, the selection stages to expect, and current listings linked to their source notices.</p>
-<div class="g-hub-facts"><span><b>12</b> sector guides</span><span><b>Source-linked</b> listings</span><span><b>Plain-language</b> eligibility paths</span></div>
+<div class="g-hero-actions-row">
+<a class="btn btn-primary" href="#sector-heading"><span class="btn-label">Explore sector guides</span></a>
+<a class="btn g-hero-action-secondary" href="../#jobs">Latest listings</a>
 </div>
-<figure class="g-hub-hero-art">
-<img src="../assets/generated/guide-hub-study.webp" alt="An adult job seeker comparing career options at a desk" width="1344" height="768" fetchpriority="high" decoding="async">
-<figcaption>Use the guide to plan. Use the official notice to decide.</figcaption>
-</figure>
+<dl class="g-hub-stats">
+<div><dd>12</dd><dt>sector guides</dt></div>
+<div><dd>Source-linked</dd><dt>listings</dt></div>
+<div><dd>Plain-language</dd><dt>eligibility paths</dt></div>
+</dl>
+</div>
 </div>
 </section>
 <section class="g-block container g-guide-index" aria-labelledby="sector-heading">
@@ -155,4 +160,26 @@
 <p class="g-foot-note">Original SarkariJobs+ summaries and layout © 2026 SarkariJobs+.</p>
 <div class="foot-strip"></div>
 </footer>
+
+<script>
+// TiltedCard technique (React Bits): gentle 3D tilt + glare tracking.
+(function () {
+  var cards = document.querySelectorAll('.g-card');
+  cards.forEach(function (card) {
+    card.addEventListener('pointermove', function (e) {
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      card.style.transform = 'rotateX(' + ((0.5 - py) * 10).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * 12).toFixed(2) + 'deg)';
+      card.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+      card.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+      card.style.setProperty('--glare', '1');
+    });
+    card.addEventListener('pointerleave', function () {
+      card.style.transform = '';
+      card.style.setProperty('--glare', '0');
+    });
+  });
+})();
+</script>
 </body></html>

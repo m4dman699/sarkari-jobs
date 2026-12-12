@@ -1,0 +1,148 @@
+Source: Kokonut UI - spoiler-text (registry)
+Registry: https://kokonutui.com/r/spoiler-text.json
+Page: https://kokonutui.com/docs/texts/spoiler-text
+Obtained: official registry JSON (steps research round 3).
+
+--- /components/kokonutui/spoiler-text.tsx ---
+"use client";
+
+/**
+ * @author: @dorianbaffier
+ * @description: Spoiler Text
+ * @version: 1.0.0
+ * @date: 2026-10-16
+ * @license: MIT
+ * @website: https://kokonutui.com
+ * @github: https://github.com/kokonut-labs/kokonutui
+ */
+
+import {
+  type KeyboardEvent,
+  type MouseEvent,
+  type ReactNode,
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
+import { cn } from "@/lib/utils";
+
+export interface SpoilerProps {
+  children: ReactNode;
+  /** Controlled state. Leave it out and the spoiler keeps its own. */
+  revealed?: boolean;
+  defaultRevealed?: boolean;
+  onRevealedChange?: (revealed: boolean) => void;
+  /** What screen readers hear while the text is hidden. */
+  label?: string;
+  className?: string;
+}
+
+// Specks per square pixel of hidden text. About one every 6px², like the
+// grain on a scratch card, so even one short word reads as a solid patch.
+const DENSITY = 1 / 6;
+const MAX_SPECKS = 2400;
+// How far a speck wanders, in px per second, while it shimmers in place.
+const DRIFT = 7;
+// The reveal wave crosses the whole spoiler in this long, whatever its size.
+const WAVE_MS = 520;
+// Once the wave passes a speck it is thrown out and fades over this long.
+const FADE_MS = 360;
+const THROW = 70;
+
+interface Speck {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  /** Where in its twinkle the speck is, 0 to 1. */
+  phase: number;
+  /** Twinkles per second. */
+  rate: number;
+  size: number;
+  /** The rectangle (one per line) the speck is kept inside. */
+  box: number;
+  /** When the reveal wave reached it, in ms; 0 while hidden. */
+  hit: number;
+}
+
+interface Box {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
+/** How far the wave has to travel from where it started to clear it all. */
+function farthestCorner(at: { x: number; y: number }, w: number, h: number) {
+  return Math.max(
+    Math.hypot(at.x, at.y),
+    Math.hypot(w - at.x, at.y),
+    Math.hypot(at.x, h - at.y),
+    Math.hypot(w - at.x, h - at.y)
+  );
+}
+
+function union(rects: DOMRect[]): Box {
+  return {
+    left: Math.min(...rects.map((r) => r.left)),
+    top: Math.min(...rects.map((r) => r.top)),
+    right: Math.max(...rects.map((r) => r.right)),
+    bottom: Math.max(...rects.map((r) => r.bottom)),
+  };
+}
+
+/**
+ * Puts the canvas over the text and returns each line's box inside it.
+ * An inline element split over lines has no single box to position a
+ * canvas against, and browsers disagree on where its absolute children
+ * go. So the canvas is parked at 0,0, measured, then moved by the
+ * difference: it lands on the text's bounding box whatever the browser.
+ */
+function fitCanvas(
+  canvas: HTMLCanvasElement,
+  ctx: CanvasRenderingContext2D,
+  text: HTMLElement
+) {
+  const lines = Array.from(text.getClientRects());
+  if (lines.length === 0) {
+    return null;
+  }
+  const bounds = union(lines);
+  canvas.style.left = "0px";
+  canvas.style.top = "0px";
+  const origin = canvas.getBoundingClientRect();
+  canvas.style.left = `${bounds.left - origin.left}px`;
+  canvas.style.top = `${bounds.top - origin.top}px`;
+
+  const width = bounds.right - bounds.left;
+  const height = bounds.bottom - bounds.top;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(width * dpr);
+  canvas.height = Math.round(height * dpr);
+  canvas.style.width = `${width}px`;
+  canvas.style.height = `${height}px`;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  const boxes: Box[] = lines.map((r) => ({
+    left: r.left - bounds.left,
+    top: r.top - bounds.top,
+    right: r.right - bounds.left,
+    bottom: r.bottom - bounds.top,
+  }));
+  return { width, height, boxes };
+}
+
+/** Draws every speck still showing; returns how many there were. */
+function paint(ctx: CanvasRenderingContext2D, specks: Speck[], frame: Frame) {
+  let alive = 0;
+  for (const s of specks) {
+    const alpha = step(s, frame);
+    if (alpha > 0) {
+      alive++;
+      ctx.globalAlpha = alpha;
+      ctx.fillRect(s.x, s.y, s.size, s.size);
+    }
+  }
+  ctx.globalAlpha = 
+

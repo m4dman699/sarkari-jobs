@@ -344,6 +344,44 @@
 }
 .d-faq-item[open] summary::after { content: '−'; background: var(--saffron); color: #fff; }
 .d-faq-item p { padding: 0 18px 15px; color: #33445e; line-height: 1.7; font-size: .94rem; }
+/* FAQ v2 — Flowbite "Separated cards" accordion (mapped utilities):
+   one open at a time, chevron rotates, panel height animates. Legacy
+   generated pages (<details> markup) keep working above and gain the same
+   animated opening via ::details-content. */
+.d-faq { gap: 14px; }
+.d-faq-item { border-radius: 16px; transition: border-color .25s, box-shadow .25s; }
+.d-faq-item:has(.d-faq-btn[aria-expanded="true"]) { border-color: var(--saffron); box-shadow: 0 10px 26px rgba(10, 17, 40, .08); }
+.d-faq-q { margin: 0; }
+.d-faq-btn {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; padding: 16px 18px; background: none; border: 0; font: inherit;
+  font-weight: 700; font-size: .97rem; color: var(--text-dark); text-align: left;
+  cursor: pointer; border-radius: 16px;
+}
+.d-faq-btn[aria-expanded="true"] { border-radius: 16px 16px 0 0; }
+.d-faq-btn:hover { background: #fdf6ec; }
+.d-faq-chev {
+  flex: 0 0 auto; width: 26px; height: 26px; padding: 6px; box-sizing: border-box;
+  border-radius: 50%; background: #eef3fb; color: #28405e;
+  transition: transform .35s cubic-bezier(.22, 1, .36, 1), background .25s, color .25s;
+}
+.d-faq-chev.rotate-180 { transform: rotate(180deg); }
+.d-faq-btn[aria-expanded="true"] .d-faq-chev { background: var(--saffron); color: #fff; }
+.d-faq-panel { overflow: hidden; transition: height .38s cubic-bezier(.22, 1, .36, 1); }
+.d-faq-panel[hidden] { display: none; }
+.d-faq-panel-in { padding: 2px 18px 16px; }
+.d-faq-panel-in p { margin: 0; padding: 0; color: #33445e; line-height: 1.7; font-size: .94rem; }
+@supports (interpolate-size: allow-keywords) {
+  html { interpolate-size: allow-keywords; }
+}
+.d-faq-item::details-content {
+  height: 0; overflow: hidden;
+  transition: height .38s cubic-bezier(.22, 1, .36, 1), content-visibility .38s allow-discrete;
+}
+.d-faq-item[open]::details-content { height: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .d-faq-panel, .d-faq-chev, .d-faq-item::details-content { transition: none; }
+}
 
 /* ---------- Attribution ---------- */
 .d-attrib {
@@ -703,4 +741,96 @@ main.d-main [id] { scroll-margin-top: 88px; }
 @media (prefers-reduced-motion: reduce) {
   .d-fact, .d-rel { transition: none; }
   .d-fact:hover, .d-rel:hover { transform: none; }
+}
+
+/* FAQ v3 — @shadcn FAQ Centered Accordion (faqs-3), exact mapped utilities:
+   centered max-w-2xl header/list, item stagger entrance (spring .3s,
+   blur4px/y8 hidden states, delays from motion tokens: header .04s,
+   list .1s + item .06s), single-open accordion with rotating chevron.
+   Eyebrow/description slots omitted (listing records have no equivalent copy). */
+.d-faq.faqs3 { display: block; }
+.faqs3-header { margin: 0 auto; width: 100%; max-width: 42rem; text-align: center; }
+.faqs3-title { margin: 0; font-weight: 500; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.025em; text-wrap: balance; color: var(--text-dark); }
+@media (min-width: 768px) { .faqs3-title { font-size: 2.25rem; } }
+.faqs3-list { margin: 2.5rem auto 0; width: 100%; max-width: 42rem; }
+.faqs3 .accordion-item { border-bottom: 1px solid var(--d-line); }
+.faqs3 .accordion-header { margin: 0; }
+.accordion-trigger {
+  display: flex; flex: 1; width: 100%; align-items: center; justify-content: space-between;
+  padding: 1rem 0; font-size: .95rem; font-weight: 500; text-align: left;
+  background: none; border: 0; cursor: pointer; color: var(--text-dark); font-family: inherit;
+}
+.accordion-trigger:hover { text-decoration: none; }
+.accordion-trigger svg { width: 1rem; height: 1rem; flex: 0 0 auto; color: #5b6b82; transition: transform .25s ease; }
+.accordion-trigger[data-state="open"] svg { transform: rotate(180deg); }
+.accordion-content { overflow: hidden; font-size: .875rem; line-height: 1.625; color: #5b6b82; transition: height .25s ease-out; }
+.accordion-content p { margin: 0; padding-bottom: 1rem; }
+.faqs3-prep .faqs3-header > *, .faqs3-prep .faqs3-item { opacity: 0; filter: blur(4px); transform: translateY(8px); }
+.faqs3-prep.inview .faqs3-header > *, .faqs3-prep.inview .faqs3-item {
+  opacity: 1; filter: blur(0px); transform: none;
+  transition: opacity .3s cubic-bezier(.22, 1, .36, 1), filter .3s cubic-bezier(.22, 1, .36, 1), transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+.faqs3-prep.inview .faqs3-title { transition-delay: .04s; }
+.faqs3-prep.inview .faqs3-item { transition-delay: calc(.1s + var(--i, 0) * 0.06s); }
+@media (prefers-reduced-motion: reduce) {
+  .faqs3-prep .faqs3-header > *, .faqs3-prep .faqs3-item { opacity: 1; filter: none; transform: none; }
+  .faqs3-prep.inview .faqs3-header > *, .faqs3-prep.inview .faqs3-item { transition: none; }
+  .accordion-content, .accordion-trigger svg { transition: none; }
+}
+
+.d-faq.faqs3 .faqs3-title { text-align: center; }
+
+/* FAQ v4 — Animate UI Accordion content animation (exact registry behaviour):
+   panel animates height + opacity + y(20px) + --mask-stop wipe over .35s
+   easeInOut; mask gradient black var(--mask-stop) to transparent. */
+@property --mask-stop {
+  syntax: '<percentage>';
+  initial-value: 100%;
+  inherits: false;
+}
+.faqs3 .accordion-content {
+  transition: height .35s cubic-bezier(.42, 0, .58, 1), opacity .35s cubic-bezier(.42, 0, .58, 1), transform .35s cubic-bezier(.42, 0, .58, 1), --mask-stop .35s cubic-bezier(.42, 0, .58, 1);
+  -webkit-mask-image: linear-gradient(#000 var(--mask-stop, 100%), transparent var(--mask-stop, 100%));
+  mask-image: linear-gradient(#000 var(--mask-stop, 100%), transparent var(--mask-stop, 100%));
+}
+@media (prefers-reduced-motion: reduce) {
+  .faqs3 .accordion-content { transition: opacity .35s ease; }
+}
+
+/* Source attribution — Kokonut Boarding Pass card (CD-16): ticket with fact
+   rows, dashed tear line, disclaimer stub. Source: kokonut-10-boarding-pass.txt.
+   Side notches and the tear interaction are omitted (static listings);
+   fact rows keep the template's existing d-fact markup. */
+.d-attrib.bp-attrib { border: 0; background: none; padding: 0; box-shadow: none; }
+.bp-card {
+  position: relative; max-width: 44rem; margin: 0 auto; background: #fff;
+  border: 1px solid #e4e9f2; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 18px 40px -18px rgba(10, 17, 40, .16);
+}
+.bp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 22px 0; }
+.bp-title { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--text-dark); }
+.bp-seal {
+  flex: 0 0 auto; width: 2rem; height: 2rem; border-radius: 999px;
+  background: #0a1128; color: #fff; display: flex; align-items: center; justify-content: center;
+}
+.bp-facts { margin: 0; padding: 10px 22px 6px; }
+.bp-facts .d-fact {
+  display: flex; justify-content: space-between; gap: 18px;
+  padding: 10px 0; border: 0; border-bottom: 1px solid #eef2f8; border-radius: 0; background: transparent;
+}
+.bp-facts .d-fact:last-child { border-bottom: 0; }
+.bp-facts dt {
+  margin: 0; flex: 0 0 auto; padding-top: 2px;
+  font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  color: #7787a3; font-weight: 700;
+}
+.bp-facts dd { margin: 0; text-align: right; font-weight: 600; color: var(--text-dark); font-size: .92rem; line-height: 1.5; }
+.bp-tear { display: flex; align-items: center; gap: 10px; padding: 2px 22px 0; }
+.bp-tear-line { flex: 1; border-top: 2px dashed #d5dde9; }
+.bp-tear-dot { width: 10px; height: 10px; border-radius: 999px; background: #c3cede; flex: 0 0 auto; }
+.bp-stub { padding: 14px 22px 20px; }
+.bp-note { margin: 0; font-size: .86rem; line-height: 1.65; color: #5b6b82; }
+@media (max-width: 640px) {
+  .bp-facts .d-fact { flex-direction: column; gap: 2px; }
+  .bp-facts dd { text-align: left; }
 }

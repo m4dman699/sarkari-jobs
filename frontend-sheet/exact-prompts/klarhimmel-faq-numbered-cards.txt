@@ -1,0 +1,98 @@
+Source: Klarhimmel UI - FAQ, numbered cards (registry block)
+Registry: https://ui.klarhimmel.com/r/faq-numbered-cards.json
+Page: https://ui.klarhimmel.com/blocks/faq/numbered-cards
+Obtained: published registry JSON (FAQ research round).
+
+--- src/blocks/faq-numbered-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, t } from '../_shared/schema';
+
+const action = link.extend({ label: t(40).default(''), href: t(300).default('') });
+
+const schema = z.object({
+  eyebrow: t(60),
+  title: t(120),
+  description: t(300),
+  /** Each card is numbered 01, 02 and so on in order. */
+  items: z.array(z.object({ question: t(120), answer: t(300) })).min(2).max(9),
+  /** The action row under the cards. An empty label is not drawn; with all three empty the row and its rule go. */
+  primary: action.optional(),
+  secondary: action.optional(),
+  more: action.optional(),
+  /** A lighter look: the heading at regular weight and tighter cards. */
+  compact: z.boolean().optional(),
+});
+
+export const spec = defineSpec({
+  type: 'faq-numbered-cards',
+  aliases: ['faq/numbered-cards'],
+  sourceRuns: ['rmwj04zuzc66391', 'rmwj0ua7k238ec6'],
+  name: 'FAQ, numbered cards',
+  category: 'faq',
+  role: 'body',
+  description: 'A left-aligned header over a hairline, then every question and answer open in its own numbered, bordered card, three to a row on wide containers and one on a phone, and an action row under a second hairline.',
+  schema,
+  defaults: {
+    eyebrow: 'Section name',
+    title: 'Say what the answers cover',
+    description: 'Say what to do if the answer is not here, and how soon someone replies.',
+    items: [
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+      { question: 'Ask a question a customer would ask', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+      { question: 'Ask a question a customer would ask', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+      { question: 'Ask a question a customer would ask', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do next.' },
+    ],
+    primary: { label: 'Main action', href: '/signup' },
+    secondary: { label: 'Second action', href: '/contact' },
+    more: { label: 'Read more', href: '/help' },
+  },
+});
+
+
+--- src/blocks/faq-numbered-cards/index.tsx ---
+import { Text, withHeadingLevel } from '../../editing';
+import { ActionLink, Container, Section, useEditing } from '../_shared/kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function FaqNumberedCards({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  const editing = useEditing();
+  const actions = [props.primary, props.secondary, props.more].some((a) => a?.label) || editing;
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} light={props.compact} />
+        <ul className="mt-10 grid gap-6 border-t border-kh-line pt-10 @3xl:grid-cols-3">
+          {props.items.map((item, i) => (
+            <li key={i} className={`flex flex-col rounded-kh-lg border border-kh-line bg-kh-surface ${props.compact ? 'p-5' : 'p-6'} shadow-kh-1`}>
+              <span aria-hidden className="inline-flex size-10 items-center justify-center rounded-kh-pill bg-kh-accent-soft font-kh-mono text-kh-caption text-kh-accent-ink">
+                {String(i + 1).padStart(2, '0')}
+              </span>
+              <Text path={['items', i, 'question']} value={item.question} as="h3" className={props.compact ? 'mt-4 text-kh-heading' : 'mt-5 text-kh-heading'} />
+              <Text path={['items', i, 'answer']} value={item.answer} as="p" multiline className={props.compact ? 'mt-2 text-kh-body text-kh-muted' : 'mt-3 text-kh-body text-kh-muted'} />
+            </li>
+          ))}
+        </ul>
+        {actions && (
+          <div className="mt-10 flex flex-col items-start gap-3 border-t border-kh-line pt-10 @md:flex-row @md:items-center">
+            {props.primary && <ActionLink path={['primary']} value={props.primary} />}
+            {props.secondary && <ActionLink path={['secondary']} value={props.secondary} variant="secondary" />}
+            {props.more && <ActionLink path={['more']} value={props.more} variant="ghost" />}
+          </div>
+        )}
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(FaqNumberedCards);
+
+

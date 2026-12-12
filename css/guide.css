@@ -858,3 +858,192 @@
   .g-jump a, .g-list-row, .g-card-cta .g-ic { transition: none; }
   .g-list-row:hover, .g-card:hover .g-card-cta .g-ic { transform: none; }
 }
+
+/* ---------- Hub hero — Klarhimmel "Hero, split" (default variant) ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-hero-split.txt.
+   Grid 1.05fr/1fr, actions under copy, ruled stats strip, 4/3 media right
+   with beam border. Breadcrumb row kept above the grid (site chrome). */
+.g-hero--hub .g-hub-hero-grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 64px);
+}
+.g-hero--hub .g-hero-accent { color: var(--g-accent); }
+.g-hero-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 2rem;
+}
+.g-hero--hub .btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  color: var(--navy);
+  background:
+    linear-gradient(90deg, rgba(255, 153, 51, .65) 0%, rgba(255, 255, 255, .35) 38%, rgba(255, 255, 255, .35) 68%, rgba(19, 136, 8, .30) 100%) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(23, 43, 77, .18) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(23, 43, 77, .18) 100%) border-box;
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .75), 0 10px 24px -14px rgba(18, 35, 66, .35);
+  animation: browseBeamSpin 3.2s linear infinite;
+}
+.g-hero--hub .btn-primary .btn-label { position: relative; z-index: 2; }
+.g-hero--hub .g-hero-action-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .8rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, .32);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .07);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: #eef2fb;
+  font-weight: 700;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: background .25s, transform .25s;
+}
+.g-hero--hub .g-hero-action-secondary:hover { background: rgba(255, 255, 255, .16); transform: translateY(-1px); }
+.g-hub-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+  padding: 1.75rem 0 0;
+  border-top: 1px solid rgba(255, 255, 255, .18);
+}
+.g-hub-stats div { display: flex; flex-direction: column; gap: .35rem; }
+.g-hub-stats dd {
+  order: 0;
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  color: #fff;
+}
+.g-hub-stats dt { order: 1; margin: 0; font-size: .85rem; color: #b9c6e2; }
+.g-hero--hub .g-hub-hero-art {
+  aspect-ratio: 4 / 3;
+  border: 1.5px solid transparent;
+  border-radius: 22px;
+  background:
+    linear-gradient(#15233d, #15233d) padding-box,
+    conic-gradient(from var(--browse-angle), rgba(255, 255, 255, .25) 0 58%, var(--saffron) 74%, #ffffff 84%, rgba(19, 136, 8, .65) 94%, rgba(255, 255, 255, .25) 100%) border-box;
+  animation: browseBeamSpin 5s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .g-hero--hub .btn-primary,
+  .g-hero--hub .g-hub-hero-art { animation: none; }
+}
+
+@media (max-width: 900px) {
+  .g-hero--hub .g-hub-hero-grid { grid-template-columns: 1fr; gap: 26px; }
+  .g-hero--hub .g-hub-hero-art { aspect-ratio: 16 / 10; }
+}
+
+/* ---------- Hub hero — Klarhimmel "Hero, card cover" ----------
+   Exact source: frontend-sheet/exact-prompts/klarhimmel-hero-card-cover.txt.
+   Full-bleed photo band, centred frosted card (max-w 768px, radius 22px),
+   beam primary + glass secondary actions, ruled stats strip inside card. */
+.g-hero--cover {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0;
+  border-bottom: 3px solid var(--g-accent);
+}
+.g-hero--cover::before,
+.g-hero--cover::after { display: none; }
+.g-cover-media { position: absolute; inset: 0; z-index: -1; }
+.g-cover-media img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.g-cover-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 17, 37, .34), rgba(7, 17, 37, .18) 45%, rgba(7, 17, 37, .42));
+}
+.g-cover-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: clamp(26px, 4.5vw, 52px) 0;
+}
+.g-cover-crumbs { align-self: flex-start; color: #dbe6f8; text-shadow: 0 1px 8px rgba(0, 0, 0, .55); }
+.g-cover-crumbs a { color: #fff; }
+.g-cover-card {
+  width: 100%;
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .92);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 30px 70px -28px rgba(0, 0, 0, .5);
+}
+.g-hero--cover .g-kicker { align-self: flex-start; margin: 0; }
+.g-hero--cover h1 {
+  margin: 0;
+  max-width: 22ch;
+  font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+  color: var(--navy);
+}
+.g-hero--cover .g-hero-accent { color: #c2570b; }
+.g-hero--cover .g-lede { margin: 0; max-width: 56ch; color: #41547a; }
+.g-hero--cover .g-hero-actions-row { margin-top: 0; }
+.g-hero--cover .g-hero-action-secondary {
+  border: 1px solid rgba(23, 36, 58, .3);
+  background: rgba(255, 255, 255, .45);
+  color: var(--navy);
+}
+.g-hero--cover .g-hero-action-secondary:hover { background: rgba(255, 255, 255, .75); }
+.g-hero--cover .g-hub-stats {
+  margin-top: .5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5eaf2;
+}
+.g-hero--cover .g-hub-stats dd { color: var(--navy); }
+.g-hero--cover .g-hub-stats dt { color: #67788f; }
+@media (max-width: 640px) {
+  .g-hero--cover .g-hub-stats { gap: 1rem; }
+  .g-hero--cover .g-hub-stats dd { font-size: 1.02rem; }
+  .g-hero--cover .g-hub-stats dt { font-size: .72rem; }
+  .g-hero--cover .g-hero-actions-row .btn { flex: 1 1 100%; }
+}
+
+.g-cover-media video { width: 100%; height: 100%; display: block; object-fit: cover; }
+
+/* Journey ends right of the centred card (not hidden behind it). */
+.g-cover-media video { transform: translateX(17%) scale(1.35); }
+
+/* Journey2 ends at right natively — no framing shift needed. */
+.g-cover-media video { transform: none; }
+
+/* ---------- Sector cards — React Bits "TiltedCard" technique ----------
+   Exact source: frontend-sheet/exact-prompts/reactbits-tiltedcard-js-css.txt.
+   Gentle 3D tilt + glare following the pointer (inline script below). */
+.g-cards { perspective: 900px; }
+.g-card { transform-style: preserve-3d; will-change: transform; }
+.g-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(farthest-corner circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, calc(var(--glare, 0) * .34)) 0%, rgba(255, 255, 255, calc(var(--glare, 0) * .108)) 36%, rgba(255, 255, 255, 0) 60%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}

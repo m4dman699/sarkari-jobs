@@ -1,0 +1,48 @@
+Source: HyperUI - Marketing Cards "Podcast" (published code block body)
+Page: https://hyperui.dev/components/marketing/cards#component-4
+Example file: https://hyperui.dev/examples/marketing/cards/4.html
+Obtained: published example/code source fetched from hyperui.dev (docs page loads this file in its code block).
+
+--- body ---
+<a href="https://hyperui.dev/cdn-cgi/content?id=7HXKrGEdqEeWydUU4Q9LykDNf5kdWiWxqY0hbNlatyQ-1797096897.4509451-1.2.1.1-EARMBXFgDkU9eQD_.jtyELzaASZKDq9ghS6KvzefeobpFW2r1ItbWWPQh0MPKdBO" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <article
+      class="relative rounded-xl bg-white p-5 ring-1 ring-gray-200 transition-shadow hover:shadow-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-indigo-600"
+    >
+      <div class="flex gap-4">
+        <img
+          alt=""
+          src="https://images.unsplash.com/photo-1603871165848-0aa92c869fa1?auto=format&fit=crop&q=80&w=1160"
+          class="size-20 shrink-0 rounded-lg object-cover"
+        />
+        <div class="min-w-0">
+          <p class="text-xs font-medium text-indigo-600">Episode 101</p>
+          <h3 class="mt-1 font-semibold text-gray-900">
+            <a href="#" class="after:absolute after:inset-0 focus-visible:outline-none"
+              >How a ten person team builds for millions</a
+            >
+          </h3>
+        </div>
+      </div>
+      <p class="mt-3 line-clamp-2 text-sm/relaxed text-gray-600">
+        Two founders explain how they stayed under ten people for five years, and why they would do
+        it again.
+      </p>
+      <p class="mt-3 flex items-center gap-1.5 text-sm text-gray-500">
+        <svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-4"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+          /></svg
+        ><span><span class="sr-only">Length: </span>42 min</span>
+      </p>
+    </article>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68e7b990cab2e56',t:'MTc5NzA5Njg5Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68e7b990cab2e56',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

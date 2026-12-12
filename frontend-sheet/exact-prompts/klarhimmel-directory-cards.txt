@@ -1,0 +1,127 @@
+Source: Klarhimmel UI - directory-cards (registry block)
+Registry: https://ui.klarhimmel.com/r/directory-cards.json
+Obtained: published registry JSON fetched from ui.klarhimmel.com/r/directory-cards.json.
+
+--- src/blocks/directory-cards/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, link, media, t, req } from '../_shared/schema';
+
+// KB-178: title 60 -> 100, description 160 -> 300, tag 16 -> 40; real descriptions run 135-215 chars.
+const schema = z.object({
+  eyebrow: t(60),
+  title: t(120),
+  description: t(300),
+  viewAll: link,
+  columns: z.enum(['2', '3', '4']),
+  items: z
+    .array(
+      z.object({
+        title: req(100),
+        description: t(300),
+        meta: t(60),
+        tag: t(40),
+        href: t(300),
+        media,
+        actions: z.array(link).max(2),
+      }),
+    )
+    .min(1)
+    .max(40),
+});
+
+export const spec = defineSpec({
+  type: 'directory-cards',
+  aliases: ['directory/cards'],
+  name: 'Directory, cards',
+  category: 'directory',
+  role: 'body',
+  description: 'A heading and a grid of link cards with thumbnail, title, caption, meta and an optional tag or actions. Catalogue cards, groups with "View all", category and template grids.',
+  schema,
+  defaults: {
+    eyebrow: 'Name the section',
+    title: 'Say what the cards below let the reader choose',
+    description: 'Say in one or two sentences what the cards have in common and how a reader should pick one.',
+    viewAll: { label: 'Link to all', href: '/catalogue/' },
+    columns: '3',
+    items: [
+      { title: 'Name card one', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: '', href: '/catalogue/components/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [] },
+      { title: 'Name card two', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: 'Tag', href: '/catalogue/blocks/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [] },
+      { title: 'Name card three', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: '', href: '/catalogue/app/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [] },
+      { title: 'Name card four', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: 'Tag', href: '/catalogue/agent/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [] },
+      { title: 'Name card five', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: '', href: '/catalogue/templates/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [{ label: 'Main action', href: '/catalogue/templates/preview/' }, { label: 'Second action', href: '/catalogue/templates/download/' }] },
+      { title: 'Name card six', description: 'Say what this card leads to, in a short line', meta: '00 items', tag: '', href: '/catalogue/foundations/', media: { src: '', alt: 'Show what the card leads to, in one clear picture' }, actions: [] },
+    ],
+  },
+});
+
+
+--- src/blocks/directory-cards/index.tsx ---
+import { useId } from 'react';
+import { Media, Text, withHeadingLevel } from '../../editing';
+import { cn } from '../../lib/utils';
+import { safeHref } from '../../ui/button';
+import { ActionLink, Container, Opt, Section, SectionHeader } from '../_shared/kit';
+import { useHeaderEmpty } from '../_shared/b-directory-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+const COLUMNS: Record<Props['columns'], string> = {
+  '2': '@xl:grid-cols-2',
+  '3': '@xl:grid-cols-2 @4xl:grid-cols-3',
+  '4': '@xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4',
+};
+
+function DirectoryCards({ props }: BlockProps<Props>) {
+  const id = useId();
+  const noHeader = useHeaderEmpty(props.eyebrow, props.title, props.description);
+  // Cards sit one level under the section title; without a title they are the page's h2s (no jump from h1 to h3).
+  const Card = noHeader ? 'h2' : 'h3';
+  return (
+    <Section labelledBy={noHeader ? undefined : id} className="py-10 @3xl:py-14">
+      <Container>
+        {!noHeader && (
+          <div className="flex flex-col justify-between gap-6 @3xl:flex-row @3xl:items-end">
+            <SectionHeader id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+            <ActionLink path={['viewAll']} value={props.viewAll} variant="secondary" size="md" className="self-start @3xl:self-auto" />
+          </div>
+        )}
+        <ul className={cn('grid gap-5', !noHeader && 'mt-10', COLUMNS[props.columns])}>
+          {props.items.map((item, i) => (
+            <li key={i} className="min-w-0">
+              <article className="group relative flex h-full flex-col rounded-kh-lg border border-kh-line bg-kh-surface p-3 transition-colors duration-(--kh-dur) hover:border-kh-line-strong">
+                <Media path={['items', i, 'media']} value={item.media} ratio="16 / 10" className="rounded-kh border border-kh-line" priority={i < 3} />
+                <div className="flex flex-1 flex-col px-2 pb-2 pt-4">
+                  <div className="flex items-start justify-between gap-3">
+                    <Card className="text-kh-heading font-semibold">
+                      <a href={safeHref(item.href)} className="rounded-kh-sm after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kh-focus)">
+                        <Text path={['items', i, 'title']} value={item.title} as="span" />
+                      </a>
+                    </Card>
+                    <Opt path={['items', i, 'tag']} value={item.tag} as="span" className="inline-flex shrink-0 items-center rounded-kh-pill bg-kh-accent-soft px-2.5 py-0.5 text-kh-caption font-medium text-kh-accent-ink" placeholder="Tag" />
+                  </div>
+                  <Text path={['items', i, 'description']} value={item.description} as="p" className="mt-1.5 text-kh-small text-kh-muted" />
+                  <Opt path={['items', i, 'meta']} value={item.meta} className="mt-4 text-kh-caption text-kh-muted" placeholder="Meta" />
+                  {item.actions.length > 0 && (
+                    <div className="relative z-10 mt-4 flex flex-wrap gap-2">
+                      {item.actions.map((a, j) => (
+                        <ActionLink key={j} path={['items', i, 'actions', j]} value={a} variant="secondary" size="sm" />
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </article>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(DirectoryCards);
+
+

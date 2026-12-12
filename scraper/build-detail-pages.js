@@ -459,7 +459,7 @@ for (const item of payload.jobs || []) {
   const names = orgNames(item);
   const guide = guideFor(item, kind, names, slug);
   const faq = faqFor(item, kind, names);
-  const faqHtml = faq.map((entry, index) => `<details class="d-faq-item"${index === 0 ? ' open' : ''}><summary>${escapeHTML(entry.q)}</summary><p>${escapeHTML(entry.a)}</p></details>`).join('');
+  const faqHtml = faq.map((entry, index) => `<div class="faqs3-item" style="--i:${index}"><div class="accordion-item"><h3 class="accordion-header"><button type="button" class="accordion-trigger" data-accordion-target="#faq-panel-${index}" data-state="${index === 0 ? 'open' : 'closed'}" aria-expanded="${index === 0}" aria-controls="faq-panel-${index}" id="faq-btn-${index}"><span>${escapeHTML(entry.q)}</span><svg class="accordion-chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/></svg></button></h3><div id="faq-panel-${index}" class="accordion-content" role="region" aria-labelledby="faq-btn-${index}"${index === 0 ? '' : ' hidden'}><p>${escapeHTML(entry.a)}</p></div></div></div>`).join('');
   const faqLd = faq.length >= 2
     ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(entry => ({ '@type': 'Question', name: entry.q, acceptedAnswer: { '@type': 'Answer', text: entry.a } })) }).replace(/</g, '\\u003c')}</script>`
     : '';
@@ -578,6 +578,8 @@ for (const item of payload.jobs || []) {
   // Type-specific illustrated checklists. These are action guides, not decoration:
   // admit-card pages get an exam-day checklist and result pages get a merit-list
   // reading guide. Both are paired with real HTML labels and a source caveat.
+  const stackIcons = { admit: ["<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9V3h12v6\"/><path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><circle cx=\"8\" cy=\"11\" r=\"2\"/><path d=\"M5.5 17c.7-1.4 1.5-2 2.5-2s1.8.6 2.5 2\"/><path d=\"M13 10h6M13 14h6\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.5 2\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/><path d=\"m9 15 2 2 4-4\"/></svg>"], merit: ["<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/><path d=\"M9 13h6M9 17h6\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-4.3-4.3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 5 2 2 4-4\"/><path d=\"M11 5h10\"/><path d=\"m3 12 2 2 4-4\"/><path d=\"M11 12h10\"/><path d=\"m3 19 2 2 4-4\"/><path d=\"M11 19h10\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8\"/><path d=\"M10.3 21a1.9 1.9 0 0 0 3.4 0\"/></svg>"] };
+  const stackHtml = (texts, icons) => { const n = texts.length, parts = ['<div class="scroll-stack" data-scroll-stack><div class="scroll-stack__inner">']; texts.forEach((t, i) => { if (i > 0) { const gap = 100 - (n - i) * 24; parts.push(`<div aria-hidden="true" style="height:${Math.max(0, gap)}px;margin-top:${Math.min(0, gap)}px"></div>`); } parts.push(`<div data-stack-slot="" class="scroll-stack__slot" style="top:calc(15% + ${i * 24}px);margin-bottom:${(n - 1 - i) * 24}px;z-index:${i + 1}"><article class="scroll-stack-card" style="height:9.5rem"><span class="ssi-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><p class="ssi-text">${t}</p><span class="ssi-art" aria-hidden="true">${icons[i]}</span><span class="scroll-stack-card__shade" aria-hidden="true"></span></article></div>`); }); parts.push('<div class="scroll-stack__end" aria-hidden="true" style="height:200px"></div></div></div>'); return parts.join(''); };
   const typeDiagram = type === 'admit'
     ? `<section class="diagram-band steps-band" aria-labelledby="type-diagram-heading">
   <div class="container">
@@ -586,30 +588,18 @@ for (const item of payload.jobs || []) {
       <h2 id="type-diagram-heading" class="diagram-heading">Exam-day checklist</h2>
       <p class="diagram-caption"><b>Check your own admit card for the exact documents, reporting time and centre.</b> This is a general reminder, not a substitute for the recruiting authority's instructions.</p>
     </div>
-    <ol class="steps-track">
-      <li class="step"><p>Download the hall ticket from the official portal</p></li>
-      <li class="step"><p>Keep a printed copy and a phone copy</p></li>
-      <li class="step"><p>Carry the photo ID named in the notice</p></li>
-      <li class="step"><p>Reach the exam centre before the reporting time</p></li>
-      <li class="step"><p>Follow only the instructions on your admit card</p></li>
-    </ol>
+    ${stackHtml(["Download the hall ticket from the official portal", "Keep a printed copy and a phone copy", "Carry the photo ID named in the notice", "Reach the exam centre before the reporting time", "Follow only the instructions on your admit card"], stackIcons.admit)}
   </div>
 </section>`
     : type === 'result'
-      ? `<section class="diagram-band steps-band" aria-labelledby="type-diagram-heading">
+      ? `<section class="diagram-band steps-band merit-stack" aria-labelledby="type-diagram-heading">
   <div class="container">
     <div class="diagram-copy">
       <p class="diagram-eyebrow">Reading the list</p>
       <h2 id="type-diagram-heading" class="diagram-heading">How to read a result or merit list</h2>
       <p class="diagram-caption">A merit list is not an appointment letter. <b>Only the official result PDF and later verification notice confirm your status</b> — this page never invents a rank or date.</p>
     </div>
-    <ol class="steps-track">
-      <li class="step"><p>Open the result PDF on the authority's own portal</p></li>
-      <li class="step"><p>Find your roll or registration number</p></li>
-      <li class="step"><p>Check the rank, category and qualifying status</p></li>
-      <li class="step"><p>Download the scorecard if one is issued</p></li>
-      <li class="step"><p>Watch for the document-verification notice</p></li>
-    </ol>
+    ${stackHtml(["Open the result PDF on the authority's own portal", "Find your roll or registration number", "Check the rank, category and qualifying status", "Download the scorecard if one is issued", "Watch for the document-verification notice"], stackIcons.merit)}
   </div>
 </section>`
       : '';
@@ -618,7 +608,7 @@ for (const item of payload.jobs || []) {
 <title>${title} | SarkariJobs+</title><meta name="description" content="${escapeHTML(descriptionFor(item, kind))}">
 <meta name="theme-color" content="#0a1128">
 <meta property="og:title" content="${title} | SarkariJobs+"><meta property="og:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta property="og:url" content="${canonical}"><meta property="og:type" content="article"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="${ogImage}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title} | SarkariJobs+"><meta name="twitter:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta name="twitter:image" content="${ogImage}">
-<link rel="canonical" href="${canonical}">${keepOutOfIndex ? '<meta name="robots" content="noindex, follow">' : ''}${faqLd}${breadcrumbLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="../../css/style.css?v=20261212-layout5"><link rel="stylesheet" href="../../css/detail.css?v=20261212-detail1">
+<link rel="canonical" href="${canonical}">${keepOutOfIndex ? '<meta name="robots" content="noindex, follow">' : ''}${faqLd}${breadcrumbLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="../../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../../css/detail.css?v=20261213-attrib1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -657,14 +647,19 @@ ${milestoneSection}
 <p class="d-glead">${escapeHTML(guide.lead)}</p>
 <div class="d-caution">${icon('alert', 'd-ic d-caution-ic')}<p>${escapeHTML(guide.caution)}</p></div>
 </section>
-<section class="d-faq">
-<h2>Frequently asked questions</h2>
+<section class="d-faq faqs3" aria-labelledby="faq-heading">
+<div class="faqs3-header"><h2 id="faq-heading" class="faqs3-title">Frequently asked questions</h2></div>
+<div class="faqs3-list" data-faqs3>
 ${faqHtml}
+</div>
 </section>
-<section class="d-attrib">
-<h2>Source attribution</h2>
-<dl class="d-facts">${attrFacts}</dl>
-<p class="d-attrib-note">This page uses original SarkariJobs+ wording and layout to summarize public listing facts. Confirm dates, eligibility, vacancies, fees, and instructions in the recruiting authority’s latest notice. Details not stated in the source are left unfilled.</p>
+<section class="d-attrib bp-attrib" aria-labelledby="attrib-heading">
+<div class="bp-card">
+<div class="bp-head"><h2 id="attrib-heading" class="bp-title">Source attribution</h2><span class="bp-seal" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span></div>
+<dl class="bp-facts">${attrFacts}</dl>
+<div class="bp-tear" aria-hidden="true"><span class="bp-tear-line"></span><span class="bp-tear-dot"></span><span class="bp-tear-line"></span></div>
+<div class="bp-stub"><p class="bp-note">This page uses original SarkariJobs+ wording and layout to summarize public listing facts. Confirm dates, eligibility, vacancies, fees, and instructions in the recruiting authority’s latest notice. Details not stated in the source are left unfilled.</p></div>
+</div>
 </section>
 ${guideLinks}
 ${relatedHtml}
@@ -698,6 +693,7 @@ ${relatedHtml}
 <p class="disclaimer-text">SarkariJobs+ is an independent information site and is not a recruiting authority. Original SarkariJobs+ summaries and page layout © 2026 SarkariJobs+. Source facts remain attributed and are not represented as exclusive or licensed from the source site.</p>
 <div class="foot-strip"></div>
 </footer>
+<script src="../../js/faq-accordion.js?v=20261213-faq4" defer></script>
 </body></html>`;
   fs.writeFileSync(path.join(directory, 'index.html'), html);
   // Change-aware lastmod: an identical rebuild keeps the page's previous date;
@@ -835,7 +831,7 @@ const stubPage = ({ kind, target }) => {
 <link rel="canonical" href="${canonicalUrl}">
 <meta http-equiv="refresh" content="0;url=${canonicalUrl}">
 <meta name="theme-color" content="#0a1128">
-<link rel="stylesheet" href="../../css/detail.css?v=20261212-detail1">
+<link rel="stylesheet" href="../../css/detail.css?v=20261213-attrib1">
 </head><body>
 ${iconSprite()}
 <div class="tricolor-strip"></div>
@@ -892,7 +888,7 @@ const indexHtml = `<!doctype html>
 <title>All government job listings, admit cards and results | SarkariJobs+</title><meta name="description" content="Complete index of every live government job notification, admit card and result tracked by SarkariJobs+ — ${entries.length} listings, each with key dates and the official source link.">
 <meta name="theme-color" content="#0a1128">
 <meta property="og:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta property="og:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta property="og:url" content="${indexCanonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta name="twitter:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta name="twitter:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp">
-<link rel="canonical" href="${indexCanonical}">${indexLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="js/analytics-config.js?v=20261022"></script><script src="js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="css/style.css?v=20261212-layout5"><link rel="stylesheet" href="css/detail.css?v=20261212-detail1">
+<link rel="canonical" href="${indexCanonical}">${indexLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="js/analytics-config.js?v=20261022"></script><script src="js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="css/style.css?v=20261212-layout85"><link rel="stylesheet" href="css/detail.css?v=20261213-attrib1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>

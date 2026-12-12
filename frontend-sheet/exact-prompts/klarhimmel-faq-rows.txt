@@ -1,0 +1,75 @@
+Source: Klarhimmel UI - FAQ, faq-rows (registry block)
+Registry: https://ui.klarhimmel.com/r/faq-rows.json
+Obtained: published registry JSON (FAQ research round).
+
+--- src/blocks/faq-rows/spec.ts ---
+import { z } from 'zod';
+import { defineSpec, req, t } from '../_shared/schema';
+
+const schema = z.object({
+  eyebrow: t(60),
+  title: req(120),
+  description: t(300),
+  items: z.array(z.object({ question: req(120), answer: t(500) })).min(2).max(8),
+});
+
+export const spec = defineSpec({
+  type: 'faq-rows',
+  aliases: ['faq/rows'],
+  name: 'FAQ, question and answer rows',
+  category: 'faq',
+  role: 'body',
+  description: 'Every answer open, set as a table of rows: the question is a heading on the left, the answer beside it on the right, hairlines between. Nothing to click, so it prints and scans well; stacks on narrow containers.',
+  schema,
+  defaults: {
+    eyebrow: 'Section name',
+    title: 'Say what the answers cover',
+    description: 'Say what you promise and what you ask.',
+    items: [
+      { question: 'Ask a common question', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do or where to go next.' },
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do or where to go next.' },
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do or where to go next.' },
+      { question: 'Ask a question customers have', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do or where to go next.' },
+      { question: 'Ask a common question', answer: 'Answer in one or two plain sentences, with the key fact first, then what to do or where to go next.' },
+    ],
+  },
+});
+
+
+--- src/blocks/faq-rows/index.tsx ---
+import { Text, withHeadingLevel } from '../../editing';
+import { Container, Opt, Section } from '../_shared/kit';
+import { Heading, useHeadingId } from '../_shared/c-proof-kit';
+import { spec } from './spec';
+import type { BlockProps } from '../types';
+import type { z } from 'zod';
+
+export { spec };
+type Props = z.infer<typeof spec.schema>;
+
+function FaqRows({ props }: BlockProps<Props>) {
+  const id = useHeadingId(props.title);
+  return (
+    <Section labelledBy={id}>
+      <Container>
+        <Heading id={id} eyebrow={props.eyebrow} title={props.title} description={props.description} />
+        <dl className="mt-12 divide-y divide-kh-line border-y border-kh-line">
+          {props.items.map((item, i) => (
+            <div key={i} className="grid gap-3 py-7 @3xl:grid-cols-[1fr_2fr] @3xl:gap-12">
+              <dt>
+                <Text path={['items', i, 'question']} value={item.question} as="h3" className="text-kh-heading font-semibold" />
+              </dt>
+              <dd>
+                <Opt path={['items', i, 'answer']} value={item.answer} multiline className="max-w-kh-lead text-kh-body text-kh-muted" placeholder="Answer" />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Container>
+    </Section>
+  );
+}
+
+export default withHeadingLevel(FaqRows);
+
+
