@@ -30427,34 +30427,97 @@
     }
   },
   "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153": {
-    "attemptedAt": "2026-11-16T09:48:01.298Z",
+    "attemptedAt": "2026-12-13T16:01:33.652Z",
     "parser": "v2",
     "details": {
       "organization": "Export-Import Bank of India (India Exim Bank)",
-      "publishedDate": "2026-11-13",
-      "openDate": null,
-      "lastDate": "2026-12-11",
+      "publishedDate": "2026-12-12",
+      "openDate": "2026-11-27",
+      "lastDate": "2026-12-20",
       "examDate": null,
       "resultDate": null,
       "admitCardDate": null,
       "interviewDate": null,
-      "vacancies": "",
-      "ageLimit": "As per detailed Exim Bank Recruitment 2026 Notification: MT 21 to 28 Years, Manager 24 to 30 Years (as on 01-11-2026)",
-      "eligibility": "Graduation / MBA / PGDBA / PGDBM / MMS / CA / Relevant Professional Qualification (subject to official post-wise eligibility)",
+      "vacancies": "120",
+      "ageLimit": "Management Trainee: 21 to 28 Years; Manager: 24 to 30 Years",
+      "eligibility": "Graduation, MBA, PGDBA, PGDBM, MMS, CA, CMA or prescribed relevant qualification, depending on the post",
       "applicationFee": "",
       "milestones": [
         {
-          "label": "Start Date for Apply Online",
+          "label": "Application Start Date",
           "date": "2026-11-27",
           "dateText": "27-11-2026"
         },
         {
-          "label": "Last Date for Apply Online",
+          "label": "Last Date to Apply Online",
+          "date": "2026-12-20",
+          "dateText": "20-12-2026 (Extended)"
+        },
+        {
+          "label": "Previous Application Last Date",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Revised Application Last Date",
+          "date": "2026-12-20",
+          "dateText": "20 December 2026"
+        },
+        {
+          "label": "Extension Notice Date",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Short Notification Published Date",
+          "date": "2026-11-11",
+          "dateText": "11-11-2026"
+        },
+        {
+          "label": "Starting Date for Apply Online",
+          "date": "2026-11-27",
+          "dateText": "27-11-2026"
+        },
+        {
+          "label": "Original Last Date for Apply Online",
           "date": "2026-12-11",
           "dateText": "11-12-2026"
+        },
+        {
+          "label": "Last Date Extension Notice Released",
+          "date": "2026-12-11",
+          "dateText": "11-12-2026"
+        },
+        {
+          "label": "Extended Last Date for Apply Online",
+          "date": "2026-12-20",
+          "dateText": "20-12-2026"
         }
       ],
-      "officialLinks": []
+      "officialLink": "https://ibpsreg.ibps.in/iebmtmnov26/",
+      "notificationLink": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+          "label": "Apply Online (Last Date: 20 December 2026)"
+        },
+        {
+          "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
+          "label": "Last Date Extension Notice - Addendum (3)"
+        },
+        {
+          "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
+          "label": "Detailed Notification PDF"
+        },
+        {
+          "url": "https://www.eximbankindia.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.eximbankindia.in/sites/default/files/2026-11/Addendum%20-%20Final_0.pdf",
+          "label": "Previous Addendum"
+        }
+      ]
     }
   },
   "https://www.freejobalert.com/articles/rrb-nursing-superintendent-admit-card-2026-3080151": {
@@ -35717,7 +35780,7 @@
     }
   },
   "https://www.freejobalert.com/articles/crpf-recruitment-2026-specialist-medical-officer-and-surgeon-3081799": {
-    "attemptedAt": "2026-12-12T16:56:55.352Z",
+    "attemptedAt": "2026-12-13T16:01:33.364Z",
     "parser": "v2",
     "details": {
       "organization": "Central Reserve Police Force (CRPF), Across India",
@@ -71536,7 +71599,7 @@
     }
   },
   "https://www.freejobalert.com/articles/csir-niist-recruitment-2026-administrative-assistant-3085463": {
-    "attemptedAt": "2026-12-12T16:56:56.522Z",
+    "attemptedAt": "2026-12-13T16:01:33.579Z",
     "parser": "v2",
     "details": {
       "organization": "CSIR-National Institute for Interdisciplinary Science and Technology (CSIR-NIIST)",
@@ -74579,7 +74642,7 @@
     }
   },
   "https://www.freejobalert.com/articles/csir-nml-recruitment-2027-driver-cum-mechanic-fitter-plumber-3085531": {
-    "attemptedAt": "2026-12-12T16:56:55.802Z",
+    "attemptedAt": "2026-12-13T16:01:34.857Z",
     "parser": "v2",
     "details": {
       "organization": "CSIR-National Metallurgical Laboratory (CSIR-NML), Jamshedpur",
@@ -88741,7 +88804,7 @@
     }
   },
   "https://www.freejobalert.com/articles/jipmer-project-nurse-ii-medical-oncology-recruitment-2026-3086868": {
-    "attemptedAt": "2026-12-12T16:56:55.874Z",
+    "attemptedAt": "2026-12-13T16:01:34.831Z",
     "parser": "v2",
     "details": {
       "organization": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry",
@@ -105395,7 +105458,7 @@
     }
   },
   "https://www.freejobalert.com/articles/barc-oces-dgfs-recruitment-2027-3088340": {
-    "attemptedAt": "2026-12-12T16:56:55.673Z",
+    "attemptedAt": "2026-12-13T16:01:34.343Z",
     "parser": "v2",
     "details": {
       "organization": "BARC OCES DGFS",
@@ -120092,7 +120155,7 @@
     }
   },
   "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-23-field-operation-engineer-project-engineer-and-more-posts-3084034": {
-    "attemptedAt": "2026-12-12T16:56:55.722Z",
+    "attemptedAt": "2026-12-13T16:01:34.307Z",
     "parser": "v2",
     "details": {
       "organization": "Bharat Electronics Limited (BEL), Homeland Security and Smart City Business SBU, Bengaluru Complex",
@@ -120144,7 +120207,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nihe-recruitment-2026-ldc-tech-group-iv-technical-assistant-3089545": {
-    "attemptedAt": "2026-12-12T16:56:55.443Z",
+    "attemptedAt": "2026-12-13T16:01:33.760Z",
     "parser": "v2",
     "details": {
       "organization": "G.B. Pant National Institute of Himalayan Environment (NIHE), Kosi-Katarmal, Almora, Uttarakhand",
@@ -124923,7 +124986,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ansi-deputy-director-physical-anthropology-division-recruitment-2026-3089942": {
-    "attemptedAt": "2026-12-12T16:56:55.492Z",
+    "attemptedAt": "2026-12-13T16:01:33.887Z",
     "parser": "v2",
     "details": {
       "organization": "Anthropological Survey of India, Ministry of Culture, Government of India",
@@ -125598,7 +125661,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nmdc-recruitment-2026-trade-apprentice-graduate-apprentice-3084483": {
-    "attemptedAt": "2026-12-12T16:56:56.229Z",
+    "attemptedAt": "2026-12-13T16:01:35.089Z",
     "parser": "v2",
     "details": {
       "organization": "NMDC Kirandul Apprentice",
@@ -126724,7 +126787,7 @@
     }
   },
   "https://www.freejobalert.com/articles/kmclu-recruitment-2026-assistant-professor-temporary-3089934": {
-    "attemptedAt": "2026-12-12T16:56:55.694Z",
+    "attemptedAt": "2026-12-13T16:01:34.368Z",
     "parser": "v2",
     "details": {
       "organization": "Khwaja Moinuddin Chishti Language University, Lucknow (KMCLU), Uttar Pradesh",
@@ -129582,7 +129645,7 @@
     "details": {}
   },
   "https://www.freejobalert.com/articles/gail-medical-consultants-recruitment-2026-officer-consultant-3090049": {
-    "attemptedAt": "2026-12-12T16:56:55.466Z",
+    "attemptedAt": "2026-12-13T16:01:33.453Z",
     "parser": "v2",
     "details": {
       "organization": "GAIL",
@@ -129619,7 +129682,7 @@
     }
   },
   "https://www.freejobalert.com/articles/jpch-senior-resident-recruitment-2026-3090023": {
-    "attemptedAt": "2026-12-12T16:56:55.509Z",
+    "attemptedAt": "2026-12-13T16:01:33.930Z",
     "parser": "v2",
     "details": {
       "organization": "JPCH",
@@ -129651,7 +129714,7 @@
     }
   },
   "https://www.freejobalert.com/articles/murshidabad-university-recruitment-2026-guest-teacher-3082609": {
-    "attemptedAt": "2026-12-12T16:56:55.526Z",
+    "attemptedAt": "2026-12-13T16:01:33.557Z",
     "parser": "v2",
     "details": {
       "organization": "Murshidabad University",
@@ -129688,7 +129751,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-professor-associate-professor-3090007": {
-    "attemptedAt": "2026-12-12T16:56:55.550Z",
+    "attemptedAt": "2026-12-13T16:01:35.642Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences, Nagpur",
@@ -129725,7 +129788,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iit-mandi-senior-research-fellow-recruitment-2026-3090077": {
-    "attemptedAt": "2026-12-12T16:56:55.750Z",
+    "attemptedAt": "2026-12-13T16:01:34.276Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Technology Mandi",
@@ -129776,7 +129839,7 @@
     }
   },
   "https://www.freejobalert.com/articles/si-met-professor-recruitment-2026-3090039": {
-    "attemptedAt": "2026-12-12T16:56:55.779Z",
+    "attemptedAt": "2026-12-13T16:01:34.569Z",
     "parser": "v2",
     "details": {
       "organization": "State Institute of Medical Education and Technology (SI-MET), a Government of Kerala Undertaking",
@@ -129813,7 +129876,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-new-delhi-project-technical-support-iii-pts-iii-recruitment-2026-3090028": {
-    "attemptedAt": "2026-12-12T16:56:55.820Z",
+    "attemptedAt": "2026-12-13T16:01:34.629Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences, New Delhi",
@@ -129860,7 +129923,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-new-delhi-recruitment-2026-project-research-scientist-3090034": {
-    "attemptedAt": "2026-12-12T16:56:55.837Z",
+    "attemptedAt": "2026-12-13T16:01:35.574Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences, New Delhi (AIIMS New Delhi)",
@@ -129907,7 +129970,7 @@
     }
   },
   "https://www.freejobalert.com/articles/gu-research-associate-recruitment-2026-3090002": {
-    "attemptedAt": "2026-12-12T16:56:55.910Z",
+    "attemptedAt": "2026-12-13T16:01:34.877Z",
     "parser": "v2",
     "details": {
       "organization": "Gauhati University, Guwahati",
@@ -129949,7 +130012,7 @@
     }
   },
   "https://www.freejobalert.com/articles/rrb-ntpc-graduate-level-mock-test-2026-3090058": {
-    "attemptedAt": "2026-12-12T16:56:55.990Z",
+    "attemptedAt": "2026-12-13T16:01:33.216Z",
     "parser": "v2",
     "details": {
       "organization": "RRB NTPC Graduate Level Mock Test 2026 - Updated CBT 1 Mock Test Link",
@@ -129989,7 +130052,7 @@
     }
   },
   "https://www.freejobalert.com/articles/kbcnmu-ipr-chair-recruitment-2026-3090072": {
-    "attemptedAt": "2026-12-12T16:56:56.128Z",
+    "attemptedAt": "2026-12-13T16:01:33.383Z",
     "parser": "v2",
     "details": {
       "organization": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon (KBCNMU)",
@@ -130036,7 +130099,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ggdsd-college-palwal-recruitment-2026-teaching-staff-3090068": {
-    "attemptedAt": "2026-12-12T16:56:56.149Z",
+    "attemptedAt": "2026-12-13T16:01:33.339Z",
     "parser": "v2",
     "details": {
       "organization": "Goswami Ganesh Dutt Sanatan Dharma College, Palwal (GGDSD College Palwal), Haryana",
@@ -130088,7 +130151,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ilbs-social-worker-recruitment-2026-3090070": {
-    "attemptedAt": "2026-12-12T16:56:56.164Z",
+    "attemptedAt": "2026-12-13T16:01:34.389Z",
     "parser": "v2",
     "details": {
       "organization": "Institute of Liver and Biliary Sciences (ILBS), New Delhi",
@@ -130135,7 +130198,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-deo-mts-research-assistant-3090063": {
-    "attemptedAt": "2026-12-12T16:56:56.178Z",
+    "attemptedAt": "2026-12-13T16:01:33.405Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences, Jodhpur (AIIMS Jodhpur), Rajasthan",
@@ -130182,7 +130245,7 @@
     }
   },
   "https://www.freejobalert.com/articles/maa-manikeshwari-university-recruitment-2026-assistant-professor-3090066": {
-    "attemptedAt": "2026-12-12T16:56:56.192Z",
+    "attemptedAt": "2026-12-13T16:01:33.257Z",
     "parser": "v2",
     "details": {
       "organization": "Maa Manikeshwari University",
@@ -130219,7 +130282,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iiit-pune-recruitment-2026-npdf-senior-research-fellow-srf-3090075": {
-    "attemptedAt": "2026-12-12T16:56:56.213Z",
+    "attemptedAt": "2026-12-13T16:01:34.256Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Information Technology, Pune",
@@ -130261,7 +130324,7 @@
     }
   },
   "https://www.freejobalert.com/articles/bbmku-dean-in-charge-recruitment-2026-3090061": {
-    "attemptedAt": "2026-12-12T16:56:56.242Z",
+    "attemptedAt": "2026-12-13T16:01:34.402Z",
     "parser": "v2",
     "details": {
       "organization": "Binod Bihari Mahto Koyalanchal University, Dhanbad, Jharkhand",
@@ -130303,7 +130366,7 @@
     }
   },
   "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-application-status-2026-3090057": {
-    "attemptedAt": "2026-12-12T16:56:56.257Z",
+    "attemptedAt": "2026-12-13T16:01:33.313Z",
     "parser": "v2",
     "details": {
       "organization": "RRB NTPC Undergraduate Application Status 2026 – Check Accepted or Rejected Status",
@@ -130358,7 +130421,7 @@
     }
   },
   "https://www.freejobalert.com/articles/cdpo-basohli-recruitment-2026-anganwadi-worker-anganwadi-helper-3090056": {
-    "attemptedAt": "2026-12-12T16:56:56.321Z",
+    "attemptedAt": "2026-12-13T16:01:33.288Z",
     "parser": "v2",
     "details": {
       "organization": "Office of the Child Development Project Officer, POSHAN Basohli (ICDS Project Basohli) (CDPO Basohli), Jammu and Kashmir",
@@ -130405,7 +130468,7 @@
     }
   },
   "https://www.freejobalert.com/articles/tmc-hbch-varanasi-recruitment-2026-senior-resident-fellowship-3090054": {
-    "attemptedAt": "2026-12-12T16:56:56.336Z",
+    "attemptedAt": "2026-12-13T16:01:34.431Z",
     "parser": "v2",
     "details": {
       "organization": "Tata Memorial Centre – Homi Bhabha Cancer Hospital and Mahamana Pandit Madan Mohan Malaviya Cancer Centre, Varanasi",
@@ -130461,7 +130524,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iiitdm-jabalpur-project-assistant-me-recruitment-2026-3090048": {
-    "attemptedAt": "2026-12-12T16:56:56.352Z",
+    "attemptedAt": "2026-12-13T16:01:34.478Z",
     "parser": "v2",
     "details": {
       "organization": "PDPM IIITDM Jabalpur",
@@ -130512,7 +130575,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nims-system-administrator-gpu-computing-recruitment-2026-3090052": {
-    "attemptedAt": "2026-12-12T16:56:56.371Z",
+    "attemptedAt": "2026-12-13T16:01:33.508Z",
     "parser": "v2",
     "details": {
       "organization": "Nizam's Institute of Medical Sciences (NIMS), Hyderabad, Telangana",
@@ -130559,7 +130622,7 @@
     }
   },
   "https://www.freejobalert.com/articles/district-court-ernakulam-recruitment-2026-office-attendant-peon-3090053": {
-    "attemptedAt": "2026-12-12T16:56:56.385Z",
+    "attemptedAt": "2026-12-13T16:01:34.455Z",
     "parser": "v2",
     "details": {
       "organization": "District Court, Ernakulam",
@@ -130602,7 +130665,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-kalyani-recruitment-2026-mts-laboratory-technician-3090045": {
-    "attemptedAt": "2026-12-12T16:56:56.399Z",
+    "attemptedAt": "2026-12-13T16:01:34.499Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences (AIIMS), Kalyani",
@@ -130653,7 +130716,7 @@
     }
   },
   "https://www.freejobalert.com/articles/niper-hyderabad-recruitment-2026-apply-online-for-7-assistant-registrar-more-posts-3090044": {
-    "attemptedAt": "2026-12-12T16:56:56.415Z",
+    "attemptedAt": "2026-12-13T16:01:34.527Z",
     "parser": "v2",
     "details": {
       "organization": "National Institute of Pharmaceutical Education and Research (NIPER) Hyderabad",
@@ -130705,7 +130768,7 @@
     }
   },
   "https://www.freejobalert.com/articles/calcutta-high-court-district-judge-entry-level-recruitment-2026-3090046": {
-    "attemptedAt": "2026-12-12T16:56:56.430Z",
+    "attemptedAt": "2026-12-13T16:01:35.556Z",
     "parser": "v2",
     "details": {
       "organization": "High Court at Calcutta (Appellate Side)",
@@ -130752,7 +130815,7 @@
     }
   },
   "https://www.freejobalert.com/articles/cuk-junior-engineer-electrical-recruitment-2026-3090043": {
-    "attemptedAt": "2026-12-12T16:56:56.475Z",
+    "attemptedAt": "2026-12-13T16:01:34.547Z",
     "parser": "v2",
     "details": {
       "organization": "Central University of Kerala",
@@ -130804,7 +130867,7 @@
     }
   },
   "https://www.freejobalert.com/articles/tmc-application-support-engineer-recruitment-2026-3090042": {
-    "attemptedAt": "2026-12-12T16:56:56.490Z",
+    "attemptedAt": "2026-12-13T16:01:33.527Z",
     "parser": "v2",
     "details": {
       "organization": "Tata Medical Center (TMC), Kolkata",
@@ -130841,7 +130904,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iti-budgam-guest-faculty-welder-trade-recruitment-2026-3090041": {
-    "attemptedAt": "2026-12-12T16:56:56.504Z",
+    "attemptedAt": "2026-12-13T16:01:33.479Z",
     "parser": "v2",
     "details": {
       "organization": "Government Industrial Training Institute (ITI) Budgam, Skill Development Department (ITI Budgam), Jammu and Kashmir",
@@ -130888,7 +130951,7 @@
     }
   },
   "https://www.freejobalert.com/articles/aiims-bhopal-project-research-scientist-ii-recruitment-2026-3090032": {
-    "attemptedAt": "2026-12-12T16:56:56.543Z",
+    "attemptedAt": "2026-12-13T16:01:33.627Z",
     "parser": "v2",
     "details": {
       "organization": "All India Institute of Medical Sciences, Bhopal",
@@ -130925,7 +130988,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ayjnishd-recruitment-2026-apply-offline-for-68-deo-assistant-mts-and-more-posts-3071291": {
-    "attemptedAt": "2026-12-12T16:56:56.573Z",
+    "attemptedAt": "2026-12-13T16:01:33.710Z",
     "parser": "v2",
     "details": {
       "organization": "Ali Yavar Jung National Institute of Speech and Hearing Disabilities (Divyangjan), Mumbai (AYJNISHD / AYJNISHD(D))",
@@ -130966,7 +131029,7 @@
     }
   },
   "https://www.freejobalert.com/articles/sainik-school-tilaiya-tgt-hindi-recruitment-2026-3090038": {
-    "attemptedAt": "2026-12-12T16:56:56.587Z",
+    "attemptedAt": "2026-12-13T16:01:33.604Z",
     "parser": "v2",
     "details": {
       "organization": "Sainik School Tilaiya (under Sainik Schools Society, Ministry of Defence)",
@@ -130998,7 +131061,7 @@
     }
   },
   "https://www.freejobalert.com/articles/hbch-rc-punjab-medical-officer-recruitment-2026-3090036": {
-    "attemptedAt": "2026-12-12T16:56:56.600Z",
+    "attemptedAt": "2026-12-13T16:01:33.669Z",
     "parser": "v2",
     "details": {
       "organization": "Homi Bhabha Cancer Hospital and Research Centre, Punjab (a unit of Tata Memorial Centre)",
@@ -131035,7 +131098,7 @@
     }
   },
   "https://www.freejobalert.com/articles/rnsb-office-assistant-trainee-recruitment-2026-3090030": {
-    "attemptedAt": "2026-12-12T16:56:56.614Z",
+    "attemptedAt": "2026-12-13T16:01:34.590Z",
     "parser": "v2",
     "details": {
       "organization": "RNSB Office Assistant (Trainee)",
@@ -131081,7 +131144,7 @@
     }
   },
   "https://www.freejobalert.com/articles/dgms-young-professional-legal-recruitment-2026-3090029": {
-    "attemptedAt": "2026-12-12T16:56:56.629Z",
+    "attemptedAt": "2026-12-13T16:01:34.610Z",
     "parser": "v2",
     "details": {
       "organization": "Directorate General of Mines Safety, Ministry of Labour & Employment, Govt. of India",
@@ -131128,7 +131191,7 @@
     }
   },
   "https://www.freejobalert.com/articles/icgeb-programme-assistant-recruitment-2026-3089988": {
-    "attemptedAt": "2026-12-12T16:56:56.658Z",
+    "attemptedAt": "2026-12-13T16:01:34.658Z",
     "parser": "v2",
     "details": {
       "organization": "International Centre for Genetic Engineering and Biotechnology (ICGEB)",
@@ -131174,7 +131237,7 @@
     }
   },
   "https://www.freejobalert.com/articles/si-met-associate-professor-nursing-recruitment-2026-3090027": {
-    "attemptedAt": "2026-12-12T16:56:56.676Z",
+    "attemptedAt": "2026-12-13T16:01:34.682Z",
     "parser": "v2",
     "details": {
       "organization": "State Institute of Medical Education and Technology (SI-MET), a Government of Kerala Undertaking",
@@ -131211,7 +131274,7 @@
     }
   },
   "https://www.freejobalert.com/articles/svbp-hospital-senior-resident-recruitment-2026-3090026": {
-    "attemptedAt": "2026-12-12T16:56:56.706Z",
+    "attemptedAt": "2026-12-13T16:01:33.865Z",
     "parser": "v2",
     "details": {
       "organization": "SVBP Hospital Senior Resident",
@@ -131242,7 +131305,7 @@
     }
   },
   "https://www.freejobalert.com/articles/amu-assistant-professor-contractual-economics-recruitment-2026-3090019": {
-    "attemptedAt": "2026-12-12T16:56:56.736Z",
+    "attemptedAt": "2026-12-13T16:01:34.744Z",
     "parser": "v2",
     "details": {
       "organization": "Aligarh Muslim University, Aligarh (Faculty of Law)",
@@ -131298,7 +131361,7 @@
     }
   },
   "https://www.freejobalert.com/articles/vellore-district-case-worker-recruitment-2026-3090025": {
-    "attemptedAt": "2026-12-12T16:56:56.752Z",
+    "attemptedAt": "2026-12-13T16:01:34.702Z",
     "parser": "v2",
     "details": {
       "organization": "District Collector, Vellore District (Child Helpline 1098, Department of Children Welfare and Special Services)",
@@ -131350,7 +131413,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ansi-junior-administrative-officer-recruitment-2026-3090021": {
-    "attemptedAt": "2026-12-12T16:56:56.768Z",
+    "attemptedAt": "2026-12-13T16:01:33.909Z",
     "parser": "v2",
     "details": {
       "organization": "Anthropological Survey of India (AnSI), Kolkata, West Bengal",
@@ -131397,7 +131460,7 @@
     }
   },
   "https://www.freejobalert.com/articles/rml-hospital-assistant-professor-recruitment-2026-3090015": {
-    "attemptedAt": "2026-12-12T16:56:56.785Z",
+    "attemptedAt": "2026-12-13T16:01:34.015Z",
     "parser": "v2",
     "details": {
       "organization": "RML Hospital Assistant Professor",
@@ -131453,7 +131516,7 @@
     }
   },
   "https://www.freejobalert.com/articles/uohyd-guest-faculty-recruitment-2026-3090016": {
-    "attemptedAt": "2026-12-12T16:56:56.800Z",
+    "attemptedAt": "2026-12-13T16:01:34.764Z",
     "parser": "v2",
     "details": {
       "organization": "University of Hyderabad",
@@ -131495,7 +131558,7 @@
     }
   },
   "https://www.freejobalert.com/articles/asmc-bahraich-recruitment-2026-senior-resident-3090017": {
-    "attemptedAt": "2026-12-12T16:56:56.816Z",
+    "attemptedAt": "2026-12-13T16:01:33.978Z",
     "parser": "v2",
     "details": {
       "organization": "ASMC Bahraich",
@@ -131542,7 +131605,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iim-mumbai-facility-administrator-recruitment-2026-3090014": {
-    "attemptedAt": "2026-12-12T16:56:56.832Z",
+    "attemptedAt": "2026-12-13T16:01:34.809Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Management, Mumbai",
@@ -131583,7 +131646,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nielit-delhi-recruitment-2026-system-analyst-programmer-3090010": {
-    "attemptedAt": "2026-12-12T16:56:56.853Z",
+    "attemptedAt": "2026-12-13T16:01:35.598Z",
     "parser": "v2",
     "details": {
       "organization": "NIELIT Delhi",
@@ -131648,7 +131711,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iim-mumbai-post-doctoral-fellow-recruitment-2026-3090012": {
-    "attemptedAt": "2026-12-12T16:56:56.869Z",
+    "attemptedAt": "2026-12-13T16:01:34.788Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Management, Mumbai",
@@ -131689,7 +131752,7 @@
     }
   },
   "https://www.freejobalert.com/articles/isi-recruitment-2026-administrative-services-apprentice-3090008": {
-    "attemptedAt": "2026-12-12T16:56:56.893Z",
+    "attemptedAt": "2026-12-13T16:01:34.061Z",
     "parser": "v2",
     "details": {
       "organization": "ISI Apprentice",
@@ -131740,7 +131803,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iit-bhu-research-position-recruitment-2026-3090009": {
-    "attemptedAt": "2026-12-12T16:56:56.921Z",
+    "attemptedAt": "2026-12-13T16:01:33.954Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Technology (BHU) Varanasi",
@@ -131771,7 +131834,7 @@
     }
   },
   "https://www.freejobalert.com/articles/niper-guwahati-director-recruitment-2026-3090005": {
-    "attemptedAt": "2026-12-12T16:56:56.939Z",
+    "attemptedAt": "2026-12-13T16:01:34.038Z",
     "parser": "v2",
     "details": {
       "organization": "National Institute of Pharmaceutical Education and Research (NIPER), Guwahati",
@@ -131808,7 +131871,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nmedt-recruitment-2026-assistant-accountant-3078703": {
-    "attemptedAt": "2026-12-12T16:56:56.967Z",
+    "attemptedAt": "2026-12-13T16:01:35.619Z",
     "parser": "v2",
     "details": {
       "organization": "National Mineral Exploration and Development Trust (NMEDT), New Delhi, Delhi",
@@ -131859,7 +131922,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ucms-recruitment-2026-senior-resident-senior-demonstrator-3090003": {
-    "attemptedAt": "2026-12-12T16:56:56.985Z",
+    "attemptedAt": "2026-12-13T16:01:34.110Z",
     "parser": "v2",
     "details": {
       "organization": "University College of Medical Sciences (UCMS), University of Delhi",
@@ -131943,7 +132006,7 @@
     }
   },
   "https://www.freejobalert.com/articles/upmrc-project-director-recruitment-2026-3073902": {
-    "attemptedAt": "2026-12-12T16:56:57.000Z",
+    "attemptedAt": "2026-12-13T16:01:34.083Z",
     "parser": "v2",
     "details": {
       "organization": "Uttar Pradesh Metro Rail Corporation Limited (UPMRC)",
@@ -131980,7 +132043,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iim-lucknow-manager-security-recruitment-2026-3081288": {
-    "attemptedAt": "2026-12-12T16:56:57.015Z",
+    "attemptedAt": "2026-12-13T16:01:34.903Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Management Lucknow",
@@ -132032,7 +132095,7 @@
     }
   },
   "https://www.freejobalert.com/articles/gu-recruitment-2026-it-assistant-programme-director-3082303": {
-    "attemptedAt": "2026-12-12T16:56:57.031Z",
+    "attemptedAt": "2026-12-13T16:01:34.180Z",
     "parser": "v2",
     "details": {
       "organization": "Gauhati University (GU), Guwahati, Assam",
@@ -132084,7 +132147,7 @@
     }
   },
   "https://www.freejobalert.com/articles/meghalaya-psc-recruitment-2026-apply-online-for-20-assistant-engineer-assistant-research-officer-and-more-posts-3089239": {
-    "attemptedAt": "2026-12-12T16:56:57.056Z",
+    "attemptedAt": "2026-12-13T16:01:35.675Z",
     "parser": "v2",
     "details": {
       "organization": "Meghalaya PSC",
@@ -132182,7 +132245,7 @@
     }
   },
   "https://www.freejobalert.com/articles/mrvc-additional-general-manager-joint-general-manager-deputy-general-manager-recruitment-2026-apply-offline-3081044": {
-    "attemptedAt": "2026-12-12T16:56:57.073Z",
+    "attemptedAt": "2026-12-13T16:01:34.925Z",
     "parser": "v2",
     "details": {
       "organization": "Mumbai Railway Vikas Corporation Ltd. (A PSU of Govt. of India, Ministry of Railways)",
@@ -132309,7 +132372,7 @@
     }
   },
   "https://www.freejobalert.com/articles/nsi-kanpur-assistant-professor-recruitment-2026-3090000": {
-    "attemptedAt": "2026-12-12T16:56:57.107Z",
+    "attemptedAt": "2026-12-13T16:01:34.153Z",
     "parser": "v2",
     "details": {
       "organization": "National Sugar Institute (NSI), Kanpur",
@@ -132335,7 +132398,7 @@
     }
   },
   "https://www.freejobalert.com/articles/drdo-dis-consultant-admin-recruitment-2026-3089999": {
-    "attemptedAt": "2026-12-12T16:56:57.137Z",
+    "attemptedAt": "2026-12-13T16:01:34.131Z",
     "parser": "v2",
     "details": {
       "organization": "Directorate of Interaction with Services (DIS), HQ DRDO",
@@ -132377,7 +132440,7 @@
     }
   },
   "https://www.freejobalert.com/articles/icgeb-programme-specialist-recruitment-2026-3089990": {
-    "attemptedAt": "2026-12-12T16:56:57.170Z",
+    "attemptedAt": "2026-12-13T16:01:34.209Z",
     "parser": "v2",
     "details": {
       "organization": "International Centre for Genetic Engineering and Biotechnology (ICGEB)",
@@ -132414,7 +132477,7 @@
     }
   },
   "https://www.freejobalert.com/articles/tifr-hyderabad-recruitment-2026-project-clerk-3089996": {
-    "attemptedAt": "2026-12-12T16:56:57.188Z",
+    "attemptedAt": "2026-12-13T16:01:35.060Z",
     "parser": "v2",
     "details": {
       "organization": "Tata Institute of Fundamental Research, Hyderabad (Autonomous Institution of the Department of Atomic Energy, Government of India)",
@@ -132451,7 +132514,7 @@
     }
   },
   "https://www.freejobalert.com/articles/iit-bhilai-project-assistant-recruitment-2026-3089997": {
-    "attemptedAt": "2026-12-12T16:56:57.201Z",
+    "attemptedAt": "2026-12-13T16:01:34.969Z",
     "parser": "v2",
     "details": {
       "organization": "Indian Institute of Technology Bhilai (IIT Bhilai)",
@@ -132488,7 +132551,7 @@
     }
   },
   "https://www.freejobalert.com/articles/chennai-central-prison-i-sanitation-worker-recruitment-2026-3089998": {
-    "attemptedAt": "2026-12-12T16:56:57.216Z",
+    "attemptedAt": "2026-12-13T16:01:34.948Z",
     "parser": "v2",
     "details": {
       "organization": "Chennai Central Prison-I",
@@ -132545,7 +132608,7 @@
     }
   },
   "https://www.freejobalert.com/articles/apmdc-chief-financial-officer-recruitment-2026-apply-online-3084690": {
-    "attemptedAt": "2026-12-12T16:56:57.232Z",
+    "attemptedAt": "2026-12-13T16:01:34.991Z",
     "parser": "v2",
     "details": {
       "organization": "The Andhra Pradesh Mineral Development Corporation Limited (APMDC)",
@@ -132587,7 +132650,7 @@
     }
   },
   "https://www.freejobalert.com/articles/sxcj-student-administrative-work-under-earn-while-you-recruitment-2026-3089992": {
-    "attemptedAt": "2026-12-12T16:56:57.247Z",
+    "attemptedAt": "2026-12-13T16:01:35.035Z",
     "parser": "v2",
     "details": {
       "organization": "St. Xavier's College Jaipur",
@@ -132696,7 +132759,7 @@
     }
   },
   "https://www.freejobalert.com/articles/abvims-dr-rml-hospital-recruitment-2026-deo-mts-3089994": {
-    "attemptedAt": "2026-12-12T16:56:57.277Z",
+    "attemptedAt": "2026-12-13T16:01:34.233Z",
     "parser": "v2",
     "details": {
       "organization": "Atal Bihari Vajpayee Institute of Medical Sciences, Dr. Ram Manohar Lohia Hospital, New Delhi (ABVIMS & Dr RML Hospital)",
@@ -132798,7 +132861,7 @@
     }
   },
   "https://www.freejobalert.com/articles/apsu-recruitment-2026-lecturer-assistant-professor-3089984": {
-    "attemptedAt": "2026-12-12T16:56:57.305Z",
+    "attemptedAt": "2026-12-13T16:01:35.016Z",
     "parser": "v2",
     "details": {
       "organization": "Awadhesh Pratap Singh University, Rewa (M.P.) (APSU), Madhya Pradesh",
@@ -132855,7 +132918,7 @@
     }
   },
   "https://www.freejobalert.com/articles/cgssb-forest-guard-recruitment-2026-3088890": {
-    "attemptedAt": "2026-12-12T16:56:57.336Z",
+    "attemptedAt": "2026-12-13T16:01:34.722Z",
     "parser": "v2",
     "details": {
       "organization": "Chhattisgarh Staff Selection Board (CGSSB), Raipur",
@@ -133045,6 +133108,671 @@
         },
         {
           "url": "https://www.tgprb.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-3090091": {
+    "attemptedAt": "2026-12-13T16:01:33.424Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Office of the District Transport Officer, Karimnagar (Telangana)",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": "2026-12-20",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "B.E. / B.Tech in Civil or Mechanical Engineering",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-20",
+          "dateText": "20/12/2026 (in person: 10:30 AM to 5:00 PM)"
+        },
+        {
+          "label": "Notification date",
+          "date": "2026-12-10",
+          "dateText": "10/12/2026"
+        },
+        {
+          "label": "Last date to apply",
+          "date": "2026-12-20",
+          "dateText": "20/12/2026 (in person: 10:30 AM to 5:00 PM)"
+        }
+      ],
+      "officialLink": "https://karimnagar.telangana.gov.in/",
+      "notificationLink": "https://cdn.s3waas.gov.in/s372b32a1f754ba1c09b3695e0cb6cde7f/uploads/2026/12/17970886178083.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s372b32a1f754ba1c09b3695e0cb6cde7f/uploads/2026/12/17970886178083.pdf",
+          "label": "Official notification PDF"
+        },
+        {
+          "url": "https://karimnagar.telangana.gov.in/",
+          "label": "Official website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/kau-assistant-professor-floriculture-landscaping-recruitment-2026-3090105": {
+    "attemptedAt": "2026-12-13T16:01:35.107Z",
+    "parser": "v2",
+    "details": {
+      "organization": "KAU Assistant Professor (Floriculture & Landscaping)",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-17",
+          "dateText": "17/12/2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-10",
+          "dateText": "10-12-2026"
+        }
+      ],
+      "officialLink": "https://kau.in/",
+      "notificationLink": "https://www.kau.in/sites/default/files/announcements/coavka-3742-2026-e2.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kau.in/sites/default/files/announcements/coavka-3742-2026-e2.pdf",
+          "label": "KAU Assistant Professor Notification PDF"
+        },
+        {
+          "url": "https://kau.in/",
+          "label": "Kerala Agricultural University Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/uhf-recruitment-2026-project-assistant-office-assistant-deo-3090103": {
+    "attemptedAt": "2026-12-13T16:01:35.134Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Dr Y S Parmar University of Horticulture and Forestry (UHF), Solan, Himachal Pradesh",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-13",
+      "vacancies": "",
+      "ageLimit": "18 to 45 years (as on the concerned last date fixed for receipt of applications)",
+      "eligibility": "Class 10+2 for MTS/Attendant; graduation for Project Assistant/Office Assistant/DEO; B.Pharma/BE/B.Tech or Master's/MBA routes for marketing posts; Master's degree in life sciences or allied subjects for technical posts; Ph.D or higher for Project Manager; experience required for every post",
+      "applicationFee": "for this recruitment? General Category: ₹ 500. Reserved Category (with attested copy of proof): ₹ 200. Q5. What is the",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application (till 05:00 PM)",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Document Verification - MTS/Attendant (Sr. No. 07), 11:00 AM onwards",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        },
+        {
+          "label": "Interview - Sr. Nos. 01 to 03, 11:00 AM onwards",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
+        },
+        {
+          "label": "Interview - Sr. Nos. 04 to 06, 11:00 AM onwards",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ],
+      "officialLink": "https://www.uhf.ac.in",
+      "notificationLink": "https://uhf.ac.in/storage/uploads/docs/1797150948.pdf",
+      "officialLinks": [
+        {
+          "url": "https://uhf.ac.in/storage/uploads/docs/1797150948.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.uhf.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/biada-recruitment-2026-general-manager-deputy-general-manager-3090107": {
+    "attemptedAt": "2026-12-13T16:01:35.155Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Bihar Industrial Area Development Authority (BIADA), Patna",
+      "publishedDate": "2026-12-13",
+      "openDate": "2026-12-14",
+      "lastDate": "2027-01-13",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Varies by post: MBA/PGDM, BE/BTech, LLB, CA/Cost Accountant, B.Arch with Master's in Planning, with 14 years (GM) or 10 years (DGM) post-qualification experience",
+      "applicationFee": "is Rs. 1000. Selection is by shortlisting of candidates and written examination / Interview. Post-wise eligibility, dates and the steps to apply are given below. Key Points Last date: 13 January 2027 Vacancies: 14, in 10 roles How to apply: Online Fee: All candidates: Rs. 1000 Pay: Honorarium Rs. 1,43,444 (GM posts), R",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Date of notice (signature)",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Online application last date (5:00 PM)",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ],
+      "officialLink": "https://biada1.bihar.gov.in/Recruitment.aspx",
+      "notificationLink": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+      "officialLinks": [
+        {
+          "url": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://biada1.bihar.gov.in/Recruitment.aspx",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/ssvv-recruitment-2026-guest-lecturer-3090101": {
+    "attemptedAt": "2026-12-13T16:01:35.177Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Sampurnanand Sanskrit Vishwavidyalaya, Varanasi",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        }
+      ],
+      "officialLink": "https://ssvv.ac.in/",
+      "notificationLink": "https://www.ssvv.ac.in/download/advt/Walk%20in%20Interview%20Adertisment%20%2002.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.ssvv.ac.in/download/advt/Walk%20in%20Interview%20Adertisment%20%2002.pdf",
+          "label": "SSVV Advertisement No. 02/2026-27 Notification PDF"
+        },
+        {
+          "url": "https://ssvv.ac.in/",
+          "label": "Sampurnanand Sanskrit Vishwavidyalaya Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/sanskrit-mahavidyalaya-rampur-principal-recruitment-2026-3090097": {
+    "attemptedAt": "2026-12-13T16:01:35.196Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Sanskrit Mahavidyalaya, Rampur, Ghazipur (Sanskrit Mahavidyalaya Rampur), Uttar Pradesh",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Minimum 30 years",
+      "eligibility": "Postgraduate (Acharya) degree in at least second division in a 'Ka' group subject - Sahitya or Vyakaran or Jyotish (traditional degree preferred), plus at least 5 years of postgraduate-level teaching experience",
+      "applicationFee": "is Rs. 1000 (bank draft in favour of the Manager). Eligibility, dates and the steps to apply are given below. Key Points Last date: 2 January 2027 Vacancies: 1 How to apply: Offline, by post or in person as the notification says Fee: All candidates: Rs. 1000 (bank draft in favour of the Manager) Pay: Pay as per Uttar P",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        },
+        {
+          "label": "Last Date (approx: 21 days from publication)",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        }
+      ],
+      "officialLink": "https://ssvv.ac.in/",
+      "notificationLink": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%97%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%AA%E0%A5%81%E0%A4%B0.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%97%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%AA%E0%A5%81%E0%A4%B0.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ssvv.ac.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/shri-sangved-adarsh-sanskrit-mahavidyalaya-recruitment-2026-assistant-3090099": {
+    "attemptedAt": "2026-12-13T16:01:35.215Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Shri Sangved Adarsh Sanskrit Mahavidyalaya, Tameshwarnath-Deoria, District Sant Kabir Nagar",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": "2027-01-02",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "3",
+      "ageLimit": "",
+      "eligibility": "Postgraduate in the relevant subject with at least second division; traditional degree preferred",
+      "applicationFee": "Rs. 1000 bank draft",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-02",
+          "dateText": "Must reach within 21 days from the date of issue of the advertisement – about 2 January 20"
+        }
+      ],
+      "officialLink": "https://ssvv.ac.in",
+      "officialLinks": [
+        {
+          "url": "https://ssvv.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/rims-imphal-recruitment-2026-lab-technician-research-scientist-3090095": {
+    "attemptedAt": "2026-12-13T16:01:35.275Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Regional Institute of Medical Sciences, Imphal, Manipur (RIMS Imphal)",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Research Scientist-II: MD/MS/DNB with 1 year R&D/Teaching experience, or MBBS/M.Sc/M.Sc+Ph.D/BE/B.Tech with experience; Research Scientist-I: MBBS/BDS/B.V.Sc & AH with 2 years, or M.Sc/M.Sc+Ph.D/BE/B.Tech with 3 years experience; Lab Technician: 12th Science with 55% and DMLT, or Bachelor's in Life Sciences with research laboratory experience.",
+      "applicationFee": "for this recruitment? All candidates: Rs. 1,000 (non-refundable). Q5. What is the",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Opening date for Online Applications (10:00 A.M.)",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Last date for Online Applications (4:30 P.M.)",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        }
+      ],
+      "officialLink": "https://www.rims.edu.in",
+      "notificationLink": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://rims.edu.in/rimsman/wp-content/uploads/Advt-MRU-10-12-2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.rims.edu.in",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nit-durgapur-senior-research-fellow-srf-recruitment-2026-3090093": {
+    "attemptedAt": "2026-12-13T16:01:35.381Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Institute of Technology Durgapur (NIT Durgapur), West Bengal",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "Post Graduate Degree in Basic Science OR Graduate / Post Graduate Degree in Professional Course, selected through CSIR-UGC NET (including lectureship) and GATE, or through national level examinations of Central Government departments/agencies (DST, DBT, DAE, DOS, DRDO, MOE, ICAR, ICMR, IIT, IISc, IISER, NISER etc.); minimum 2 years of research experience.",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-03",
+          "dateText": "3 December 2026"
+        },
+        {
+          "label": "Last Date for Submission of Applications",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        }
+      ],
+      "officialLink": "https://www.nitdgp.ac.in",
+      "notificationLink": "https://nitdgp.ac.in/uploads/SRF_Advertisement_on_09_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitdgp.ac.in/uploads/SRF_Advertisement_on_09_12_2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.nitdgp.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/iit-gandhinagar-recruitment-2026-program-associate-3090089": {
+    "attemptedAt": "2026-12-13T16:01:35.421Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian Institute of Technology Gandhinagar",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": "2026-12-23",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "3",
+      "ageLimit": "Varies by post",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
+        }
+      ],
+      "officialLink": "https://www.iitgn.ac.in",
+      "notificationLink": "https://iitgn.ac.in/assets/pdfs/careers/Advertisement-Media-Communication-Office-Nov_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://iitgn.ac.in/assets/pdfs/careers/Advertisement-Media-Communication-Office-Nov_2026.pdf",
+          "label": "IIT Gandhinagar official notification PDF"
+        },
+        {
+          "url": "https://www.iitgn.ac.in",
+          "label": "IIT Gandhinagar official website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/mandi-samiti-sakti-assistant-grade-03-recruitment-2026-3090087": {
+    "attemptedAt": "2026-12-13T16:01:35.445Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Krishi Upaj Mandi Samiti Sakti, District Sakti (Chhattisgarh)",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "18 to 40 years (as on the date of issue of the advertisement)",
+      "eligibility": "Graduate with a one-year computer diploma, OR 10+2 with a Modern Office Management (MOM) diploma from a recognised polytechnic of Chhattisgarh. A typing certificate of 5000 key depressions per hour in Hindi or English is also required.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Last date for receipt of application (by 5:30 PM)",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        }
+      ],
+      "officialLink": "https://www.agriportal.cg.nic.in/samb",
+      "notificationLink": "http://agriportal.cg.nic.in/MANDI/%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BELatestUpcomming%20Events/202612/docHi20261211111820.pdf",
+      "officialLinks": [
+        {
+          "url": "http://agriportal.cg.nic.in/MANDI/%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BELatestUpcomming%20Events/202612/docHi20261211111820.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.agriportal.cg.nic.in/samb",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/mnnit-allahabad-junior-research-assistant-jra-recruitment-2026-3090083": {
+    "attemptedAt": "2026-12-13T16:01:35.463Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Motilal Nehru National Institute of Technology Allahabad (MNNIT Allahabad), Prayagraj, Uttar Pradesh",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 28 years (as on 1 April 2026)",
+      "eligibility": "BE/B.Tech/M.Sc./M.Tech. in Biotechnology/Lifesciences, M. Pharm./ M.V.Sc. or equivalent with First Division; resident of Uttar Pradesh",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Last Date (application by email, by 05:00 PM IST)",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        }
+      ],
+      "officialLink": "https://mnnit.edua2z.in/login",
+      "notificationLink": "https://mnnit.ac.in/images/newstories/2026/Project_Project/Advertisement_12.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mnnit.ac.in/images/newstories/2026/Project_Project/Advertisement_12.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://mnnit.edua2z.in/login",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/iit-mandi-assistant-professor-grade-i-grade-ii-recruitment-2026-3090081": {
+    "attemptedAt": "2026-12-13T16:01:35.491Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian Institute of Technology Mandi",
+      "publishedDate": "2026-12-12",
+      "openDate": null,
+      "lastDate": "2026-12-30",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        }
+      ],
+      "officialLink": "https://fap.iitmandi.ac.in/",
+      "notificationLink": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Assistant%20Professor_SCEE.pdf",
+      "officialLinks": [
+        {
+          "url": "https://fap.iitmandi.ac.in/",
+          "label": "Apply Online – IIT Mandi faculty application portal"
+        },
+        {
+          "url": "http://iitmandi.ac.in/recruitment/Advertisement_2026_Assistant%20Professor_SCEE.pdf",
+          "label": "IIT Mandi Assistant Professor Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/chengalpattu-dhs-recruitment-2026-deo-lab-technician-3090085": {
+    "attemptedAt": "2026-12-13T16:01:35.515Z",
+    "parser": "v2",
+    "details": {
+      "organization": "District Health Society, Chengalpattu",
+      "publishedDate": "2026-12-13",
+      "openDate": null,
+      "lastDate": "2026-12-19",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "113",
+      "ageLimit": "Less than 40 years",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-19",
+          "dateText": "19.12.2026, 05.45 PM"
+        }
+      ],
+      "officialLink": "https://chengalpattu.nic.in",
+      "notificationLink": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
+      "officialLinks": [
+        {
+          "url": "https://chengalpattu.nic.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
+          "label": "Official notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/bau-sabour-young-professional-yp-i-recruitment-2026-3090079": {
+    "attemptedAt": "2026-12-13T16:01:35.535Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Bihar Agricultural University, Sabour (BAU Sabour), Bhagalpur",
+      "publishedDate": "2026-12-12",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2026-12-21",
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "Essential: Graduate degree in agriculture and allied subject. Desirable: Experience in field work will be preferred.",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-19",
+          "dateText": "19 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Last Date to Send Bio-data by Email (5.00 PM)",
+          "date": "2026-12-19",
+          "dateText": "19 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (09.30 AM)",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        }
+      ],
+      "officialLink": "https://bausabour.ac.in/",
+      "notificationLink": "https://bausabour.ac.in/album/File112_12_202608_03_18PIMG1.pdf",
+      "officialLinks": [
+        {
+          "url": "https://bausabour.ac.in/album/File112_12_202608_03_18PIMG1.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://bausabour.ac.in/",
           "label": "Official Website"
         }
       ]

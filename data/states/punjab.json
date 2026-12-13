@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:56:52.786Z",
+  "generatedAt": "2026-12-13T16:01:30.572Z",
   "total": 42,
   "jobs": [
     {
@@ -660,58 +660,6 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-fc9ce210a5c18a85",
-      "type": "job",
-      "title": "PAU Assistant Security Supervisor Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://pau.edu",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/pau-assistant-security-supervisor-recruitment-2026-3085525",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-28",
-      "publishedDate": "2026-11-27",
-      "organization": "Punjab Agricultural University (PAU), Ludhiana",
-      "vacancies": "1",
-      "eligibility": "Middle with Punjabi",
-      "notificationLink": "https://pau.edu/content/banner/7680f.pdf",
-      "officialLinks": [
-        {
-          "url": "https://pau.edu/content/banner/7680f.pdf",
-          "label": "PAU Official Notification PDF"
-        },
-        {
-          "url": "https://pau.edu",
-          "label": "PAU Official Website"
-        }
-      ],
-      "officialLink": "https://pau.edu",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-11",
-          "dateText": "11 December 2026 (late applications will not be considered)"
-        },
-        {
-          "label": "Date of memo",
-          "date": "2026-11-27",
-          "dateText": "27-11-2026"
-        },
-        {
-          "label": "Last date for application to reach the office",
-          "date": "2026-12-11",
-          "dateText": "11-12-2026"
-        },
-        {
-          "label": "Interview",
-          "date": "2026-12-18",
-          "dateText": "18-12-2026, 11:00 AM"
-        }
-      ]
-    },
-    {
       "id": "competitor-freejobalert-79243df5197c67f8",
       "type": "job",
       "title": "Punjab & Sind Bank SO Online Form 2026 (171 Vacancy)",
@@ -950,6 +898,42 @@
           "label": "Interaction cum Interview (offline/online)",
           "date": "2026-12-18",
           "dateText": "18 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-b9574e237cb4275c",
+      "type": "job",
+      "title": "HBCH & RC Punjab Medical Officer Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Punjab",
+      "link": "https://tmc.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/hbch-rc-punjab-medical-officer-recruitment-2026-3090036",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-12",
+      "publishedDate": "2026-12-12",
+      "organization": "Homi Bhabha Cancer Hospital and Research Centre, Punjab (a unit of Tata Memorial Centre)",
+      "vacancies": "1",
+      "notificationLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2785",
+      "officialLinks": [
+        {
+          "url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2785",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://tmc.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://tmc.gov.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-22",
+          "dateText": "22.12.2026"
         }
       ]
     }
