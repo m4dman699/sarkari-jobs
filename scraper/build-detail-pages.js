@@ -912,22 +912,16 @@ ${iconSprite()}
 <div class="d-chiprow"><span class="d-chip">${icon('bell', 'd-ic d-chip-ic')}${entries.length} live listings</span><span class="d-chip">${icon('folder', 'd-ic d-chip-ic')}Jobs, admit cards, results</span><span class="d-chip">${icon('open', 'd-ic d-chip-ic')}Official source on every page</span></div>
 <p class="d-lead" style="margin-top:14px">Plain-HTML index of everything the tracker currently follows. Use it to jump straight to a listing instead of scrolling the filterable hubs. Dates, fees and vacancy counts are summarised from the recruiting authority's own notice — always confirm on the official page before applying.</p>
 </section>
-<section class="diagram-band steps-band" aria-labelledby="journey-heading">
-  <div class="container">
-    <div class="diagram-copy">
-      <p class="diagram-eyebrow">The process</p>
-      <h2 id="journey-heading" class="diagram-heading">How a government job recruitment works</h2>
-      <p class="diagram-caption">Five stages from notice to joining — and the same rule at every stage: <b>the official notice is the source, everything else is a pointer.</b></p>
+<section class="diagram-band steps-band fb-steps-section" aria-labelledby="journey-heading">
+    <div class="container">
+      <div class="diagram-copy">
+        <p class="diagram-eyebrow">The process</p>
+        <h2 id="journey-heading" class="diagram-heading">How a government job recruitment works</h2>
+        <p class="diagram-caption">This is the general process, not a promise for any one post. <b>Every date, fee and eligibility clause comes from the official notice linked on the listing.</b></p>
+      </div>
+      <ol class="fb-stepper"><li class="fb-step"><div class="fb-step-top"><span class="fb-step-dot is-first">01</span><span class="fb-step-bar" aria-hidden="true"></span></div><h3 class="fb-step-title">Official notice with dates, vacancies and eligibility</h3></li><li class="fb-step"><div class="fb-step-top"><span class="fb-step-dot">02</span><span class="fb-step-bar" aria-hidden="true"></span></div><h3 class="fb-step-title">Application form, fee and documents before the last date</h3></li><li class="fb-step"><div class="fb-step-top"><span class="fb-step-dot">03</span><span class="fb-step-bar" aria-hidden="true"></span></div><h3 class="fb-step-title">Written or computer-based selection test</h3></li><li class="fb-step"><div class="fb-step-top"><span class="fb-step-dot">04</span><span class="fb-step-bar" aria-hidden="true"></span></div><h3 class="fb-step-title">Merit list or result published by the authority</h3></li><li class="fb-step"><div class="fb-step-top"><span class="fb-step-dot">05</span><span class="fb-step-bar" aria-hidden="true"></span></div><h3 class="fb-step-title">Document verification, then appointment</h3></li></ol>
     </div>
-    <ol class="steps-track">
-      <li class="step"><p>Official notice with dates, vacancies and eligibility</p></li>
-      <li class="step"><p>Application form, fee and documents before the last date</p></li>
-      <li class="step"><p>Written or computer-based selection test</p></li>
-      <li class="step"><p>Merit list or result published by the authority</p></li>
-      <li class="step"><p>Document verification, then appointment</p></li>
-    </ol>
-  </div>
-</section>
+  </section>
 <section class="d-index-jump" aria-label="Jump to a section">${jumpLinks}</section>
 ${groupBlocks}
 <section class="d-attrib">
@@ -955,7 +949,7 @@ ${groupBlocks}
 <p class="disclaimer-text">SarkariJobs+ is an independent information site and is not a recruiting authority. Original SarkariJobs+ summaries and page layout © 2026 SarkariJobs+.</p>
 <div class="foot-strip"></div>
 </footer>
-</body></html>`;
+<script src="js/main.js?v=20261212-steps5"></script></body></html>`;
 fs.writeFileSync(path.join(ROOT, 'all-jobs.html'), indexHtml);
 
 // ---- Crawlable result / admit-card hubs ----

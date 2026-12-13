@@ -172,19 +172,24 @@ ${level.note ? `<p class="careers-group-note">${escapeHTML(level.note)}</p>` : '
 </div>`).join('');
     `<option value="${index}">${escapeHTML(level.level)}</option>`).join('');
 
-  // Each stage is an accessible disclosure: its title stays visible while
-  // detailed tests and notes open only when a reader asks for them.
+  // Selection stages as Origin UI Timeline (comp-531 composition on the
+  // timeline primitive): numbered indicator + separator rail, title, then
+  // tests/note content. The demo's date slot is omitted (stages carry no
+  // dates); the indicator's children slot holds the step number, as in
+  // Origin's numbered variants. data-completed is driven by guide.js
+  // (activeStep follows scroll, like the primitive's state).
   const stages = (sector.stages || []).map((stage, index) => `
-<li class="g-step">
-<span class="g-step-num" aria-hidden="true">${index + 1}</span>
-<details class="g-stage-detail"${index === 0 ? ' open' : ''}>
-<summary class="g-stage-summary"><h3 class="g-step-name">${escapeHTML(stage.name)}</h3><span class="g-stage-toggle" aria-hidden="true"></span></summary>
-<div class="g-stage-body">
+<div class="ot-item" data-ot-step="${index + 1}"${index === 0 ? ' data-completed' : ''}>
+<div class="ot-header">
+<span class="ot-separator" aria-hidden="true"></span>
+<h3 class="ot-title">${escapeHTML(stage.name)}</h3>
+<span class="ot-indicator" aria-hidden="true">${index + 1}</span>
+</div>
+<div class="ot-content">
 <p class="g-step-tests">${escapeHTML(stage.tests)}</p>
 <p class="g-step-note">${escapeHTML(stage.note)}</p>
 </div>
-</details>
-</li>`).join('');
+</div>`).join('');
 
   // Ladder archetype: ordered list with a spine.
   const ladder = (sector.ladder || []).map((rung, index) => `
@@ -254,8 +259,8 @@ ${icon('shield', 'g-ic g-point-ic')}
 ${jsonLd}
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js" defer></script>
-<script src="../../js/guide.js?v=20261213-faq2" defer></script>
-<link rel="stylesheet" href="../../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../../css/guide.css?v=20261213-faq1">
+<script src="../../js/guide.js?v=20261213-stages1" defer></script>
+<link rel="stylesheet" href="../../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../../css/guide.css?v=20261213-stages1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -322,8 +327,8 @@ ${careersGroups}
 
 <section class="g-block container" id="selection">
 <h2 class="g-h2">${icon('book-open', 'g-ic g-h2-ic')}How selection works, stage by stage</h2>
-<p class="g-sub">Open a stage for what it checks. The exact order and tests can vary by notification.</p>
-<ol class="g-flow">${stages}</ol>
+<p class="g-sub">Every stage in order, from the first test to final verification. The exact order and tests can vary by notification.</p>
+<div class="otimeline" data-otimeline data-orientation="vertical" data-ot-active="1">${stages}</div>
 </section>
 
 <section class="g-block container" id="live">
@@ -470,7 +475,7 @@ function renderHub(sectors, helpers) {
   }).replace(/</g, '\\u003c')}</script>
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../js/analytics-config.js?v=20261022"></script><script src="../js/analytics.js" defer></script>
-<link rel="stylesheet" href="../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../css/guide.css?v=20261213-faq1">
+<link rel="stylesheet" href="../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../css/guide.css?v=20261213-stages1">
 </head>
 <body>
 <div class="tricolor-strip"></div>

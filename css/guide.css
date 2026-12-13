@@ -1190,3 +1190,37 @@
 @media (prefers-reduced-motion: reduce) {
   .careers-chip, .careers-job, .sf-wrap { transition: none; }
 }
+
+/* Selection stages — Origin UI Timeline (comp-531 composition on the timeline
+   primitive): numbered indicator on a separator rail, title, tests/note.
+   Utilities mapped from the primitive (ms-8 item offset, -left-6 rail,
+   not-last pb spacing); indicator enlarged from size-4 to hold the step
+   number in its children slot. data-completed comes from guide.js. */
+.otimeline { display: flex; flex-direction: column; margin-top: 1.75rem; }
+.ot-item { position: relative; display: flex; flex: 1; flex-direction: column; gap: .125rem; margin-left: 2rem; }
+.ot-item:not(:last-child) { padding-bottom: 2rem; }
+@media (min-width: 640px) { .ot-item:not(:last-child) { padding-bottom: 2.5rem; } }
+.ot-separator {
+  position: absolute; left: -1.5rem; top: 0; width: 2px;
+  height: calc(100% - 1.25rem); transform: translate(-50%, 1.0625rem);
+  background: color-mix(in srgb, var(--saffron) 14%, transparent);
+}
+.ot-item:last-child .ot-separator { display: none; }
+.ot-item[data-completed] .ot-separator { background: var(--saffron); }
+.ot-title { margin: -.125rem 0 0; font-size: 1rem; font-weight: 700; color: var(--text-dark); }
+.ot-indicator {
+  position: absolute; left: -1.5rem; top: 0; width: 2.125rem; height: 2.125rem;
+  transform: translateX(-50%); border-radius: 999px;
+  border: 2px solid color-mix(in srgb, var(--saffron) 25%, transparent);
+  background: #fff; color: #8ea0bb; display: grid; place-items: center;
+  font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums;
+  transition: border-color .25s ease, color .25s ease;
+}
+.ot-item[data-completed] .ot-indicator { border-color: var(--saffron-dark); color: var(--saffron-dark); }
+.ot-content { max-width: 44rem; }
+@media (max-width: 639.98px) {
+  .ot-item { margin-left: 1.75rem; }
+  .ot-indicator { width: 1.875rem; height: 1.875rem; font-size: .8rem; }
+  .ot-separator { transform: translate(-50%, .9375rem); }
+}
+@media (prefers-reduced-motion: reduce) { .ot-indicator { transition: none; } }

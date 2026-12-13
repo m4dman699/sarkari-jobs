@@ -247,3 +247,29 @@ document.querySelectorAll('[data-scroll-stack]').forEach(root => {
   update();
 });
 
+// Origin UI Timeline (comp-531 port): activeStep follows scroll. Items at or
+// above the active step carry data-completed, mirroring the primitive's
+// internal state (step <= activeStep).
+document.querySelectorAll('[data-otimeline]').forEach(root => {
+  const items = Array.from(root.querySelectorAll('[data-ot-step]'));
+  if (!items.length) return;
+  let queued = false;
+  const apply = () => {
+    queued = false;
+    const line = window.innerHeight * 0.35;
+    let active = 1;
+    items.forEach((item, i) => {
+      if (item.getBoundingClientRect().top <= line) active = i + 1;
+    });
+    root.dataset.otActive = active;
+    items.forEach((item, i) => {
+      if (i < active) item.setAttribute('data-completed', '');
+      else item.removeAttribute('data-completed');
+    });
+  };
+  const schedule = () => { if (!queued) { queued = true; requestAnimationFrame(apply); } };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  apply();
+});
+
