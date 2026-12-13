@@ -159,16 +159,17 @@ function renderPage(sector, listings, helpers) {
     return `<div class="g-stat"><span class="g-stat-value">${escapeHTML(value)}</span><span class="g-stat-label">${escapeHTML(stat.label)}</span></div>`;
   }).join('');
 
-  // Matrix archetype: qualification columns, post cards inside.
-  const matrix = (sector.levels || []).map((level, index) => `
-<div class="g-col" data-role-level="${index}">
-<div class="g-col-head">${icon('graduation-cap', 'g-ic g-ic--sm')}<h3>${escapeHTML(level.level)}</h3></div>
-<ul class="g-posts">
-${(level.posts || []).map(post => `<li class="g-post"><span class="g-post-name">${escapeHTML(post.name)}</span><span class="g-post-code">${escapeHTML(post.code || '')}</span><span class="g-post-note">${escapeHTML(post.note || '')}</span></li>`).join('\n')}
+  // Qualification columns rebuilt as the Careers Section component
+  // (21st @vamsiy78/components/careers-1): filter chips + live search above
+  // role groups. Post/badge/description/note content is unchanged.
+  const careersGroups = (sector.levels || []).map((level, index) => `
+<div class="careers-group" data-careers-group="${index}">
+<h3 class="careers-group-head"><span>${escapeHTML(level.level)}</span><span class="careers-count" data-careers-count>${(level.posts || []).length}</span></h3>
+<ul class="careers-list">
+${(level.posts || []).map(post => `<li class="careers-job"><span class="careers-job-main"><span class="careers-job-name">${escapeHTML(post.name)}</span><span class="careers-job-meta">${post.code ? `<span class="g-post-code">${escapeHTML(post.code)}</span>` : ''}${post.note ? `<span>${escapeHTML(post.note)}</span>` : ''}</span></span></li>`).join('\n')}
 </ul>
-<p class="g-col-note">${escapeHTML(level.note || '')}</p>
+${level.note ? `<p class="careers-group-note">${escapeHTML(level.note)}</p>` : ''}
 </div>`).join('');
-  const levelOptions = (sector.levels || []).map((level, index) =>
     `<option value="${index}">${escapeHTML(level.level)}</option>`).join('');
 
   // Each stage is an accessible disclosure: its title stays visible while
@@ -200,7 +201,7 @@ ${icon('shield', 'g-ic g-point-ic')}
 
   const faq = (sector.faq || []);
   const faqHtml = faq.map((entry, index) =>
-    `<details class="g-faq-item"${index === 0 ? ' open' : ''}><summary>${escapeHTML(entry.q)}</summary><p>${escapeHTML(entry.a)}</p></details>`).join('');
+    `<div class="faqs3-item" style="--i:${index}"><div class="accordion-item"><h3 class="accordion-header"><button type="button" class="accordion-trigger" data-accordion-target="#faq-panel-${index}" data-state="${index === 0 ? 'open' : 'closed'}" aria-expanded="${index === 0}" aria-controls="faq-panel-${index}" id="faq-btn-${index}"><span>${escapeHTML(entry.q)}</span><svg class="accordion-chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/></svg></button></h3><div id="faq-panel-${index}" class="accordion-content" role="region" aria-labelledby="faq-btn-${index}"${index === 0 ? '' : ' hidden'}><p>${escapeHTML(entry.a)}</p></div></div></div>`).join('');
   // Above the fold, so eager — but fetchpriority="low" keeps the emblem from
   // competing with the LCP element. Intrinsic size stops the hero shifting.
   const heroLogo = sector.logo
@@ -253,8 +254,8 @@ ${icon('shield', 'g-ic g-point-ic')}
 ${jsonLd}
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../../js/analytics-config.js?v=20261022"></script><script src="../../js/analytics.js" defer></script>
-<script src="../../js/guide.js?v=20261122-interactive-guides" defer></script>
-<link rel="stylesheet" href="../../css/style.css?v=20261212-layout5"><link rel="stylesheet" href="../../css/guide.css?v=20261125-final">
+<script src="../../js/guide.js?v=20261213-faq2" defer></script>
+<link rel="stylesheet" href="../../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../../css/guide.css?v=20261213-faq1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -307,14 +308,16 @@ ${(sector.pictograms || []).map(p => `<div class="g-picto"><span class="g-picto-
 <section class="g-block container" id="who-can-apply">
 <h2 class="g-h2">${icon('graduation-cap', 'g-ic g-h2-ic')}Who can apply: qualification → post</h2>
 <p class="g-sub">Filter by qualification or search for a post. Confirm exact age, subject and certificate rules in the linked notice.</p>
-<div class="g-role-tools">
-<label class="g-role-search"><span>Search posts</span><input type="search" data-role-search placeholder="e.g. clerk, engineer, officer" autocomplete="off"></label>
-<label class="g-role-level"><span>Your qualification</span><select data-role-level-filter><option value="all">All qualifications</option>${levelOptions}</select></label>
-<button class="g-role-reset" type="button" data-role-reset>Reset</button>
-<p class="g-role-count" data-role-count aria-live="polite">${(sector.levels || []).reduce((count, level) => count + (level.posts || []).length, 0)} role paths</p>
+<div class="careers-controls">
+<div class="careers-chips" role="group" aria-label="Filter by qualification"><button type="button" class="careers-chip is-active" data-careers-chip="all" aria-pressed="true">All</button>${(sector.levels || []).map((level, index) => `<button type="button" class="careers-chip" data-careers-chip="${index}" aria-pressed="false">${escapeHTML(level.level)}</button>`).join('')}
 </div>
-<p class="g-role-empty" data-role-empty hidden>No matching posts. Try a broader search or choose all qualifications.</p>
-<div class="g-matrix">${matrix}</div>
+<div class="sf-wrap"><span class="sf-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><label class="sr-only" for="careers-search">Search posts</label><input id="careers-search" class="sf-input" type="search" data-careers-search placeholder="e.g. clerk, engineer, officer" autocomplete="off" aria-label="Search posts"><button type="button" class="sf-clear" data-careers-clear aria-label="Clear search" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+</div>
+<p class="careers-status" role="status" data-careers-count-text>Showing ${(sector.levels || []).reduce((count, level) => count + (level.posts || []).length, 0)} role option${(sector.levels || []).reduce((count, level) => count + (level.posts || []).length, 0) === 1 ? '' : 's'} across ${(sector.levels || []).length} qualification level${(sector.levels || []).length === 1 ? '' : 's'}.</p>
+<div class="careers-groups">
+${careersGroups}
+<div class="careers-empty" data-careers-empty hidden><span class="careers-empty-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="m8.5 8.5 5 5M13.5 8.5l-5 5"/></svg></span><p class="careers-empty-title">No posts match</p><p class="careers-empty-text">Try another qualification or a broader search.</p><button type="button" class="careers-reset" data-careers-reset>Reset filters</button></div>
+</div>
 </section>
 
 <section class="g-block container" id="selection">
@@ -388,12 +391,12 @@ ${(sector.prepPlan && sector.prepPlan.length) ? `<div class="g-plan"><h3 class="
 </div>
 </details>
 
-<details class="g-disclosure" id="faq">
-<summary><h3>Frequently asked questions</h3><span class="g-disclosure-mark" aria-hidden="true"></span></summary>
-<div class="g-disclosure-content">
+<section class="d-faq faqs3" aria-labelledby="faq-heading">
+<div class="faqs3-header"><h2 id="faq-heading" class="faqs3-title">Frequently asked questions</h2></div>
+<div class="faqs3-list" data-faqs3>
 ${faqHtml}
 </div>
-</details>
+</section>
 
 <details class="g-disclosure" id="about-guide">
 <summary><h3>About this guide</h3><span class="g-disclosure-mark" aria-hidden="true"></span></summary>
@@ -467,7 +470,7 @@ function renderHub(sectors, helpers) {
   }).replace(/</g, '\\u003c')}</script>
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../js/analytics-config.js?v=20261022"></script><script src="../js/analytics.js" defer></script>
-<link rel="stylesheet" href="../css/style.css?v=20261212-layout5"><link rel="stylesheet" href="../css/guide.css?v=20261125-final">
+<link rel="stylesheet" href="../css/style.css?v=20261212-layout85"><link rel="stylesheet" href="../css/guide.css?v=20261213-faq1">
 </head>
 <body>
 <div class="tricolor-strip"></div>

@@ -693,7 +693,7 @@ ${relatedHtml}
 <p class="disclaimer-text">SarkariJobs+ is an independent information site and is not a recruiting authority. Original SarkariJobs+ summaries and page layout © 2026 SarkariJobs+. Source facts remain attributed and are not represented as exclusive or licensed from the source site.</p>
 <div class="foot-strip"></div>
 </footer>
-<script src="../../js/faq-accordion.js?v=20261213-faq4" defer></script>
+<script src="../../js/faq-accordion.js?v=20261213-faq5" defer></script>
 </body></html>`;
   fs.writeFileSync(path.join(directory, 'index.html'), html);
   // Change-aware lastmod: an identical rebuild keeps the page's previous date;

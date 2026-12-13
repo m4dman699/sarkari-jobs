@@ -125,6 +125,7 @@
       setPanel(btn, !isOpen);
     });
   });
+})();
 // Admit checklist — ScrollStack (React Bits): sticky slots, earlier cards
 // scale down + dim as the next covers them (window-scroll config; the
 // component smooth-scroll/snap options are left off).
@@ -165,6 +166,4 @@ document.querySelectorAll('[data-scroll-stack]').forEach(root => {
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule);
   update();
-});
-
 });

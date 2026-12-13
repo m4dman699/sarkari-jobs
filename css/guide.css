@@ -1047,3 +1047,146 @@
   mix-blend-mode: screen;
   pointer-events: none;
 }
+
+/* Sector FAQ — faqs-3 (+ Animate UI panel animation) styles copied from css/detail.css for sector guides */
+/* FAQ v3 — @shadcn FAQ Centered Accordion (faqs-3), exact mapped utilities:
+   centered max-w-2xl header/list, item stagger entrance (spring .3s,
+   blur4px/y8 hidden states, delays from motion tokens: header .04s,
+   list .1s + item .06s), single-open accordion with rotating chevron.
+   Eyebrow/description slots omitted (listing records have no equivalent copy). */
+.d-faq.faqs3 { display: block; }
+.faqs3-header { margin: 0 auto; width: 100%; max-width: 42rem; text-align: center; }
+.faqs3-title { margin: 0; font-weight: 500; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.025em; text-wrap: balance; color: var(--text-dark); }
+@media (min-width: 768px) { .faqs3-title { font-size: 2.25rem; } }
+.faqs3-list { margin: 2.5rem auto 0; width: 100%; max-width: 42rem; }
+.faqs3 .accordion-item { border-bottom: 1px solid var(--d-line); }
+.faqs3 .accordion-header { margin: 0; }
+.accordion-trigger {
+  display: flex; flex: 1; width: 100%; align-items: center; justify-content: space-between;
+  padding: 1rem 0; font-size: .95rem; font-weight: 500; text-align: left;
+  background: none; border: 0; cursor: pointer; color: var(--text-dark); font-family: inherit;
+}
+.accordion-trigger:hover { text-decoration: none; }
+.accordion-trigger svg { width: 1rem; height: 1rem; flex: 0 0 auto; color: #5b6b82; transition: transform .25s ease; }
+.accordion-trigger[data-state="open"] svg { transform: rotate(180deg); }
+.accordion-content { overflow: hidden; font-size: .875rem; line-height: 1.625; color: #5b6b82; transition: height .25s ease-out; }
+.accordion-content p { margin: 0; padding-bottom: 1rem; }
+.faqs3-prep .faqs3-header > *, .faqs3-prep .faqs3-item { opacity: 0; filter: blur(4px); transform: translateY(8px); }
+.faqs3-prep.inview .faqs3-header > *, .faqs3-prep.inview .faqs3-item {
+  opacity: 1; filter: blur(0px); transform: none;
+  transition: opacity .3s cubic-bezier(.22, 1, .36, 1), filter .3s cubic-bezier(.22, 1, .36, 1), transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+.faqs3-prep.inview .faqs3-title { transition-delay: .04s; }
+.faqs3-prep.inview .faqs3-item { transition-delay: calc(.1s + var(--i, 0) * 0.06s); }
+@media (prefers-reduced-motion: reduce) {
+  .faqs3-prep .faqs3-header > *, .faqs3-prep .faqs3-item { opacity: 1; filter: none; transform: none; }
+  .faqs3-prep.inview .faqs3-header > *, .faqs3-prep.inview .faqs3-item { transition: none; }
+  .accordion-content, .accordion-trigger svg { transition: none; }
+}
+
+.d-faq.faqs3 .faqs3-title { text-align: center; }
+
+/* FAQ v4 — Animate UI Accordion content animation (exact registry behaviour):
+   panel animates height + opacity + y(20px) + --mask-stop wipe over .35s
+   easeInOut; mask gradient black var(--mask-stop) to transparent. */
+@property --mask-stop {
+  syntax: '<percentage>';
+  initial-value: 100%;
+  inherits: false;
+}
+.faqs3 .accordion-content {
+  transition: height .35s cubic-bezier(.42, 0, .58, 1), opacity .35s cubic-bezier(.42, 0, .58, 1), transform .35s cubic-bezier(.42, 0, .58, 1), --mask-stop .35s cubic-bezier(.42, 0, .58, 1);
+  -webkit-mask-image: linear-gradient(#000 var(--mask-stop, 100%), transparent var(--mask-stop, 100%));
+  mask-image: linear-gradient(#000 var(--mask-stop, 100%), transparent var(--mask-stop, 100%));
+}
+@media (prefers-reduced-motion: reduce) {
+  .faqs3 .accordion-content { transition: opacity .35s ease; }
+}
+
+
+/* Qualification section — Careers Section component (21st @vamsiy78):
+   chips row + search field right, grouped role cards, empty state.
+   Mapped from the component's Tailwind utilities; .g-post-code reused. */
+.careers-controls { margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+@media (min-width: 1024px) { .careers-controls { flex-direction: row; align-items: center; justify-content: space-between; } }
+.careers-chips {
+  display: flex; gap: .375rem; overflow-x: auto; padding-bottom: .25rem;
+  margin: 0 -1rem; padding-left: 1rem; padding-right: 1rem; scrollbar-width: none;
+}
+.careers-chips::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .careers-chips { margin: 0; padding-left: 0; padding-right: 0; } }
+.careers-chip {
+  flex: 0 0 auto; height: 2.25rem; padding: 0 1rem; border-radius: 999px;
+  border: 1px solid #dfe7f2; background: transparent; color: #5b6b82;
+  font-size: .875rem; font-weight: 500; cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s; font-family: inherit;
+}
+.careers-chip:hover { background: #f1f5fa; color: var(--text-dark); }
+.careers-chip.is-active { background: #0a1128; border-color: transparent; color: #fff; }
+.careers-chip:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(10, 17, 40, .18); }
+.sf-wrap {
+  display: flex; height: 2.25rem; width: 100%; min-width: 0; align-items: center; gap: .5rem;
+  border-radius: .375rem; border: 1px solid #dbe2ef; background: #fff; padding: 0 .75rem;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .05);
+  transition: border-color .15s, box-shadow .15s;
+}
+.sf-wrap:focus-within { border-color: #94a8c8; box-shadow: 0 0 0 3px rgba(10, 17, 40, .14); }
+@media (min-width: 1024px) { .sf-wrap { width: 18rem; flex: 0 0 auto; } }
+.sf-icon { flex: 0 0 auto; color: #7787a3; display: flex; }
+.sf-input { flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; outline: none; font-size: .875rem; color: var(--text-dark); font-family: inherit; }
+.sf-input::placeholder { color: #8ea0bb; }
+.sf-input::-webkit-search-cancel-button { display: none; }
+.sf-clear {
+  flex: 0 0 auto; width: 1.75rem; height: 1.75rem; border-radius: .375rem; border: 0;
+  background: none; color: #7787a3; display: none; align-items: center; justify-content: center;
+  cursor: pointer; padding: 0;
+}
+.sf-clear.on { display: flex; }
+.sf-clear:hover { background: #f1f5fa; color: var(--text-dark); }
+.careers-status {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.careers-groups { margin-top: 2rem; display: grid; gap: 2rem; }
+.careers-group-head {
+  display: flex; align-items: center; gap: .5rem; margin: 0;
+  padding: 0 .25rem .75rem; font-size: .875rem; font-weight: 500; color: #5b6b82;
+}
+.careers-count {
+  background: #eef2f8; color: var(--text-dark); border-radius: 999px;
+  padding: .125rem .5rem; font-size: .75rem; font-variant-numeric: tabular-nums;
+}
+.careers-list {
+  list-style: none; margin: 0; padding: 0; background: #fff;
+  border: 1px solid #e4e9f2; border-radius: 1.5rem; overflow: hidden;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .04); divide-y: 1px solid #eef2f8;
+}
+.careers-job { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid #eef2f8; transition: background .2s; }
+.careers-job:last-child { border-bottom: 0; }
+.careers-job:hover { background: rgba(248, 250, 253, .9); }
+@media (min-width: 640px) { .careers-job { padding: 1.25rem 1.5rem; } }
+.careers-job-main { flex: 1; min-width: 0; }
+.careers-job-name { display: block; font-weight: 600; color: var(--text-dark); text-wrap: balance; line-height: 1.4; }
+.careers-job-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; margin-top: .25rem; font-size: .875rem; color: #7787a3; }
+.careers-group-note { margin: .75rem .25rem 0; font-size: .8125rem; line-height: 1.55; color: #7787a3; }
+.careers-empty {
+  display: flex; flex-direction: column; align-items: center;
+  border: 1px dashed #d5dde9; border-radius: 1.5rem; padding: 3.5rem 1.5rem; text-align: center;
+}
+.careers-empty[hidden] { display: none; }
+.careers-job[hidden], .careers-group[hidden] { display: none !important; }
+.careers-empty-icon {
+  width: 3rem; height: 3rem; border-radius: 999px; background: #eef2f8;
+  display: flex; align-items: center; justify-content: center; color: #5b6b82;
+}
+.careers-empty-title { margin: 1rem 0 0; font-weight: 600; color: var(--text-dark); }
+.careers-empty-text { margin: .25rem 0 0; max-width: 24rem; font-size: .875rem; color: #7787a3; }
+.careers-reset {
+  margin-top: 1.25rem; height: 2.25rem; padding: 0 1rem; border-radius: 999px;
+  border: 1px solid #dbe2ef; background: #fff; font-size: .875rem; font-weight: 500;
+  cursor: pointer; font-family: inherit; color: var(--text-dark);
+}
+.careers-reset:hover { background: #f1f5fa; }
+@media (prefers-reduced-motion: reduce) {
+  .careers-chip, .careers-job, .sf-wrap { transition: none; }
+}
