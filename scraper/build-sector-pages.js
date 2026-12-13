@@ -170,7 +170,6 @@ ${(level.posts || []).map(post => `<li class="careers-job"><span class="careers-
 </ul>
 ${level.note ? `<p class="careers-group-note">${escapeHTML(level.note)}</p>` : ''}
 </div>`).join('');
-    `<option value="${index}">${escapeHTML(level.level)}</option>`).join('');
 
   // Selection stages as Origin UI Timeline (comp-531 composition on the
   // timeline primitive): numbered indicator + separator rail, title, then
