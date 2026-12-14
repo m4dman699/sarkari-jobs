@@ -1,15 +1,28 @@
 {
-  "generatedAt": "2026-12-13T16:01:30.572Z",
+  "generatedAt": "2026-12-14T17:29:48.542Z",
   "total": 52,
   "jobs": [
     {
-      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
+      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL2luZGV4LnBocC9ub3RpZmljYXRpb25zLXByYWN0aWNlLWRpcmVjdGlvbnM",
       "type": "job",
       "title": "Notifications & Practice Directions",
       "source": "Delhi High Court",
       "category": "Judiciary",
       "state": "Delhi",
-      "link": "https://delhihighcourt.nic.in/web/notifications-practice-directions",
+      "link": "https://delhihighcourt.nic.in/web/index.php/notifications-practice-directions",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMi9hbm5vdW5jZW1lbnRzL25vdGlmaWNhdGlvbl9vZl9ob2xpZGF5X29uXzE0dGhfZGVjXzIwMjYucGRm",
+      "type": "job",
+      "title": "Notification of Holiday on 14th Dec 2026 Download PDF (112.53 KB)",
+      "source": "Delhi High Court",
+      "category": "Judiciary",
+      "state": "Delhi",
+      "link": "https://delhihighcourt.nic.in/files/2026-12/announcements/notification_of_holiday_on_14th_dec_2026.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -1051,55 +1064,6 @@
           "dateText": "4 January 2027"
         }
       ]
-    },
-    {
-      "id": "competitor-freejobalert-427ab7a2646db707",
-      "type": "job",
-      "title": "NCERT Recruitment 2026 – Walkin for 3 Consultant, Junior Project Fellow Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://ncert.nic.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ncert-recruitment-2026-consultant-junior-project-fellow-jpf-3085427",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-29",
-      "publishedDate": "2026-11-28",
-      "organization": "National Council of Educational Research and Training (NCERT), New Delhi, Delhi",
-      "ageLimit": "Varies by post - see the table below",
-      "eligibility": "Consultant: Post Graduation Degree in Psychology/Social Work/Human Development/Education with qualifications as per UGC Guidelines for Assistant Professor at entry level, plus 3 years experience. JPF: Post Graduation in Psychology/Social Work/Human Development/Education with minimum 55% marks for General Category (50% for SC/ST/PH).",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/DEPFE-4545_cONSULTANT.pdf",
-      "officialLinks": [
-        {
-          "url": "https://ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/DEPFE-4545_cONSULTANT.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://ncert.nic.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://ncert.nic.in",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-11",
-          "dateText": "11 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-11-27",
-          "dateText": "27 November 2026"
-        },
-        {
-          "label": "Walk-in Interview (registration 9.30 a.m. to 11.00 a.m.)",
-          "date": "2026-12-11",
-          "dateText": "11 December 2026"
-        }
-      ],
-      "vacancies": "1"
     },
     {
       "id": "competitor-freejobalert-7ea605b2e76507c0",

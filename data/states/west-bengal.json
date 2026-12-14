@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:01:30.572Z",
+  "generatedAt": "2026-12-14T17:29:48.542Z",
   "total": 20,
   "jobs": [
     {
@@ -437,55 +437,6 @@
       "publishedDate": null
     },
     {
-      "id": "competitor-freejobalert-f4893c495183835e",
-      "type": "job",
-      "title": "DHGMCH Recruitment 2026 – Apply Offline for 12 House Staff / Junior Resident Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://dhgmc.edu.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/dhgmch-recruitment-2026-house-staff-junior-resident-3085681",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-29",
-      "publishedDate": "2026-11-28",
-      "organization": "Diamond Harbour Govt. Medical College & Hospital (DHGMCH), West Bengal",
-      "openDate": "2026-11-30",
-      "ageLimit": "Maximum 35 years (as on date of appointment)",
-      "eligibility": "M.B.B.S. The notice asks for M.B.B.S. mark sheets, certificates and attempt certificates, internship completion certificate and provisional/permanent medical registration certificate.",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://www.dhgmc.edu.in/assets/uploads/files/c47e2-recruitment-of-housestaffs-different-departments-nov-2026.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.dhgmc.edu.in/assets/uploads/files/c47e2-recruitment-of-housestaffs-different-departments-nov-2026.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://dhgmc.edu.in/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://dhgmc.edu.in/",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-04",
-          "dateText": "4 December 2026"
-        },
-        {
-          "label": "Notification date",
-          "date": "2026-11-28",
-          "dateText": "28 November 2026"
-        },
-        {
-          "label": "Last date for submission of application (till 3 PM, except holiday)",
-          "date": "2026-12-04",
-          "dateText": "4 December 2026"
-        }
-      ]
-    },
-    {
       "id": "competitor-freejobalert-25f880e0489b92a0",
       "type": "job",
       "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline",
@@ -819,6 +770,52 @@
           "label": "Last Date (approx: 60 days from publication)",
           "date": "2027-01-26",
           "dateText": "26 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c4329796193bea11",
+      "type": "job",
+      "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.nitdgp.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-durgapur-senior-research-fellow-srf-recruitment-2026-3090093",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-13",
+      "publishedDate": "2026-12-13",
+      "organization": "National Institute of Technology Durgapur (NIT Durgapur), West Bengal",
+      "eligibility": "Post Graduate Degree in Basic Science OR Graduate / Post Graduate Degree in Professional Course, selected through CSIR-UGC NET (including lectureship) and GATE, or through national level examinations of Central Government departments/agencies (DST, DBT, DAE, DOS, DRDO, MOE, ICAR, ICMR, IIT, IISc, IISER, NISER etc.); minimum 2 years of research experience.",
+      "notificationLink": "https://nitdgp.ac.in/uploads/SRF_Advertisement_on_09_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitdgp.ac.in/uploads/SRF_Advertisement_on_09_12_2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.nitdgp.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.nitdgp.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-03",
+          "dateText": "3 December 2026"
+        },
+        {
+          "label": "Last Date for Submission of Applications",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
         }
       ]
     }
