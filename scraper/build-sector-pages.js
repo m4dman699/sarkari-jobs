@@ -261,6 +261,9 @@ ${jsonLd}
 <script src="../../js/guide.js?v=20261213-stages1" defer></script>
 <link rel="stylesheet" href="../../css/style.css?v=20261213-compact1"><link rel="stylesheet" href="../../css/guide.css?v=20261213-compact1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
+  <!-- Google AdSense: publisher ca-pub-5336289769284602 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5336289769284602"
+          crossorigin="anonymous"></script>
 </head>
 <body>
 <div class="tricolor-strip"></div>
@@ -475,6 +478,9 @@ function renderHub(sectors, helpers) {
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 <script src="../js/analytics-config.js?v=20261022"></script><script src="../js/analytics.js" defer></script>
 <link rel="stylesheet" href="../css/style.css?v=20261213-compact1"><link rel="stylesheet" href="../css/guide.css?v=20261213-compact1">
+  <!-- Google AdSense: publisher ca-pub-5336289769284602 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5336289769284602"
+          crossorigin="anonymous"></script>
 </head>
 <body>
 <div class="tricolor-strip"></div>
