@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>3D Coverflow Image Carousel</title>
+<style>
+.cf-carousel {
+  --cf-bg: #0b1022;
+  --cf-glow: #2b3a7a;
+  --cf-text: #f1f3fb;
+  --cf-muted: #9aa3c4;
+  --cf-accent: #ffb547;
+  --cf-slide-w: 190px;
+  --cf-slide-h: 250px;
+  --cf-spacing: 105px;
+  --cf-angle: 50deg;
+  --cf-depth: 140px;
+  --cf-perspective: 1100px;
+  --cf-radius: 14px;
+  --cf-speed: 0.6s;
+  position: relative;
+  overflow: hidden;
+  padding: 2.25rem 1rem 2rem;
+  background:
+    radial-gradient(60% 55% at 50% 45%, var(--cf-glow), transparent 70%),
+    var(--cf-bg);
+  color: var(--cf-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  text-align: center;
+}
+
+.cf-carousel *,
+.cf-carousel *::before,
+.cf-carousel *::after {
+  box-sizing: border-box;
+}
+
+.cf-head {
+  margin-bottom: 1.5rem;
+}
+
+.cf-kicker {
+  margin: 0 0 0.4rem;
+  color: var(--cf-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.cf-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Stage: the 3D viewport */
+.cf-stage {
+  perspective: var(--cf-perspective);
+  touch-action: pan-y;
+}
+
+.cf-track {
+  position: relative;
+  height: calc(var(--cf-slide-h) + 3rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transform-style: preserve-3d;
+}
+
+/* Each slide is placed from its distance to the active slide.
+   The script sets --cf-offset (e.g. -2), --cf-abs (2) and --cf-dir (-1). */
+.cf-item {
+  --cf-offset: 0;
+  --cf-abs: 0;
+  --cf-dir: 0;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--cf-slide-w);
+  height: var(--cf-slide-h);
+  margin-left: calc(var(--cf-slide-w) / -2);
+  border-radius: var(--cf-radius);
+  cursor: pointer;
+  z-index: calc(20 - var(--cf-abs));
+  transform:
+    translateX(calc(var(--cf-offset) * var(--cf-spacing)))
+    translateZ(calc(var(--cf-abs) * var(--cf-depth) * -1))
+    rotateY(calc(var(--cf-dir) * var(--cf-angle) * -1));
+  filter: brightness(calc(1 - var(--cf-abs) * 0.18));
+  transition: transform var(--cf-speed) cubic-bezier(0.22, 0.8, 0.3, 1), filter var(--cf-speed), opacity var(--cf-speed);
+  -webkit-box-reflect: below 6px linear-gradient(transparent 72%, rgba(255, 255, 255, 0.22));
+}
+
+.cf-item.is-active {
+  cursor: default;
+}
+
+.cf-item.is-far {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cf-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  box-shadow: 0 24px 40px -18px rgba(0, 0, 0, 0.8);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.cf-item.is-active .cf-img {
+  outline: 2px solid rgba(255, 255, 255, 0.85);
+  outline-offset: 4px;
+}
+
+/* Fallback before the script runs (or without JavaScript): a plain scroll row */
+.cf-carousel:not(.is-ready) .cf-track {
+  display: flex;
+  gap: 1rem;
+  height: auto;
+  overflow-x: auto;
+  transform-style: flat;
+  scroll-snap-type: x mandatory;
+}
+
+.cf-carousel:not(.is-ready) .cf-item {
+  position: static;
+  flex: none;
+  margin: 0;
+  transform: none;
+  filter: none;
+  scroll-snap-align: center;
+  -webkit-box-reflect: unset;
+}
+
+.cf-caption {
+  min-height: 3.5rem;
+  margin-top: 0.75rem;
+}
+
+.cf-caption-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+.cf-caption-place {
+  margin: 0.25rem 0 0;
+  color: var(--cf-muted);
+  font-size: 0.9rem;
+}
+
+.cf-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.cf-arrow {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--cf-text);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.cf-arrow:hover {
+  border-color: var(--cf-accent);
+  background: rgba(255, 181, 71, 0.15);
+}
+
+.cf-arrow svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cf-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cf-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+.cf-dot[aria-current="true"] {
+  width: 1.6rem;
+  background: var(--cf-accent);
+}
+
+.cf-arrow:focus-visible,
+.cf-dot:focus-visible {
+  outline: 2px solid var(--cf-accent);
+  outline-offset: 3px;
+}
+
+@media (min-width: 640px) {
+  .cf-carousel {
+    --cf-slide-w: 240px;
+    --cf-slide-h: 310px;
+    --cf-spacing: 165px;
+  }
+}
+
+@media (min-width: 960px) {
+  .cf-carousel {
+    --cf-slide-w: 270px;
+    --cf-slide-h: 340px;
+    --cf-spacing: 200px;
+    padding-top: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cf-item,
+  .cf-dot,
+  .cf-arrow {
+    transition: none;
+  }
+}
+
+</style>
+</head>
+<body>
+<section class="cf-carousel" aria-roledescription="carousel" aria-labelledby="cf-title" data-start="3">
+  <header class="cf-head">
+    <p class="cf-kicker">Photo journal</p>
+    <h2 class="cf-title" id="cf-title">Wild places worth the trip</h2>
+  </header>
+
+  <div class="cf-stage">
+    <ul class="cf-track">
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="1 of 7" data-title="Multnomah Falls" data-place="Oregon, USA">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=560&h=720&q=80" alt="Tall waterfall dropping into a green gorge with a stone footbridge" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="2 of 7" data-title="Kluane Ranges" data-place="Yukon, Canada">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=560&h=720&q=80" alt="Snow-capped mountain range above a pine forest under a blue sky" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="3 of 7" data-title="Quiraing Ridge" data-place="Isle of Skye, Scotland">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=560&h=720&q=80" alt="Green cliffs and rolling hills with low clouds at sunrise" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="4 of 7" data-title="Moraine Lake" data-place="Alberta, Canada">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=560&h=720&q=80" alt="Turquoise mountain lake reflecting rocky peaks at sunset" width="280" height="360" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="5 of 7" data-title="Lago di Braies" data-place="Dolomites, Italy">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=560&h=720&q=80" alt="Bow of a wooden rowing boat on an emerald lake below steep mountains" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="6 of 7" data-title="Monument Valley" data-place="Utah, USA">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=560&h=720&q=80" alt="Red sandstone buttes rising from a desert plain" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+      <li class="cf-item" role="group" aria-roledescription="slide" aria-label="7 of 7" data-title="Pacific Shoreline" data-place="Big Sur, USA">
+        <img class="cf-img" src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=560&h=720&q=80" alt="Waves washing over dark rocks under a purple and orange sunset sky" width="280" height="360" loading="lazy" decoding="async">
+      </li>
+    </ul>
+  </div>
+
+  <div class="cf-caption" aria-live="polite">
+    <h3 class="cf-caption-title">Moraine Lake</h3>
+    <p class="cf-caption-place">Alberta, Canada</p>
+  </div>
+
+  <div class="cf-controls">
+    <button class="cf-arrow cf-prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <div class="cf-dots" role="group" aria-label="Choose a photo"></div>
+    <button class="cf-arrow cf-next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </div>
+</section>
+
+<script>
+(function () {
+  'use strict';
+
+  var VISIBLE_RANGE = 3; // slides further than this from the center are hidden
+
+  function initCarousel(root) {
+    var items = root.querySelectorAll('.cf-item');
+    var count = items.length;
+    if (!count) return;
+
+    var stage = root.querySelector('.cf-stage');
+    var captionTitle = root.querySelector('.cf-caption-title');
+    var captionPlace = root.querySelector('.cf-caption-place');
+    var dotsWrap = root.querySelector('.cf-dots');
+    var prev = root.querySelector('.cf-prev');
+    var next = root.querySelector('.cf-next');
+    var start = parseInt(root.getAttribute('data-start'), 10);
+    var active = isNaN(start) ? Math.floor(count / 2) : Math.min(Math.max(start, 0), count - 1);
+    var dots = [];
+    var swiped = false;
+
+    // Build one dot per slide
+    Array.prototype.forEach.call(items, function (item, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'cf-dot';
+      dot.setAttribute('aria-label', 'Show ' + (item.getAttribute('data-title') || 'photo ' + (i + 1)));
+      dot.addEventListener('click', function () { go(i); });
+      dotsWrap.appendChild(dot);
+      dots.push(dot);
+
+      item.addEventListener('click', function () {
+        if (swiped) { swiped = false; return; }
+        if (i !== active) go(i);
+      });
+    });
+
+    function render() {
+      Array.prototype.forEach.call(items, function (item, i) {
+        var offset = i - active;
+        var abs = Math.abs(offset);
+        item.style.setProperty('--cf-offset', offset);
+        item.style.setProperty('--cf-abs', abs);
+        item.style.setProperty('--cf-dir', offset === 0 ? 0 : offset / abs);
+        item.classList.toggle('is-active', offset === 0);
+        item.classList.toggle('is-far', abs > VISIBLE_RANGE);
+        if (offset === 0) item.removeAttribute('aria-hidden');
+        else item.setAttribute('aria-hidden', 'true');
+        dots[i].setAttribute('aria-current', offset === 0 ? 'true' : 'false');
+      });
+
+      var current = items[active];
+      if (captionTitle) captionTitle.textContent = current.getAttribute('data-title') || '';
+      if (captionPlace) captionPlace.textContent = current.getAttribute('data-place') || '';
+    }
+
+    function go(index) {
+      active = (index + count) % count;
+      render();
+    }
+
+    prev.addEventListener('click', function () { go(active - 1); });
+    next.addEventListener('click', function () { go(active + 1); });
+
+    // Arrow keys, Home and End while focus is inside the carousel
+    root.addEventListener('keydown', function (event) {
+      var handled = true;
+      if (event.key === 'ArrowLeft') go(active - 1);
+      else if (event.key === 'ArrowRight') go(active + 1);
+      else if (event.key === 'Home') go(0);
+      else if (event.key === 'End') go(count - 1);
+      else handled = false;
+      if (handled) event.preventDefault();
+    });
+
+    // Swipe with mouse, pen or touch
+    var startX = null;
+    stage.addEventListener('pointerdown', function (event) {
+      startX = event.clientX;
+      swiped = false;
+    });
+    stage.addEventListener('pointerup', function (event) {
+      if (startX === null) return;
+      var delta = event.clientX - startX;
+      startX = null;
+      if (Math.abs(delta) > 40) {
+        swiped = true;
+        go(active + (delta < 0 ? 1 : -1));
+      }
+    });
+    stage.addEventListener('pointercancel', function () { startX = null; });
+
+    render();
+    root.classList.add('is-ready');
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.cf-carousel'), initCarousel);
+  });
+})();
+
+</script>
+</body>
+</html>

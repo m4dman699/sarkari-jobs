@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCS 3D preview 03 — React Bits Tilted Card + Aceternity Card Stack</title>
+<style>
+  :root{
+    --saffron:#ff9933; --green:#138808; --ink:#102142; --muted:#60718e;
+    --border:#dde5ef; --soft:#f6f8fc; --page:#f6f8fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--page);color:var(--ink);font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .ncs3d{padding:72px 0 84px;border-top:1px solid #e3e8f0;border-bottom:1px solid #e3e8f0;background:radial-gradient(850px 500px at 100% 0%,rgba(255,153,51,.08),transparent 65%),var(--page)}
+  .wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:30px}
+  .eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 10px;color:#965000;font-size:.72rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+  .eyebrow i{width:22px;height:3px;border-radius:9px;background:var(--saffron)}
+  .head h2{margin:0;font-size:clamp(2rem,4.3vw,3.15rem);font-weight:850;letter-spacing:-.052em;line-height:1.03;text-wrap:balance}
+  .head > p{width:min(100%,440px);margin:0 0 3px;color:var(--muted);font-size:.96rem;line-height:1.7}
+
+  /* ---------- React Bits Tilted Card (component chrome copied: 12deg tilt, 1.05 scale, glare 0.5, rim, white caption chip) ---------- */
+  .tc-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:20px;align-items:stretch}
+  .tc-shell{perspective:800px;display:flex;position:relative}
+  .tc-card{position:relative;display:flex;flex-direction:column;width:100%;padding:26px;border-radius:18px;background:#102142;color:#fff;transform-style:preserve-3d;transform:rotateX(0deg) rotateY(0deg) scale(1);transition:transform .18s cubic-bezier(.2,.7,.2,1),box-shadow .2s ease;will-change:transform;box-shadow:0 24px 54px -26px rgba(16,33,66,.55),0 10px 22px -14px rgba(16,33,66,.35);isolation:isolate}
+  .tc-card:hover{box-shadow:0 36px 80px -30px rgba(16,33,66,.62),0 14px 30px -18px rgba(16,33,66,.42)}
+  .tc-shadow{position:absolute;inset:7% 5%;z-index:-1;border-radius:20px;background:rgba(16,33,66,.55);filter:blur(22px);opacity:.55;pointer-events:none}
+  .tc-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% center;opacity:.16;filter:saturate(.72);pointer-events:none;border-radius:inherit;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 34%,#000 78%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 34%,#000 78%)}
+  .tc-card::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,#102142 18%,rgba(16,33,66,.74) 56%,rgba(16,33,66,.25));pointer-events:none;border-radius:inherit}
+  .tc-card > :not(.tc-bg):not(.tc-glare):not(.tc-rim):not(.tc-shadow):not(.tc-tooltip){position:relative;z-index:2}
+  .tc-tooltip{position:absolute;top:16px;left:14px;z-index:4;margin:0;padding:5px 9px;border-radius:7px;background:#fff;box-shadow:0 0 0 1px rgba(24,24,27,.08),0 8px 18px -8px rgba(0,0,0,.45);color:#18181b;font-size:12px;font-weight:500;line-height:16px;white-space:nowrap;transform:translateZ(30px);pointer-events:none}
+  .tc-tooltip b{color:#965000;font-weight:700}
+  .tc-kicker{margin:28px 0 14px;color:#ffc174;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .tc-title{margin:0 0 14px;color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.045em;line-height:1.07;text-wrap:balance}
+  .tc-desc{max-width:44ch;margin:0;color:#d2dced;font-size:.92rem;line-height:1.68}
+  .tc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px}
+  .tc-primary{display:inline-flex;align-items:center;gap:9px;padding:12px 15px;border-radius:10px;background:#ffb257;color:#172642;font-size:.83rem;font-weight:800;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.16)}
+  .tc-primary:hover{background:#ffc47b}
+  .tc-quiet{padding:12px 0;color:#dce5f7;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(220,229,247,.45)}
+  .tc-quiet:hover{color:#fff;border-color:#fff}
+  .tc-note{display:flex;align-items:flex-start;gap:9px;margin:20px 0 0;color:#bfcde3;font-size:.77rem;line-height:1.55}
+  .tc-note i{color:#8de38d;font-style:normal;font-size:1rem}
+  .tc-photo{padding:0;background:#0b1424;overflow:hidden}
+  .tc-photo-frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:17px 17px 0 0;background:#0b1424;transform:translateZ(24px)}
+  .tc-photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+  .tc-caption{padding:16px 20px 18px;display:grid;gap:4px;color:#fff;transform:translateZ(16px)}
+  .tc-caption strong{font-size:clamp(1.3rem,2.3vw,1.75rem);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+  .tc-caption span{color:#d0daed;font-size:.78rem}
+  .tc-credit{margin-top:8px;color:#bcc9e0;font-size:.68rem;line-height:1.45}
+  .tc-credit a{color:#fff;text-underline-offset:3px}
+  .tc-glare{position:absolute;inset:0;z-index:5;border-radius:inherit;background:radial-gradient(farthest-corner circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.17) 0%,rgba(255,255,255,.165) 9%,rgba(255,255,255,.142) 18%,rgba(255,255,255,.101) 27%,rgba(255,255,255,.054) 36%,rgba(255,255,255,.017) 45%,rgba(255,255,255,.001) 54%,rgba(255,255,255,0) 60%);mix-blend-mode:screen;pointer-events:none;opacity:0;transition:opacity .2s}
+  .tc-card:hover .tc-glare,.tc-card.is-tilting .tc-glare{opacity:1}
+  .tc-rim{position:absolute;inset:0;z-index:6;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 1px 0 rgba(255,255,255,.12);pointer-events:none}
+  .tc-photo .tc-tooltip{color:#18181b}
+
+  /* ---------- Aceternity Card Stack (theme copied: white card, rounded-3xl, p-4, top-center origin, offset 10 / scale .06) ---------- */
+  .toolkit{margin-top:18px;padding:clamp(20px,3vw,32px);border:1px solid #e2e9f3;border-radius:24px;background:linear-gradient(180deg,#f9fbfe 0%,#eef3fa 100%);box-shadow:0 14px 38px rgba(16,33,66,.07)}
+  .toolkit-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:22px}
+  .toolkit-kicker{margin:0 0 6px;color:#965000;font-size:.69rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+  .toolkit-head h3{margin:0;font-size:clamp(1.35rem,2.4vw,1.85rem);letter-spacing:-.035em;line-height:1.2}
+  .toolkit-head > p{margin:0 0 2px;color:var(--muted);font-size:.82rem;line-height:1.5;max-width:38ch}
+  .stack-stage{display:grid;grid-template-columns:360px minmax(0,1fr);gap:clamp(24px,4vw,54px);align-items:center;padding:6px 0 2px}
+
+  .stack-wrap{position:relative;width:100%;max-width:330px;margin:0 auto;padding-top:32px}
+  .stack{position:relative;height:392px;perspective:1200px}
+  .stack-card{position:absolute;left:0;right:0;display:flex;flex-direction:column;justify-content:space-between;height:360px;padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:24px;background:#fff;box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);transform-origin:top center;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .5s cubic-bezier(.2,.7,.2,1),top .5s cubic-bezier(.2,.7,.2,1),opacity .35s,box-shadow .25s;will-change:transform,top;outline:none}
+  .stack-card:focus-visible{box-shadow:0 0 0 3px rgba(16,33,66,.45),0 20px 25px -5px rgba(0,0,0,.1)}
+  .stack-art{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;border-radius:16px;background:#f4f4f5}
+  .stack-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+  .stack-art span{position:absolute;left:10px;top:10px;padding:4px 8px;border-radius:6px;background:rgba(255,255,255,.92);box-shadow:0 1px 3px rgba(0,0,0,.14);color:#18181b;font-size:.66rem;font-weight:700;letter-spacing:.02em}
+  .stack-meta{padding:12px 6px 4px}
+  .stack-meta b{display:block;color:#737373;font-size:.95rem;font-weight:500;line-height:1.25}
+  .stack-meta span{display:block;margin-top:3px;color:#a1a1aa;font-size:.78rem;line-height:1.3}
+
+  .stack-dots{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px 0 0}
+  .stack-dot{width:7px;height:7px;padding:0;border:0;border-radius:999px;background:#cbd5e1;cursor:pointer;transition:width .25s,background .25s}
+  .stack-dot[aria-selected="true"]{width:22px;background:#102142}
+  .stack-dot:focus-visible{outline:2px solid #102142;outline-offset:3px}
+
+  .stack-copy{min-width:0}
+  .stack-step{margin:0 0 8px;color:#965000;font-size:.69rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+  .stack-copy h4{margin:0 0 10px;color:var(--ink);font-size:clamp(1.3rem,2.4vw,1.85rem);font-weight:800;letter-spacing:-.035em;line-height:1.15}
+  .stack-copy > p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.65}
+  .stack-points{display:grid;gap:7px;margin:15px 0 18px;padding:0;list-style:none}
+  .stack-points li{position:relative;padding-left:17px;color:#344866;font-size:.79rem;line-height:1.45}
+  .stack-points li::before{content:"";position:absolute;top:.52em;left:0;width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .stack-open{display:inline-flex;align-items:center;gap:8px;color:#102142;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(16,33,66,.35);padding-bottom:3px}
+  .stack-open:hover{border-color:#102142}
+  .footnote{margin:18px 0 0;color:#7a8798;font-size:.72rem;line-height:1.6}
+  .footnote a{color:#5a6b85}
+
+  @media (max-width:960px){
+    .head{flex-direction:column;align-items:flex-start;gap:14px}
+    .head h2{font-size:clamp(1.9rem,7vw,2.6rem)}
+    .head > p{max-width:56ch;font-size:.92rem}
+    .tc-grid{grid-template-columns:1fr}
+    .tc-card{padding:24px}
+    .tc-title{font-size:clamp(1.9rem,4.6vw,2.4rem)}
+    .stack-stage{grid-template-columns:1fr;gap:30px}
+    .stack-wrap{max-width:310px}
+    .toolkit-head{flex-direction:column;align-items:flex-start;gap:8px}
+  }
+  @media (max-width:640px){
+    .ncs3d{padding:44px 0 56px}
+    .wrap{width:calc(100% - 32px)}
+    .head h2{font-size:1.9rem;letter-spacing:-.045em}
+    .tc-card{padding:20px;border-radius:16px}
+    .tc-bg{border-radius:0 16px 16px 0}
+    .tc-title{font-size:1.85rem}
+    .tc-desc{font-size:.9rem}
+    .tc-actions{flex-direction:column;align-items:stretch;gap:12px}
+    .tc-primary{justify-content:center}
+    .tc-quiet{align-self:flex-start}
+    .tc-tooltip{top:12px;left:12px;font-size:11px}
+    .tc-photo-frame{border-radius:15px 15px 0 0;aspect-ratio:4/3}
+    .tc-caption{padding:14px 16px 16px}
+    .toolkit{padding:18px;border-radius:18px}
+    .stack-wrap{max-width:292px}
+    .stack{height:352px}
+    .stack-card{height:326px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .stack-card,.tc-card{transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body>
+<section class="ncs3d">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow"><i aria-hidden="true"></i>Career tools, source attached</p>
+        <h2>More than a list of job links.</h2>
+      </div>
+      <p>Prepare your application, then verify the actual vacancy on the National Career Service portal and the recruiting authority’s own notice.</p>
+    </div>
+
+    <div class="tc-grid">
+      <div class="tc-shell">
+        <span class="tc-shadow" aria-hidden="true"></span>
+        <article class="tc-card" data-tilt>
+          <img class="tc-bg" src="../../assets/generated/ncs-modi-style-700.webp" alt="" width="700" height="400">
+          <span class="tc-tooltip">Official service · independent tracker</span>
+          <p class="tc-kicker">National Career Service</p>
+          <h3 class="tc-title">One portal.<br>Three ways to get ready.</h3>
+          <p class="tc-desc">The National Career Service offers vacancies and career-support tools. Pick a tool below, see what it does, then open the official portal.</p>
+          <div class="tc-actions">
+            <a class="tc-primary" href="https://ncs.gov.in/job-listing?isGovernmentJob=true" target="_blank" rel="noopener">Find vacancies on NCS <span aria-hidden="true">↗</span></a>
+            <a class="tc-quiet" href="https://ncs.gov.in/" target="_blank" rel="noopener">Open NCS portal</a>
+          </div>
+          <p class="tc-note"><i aria-hidden="true">✓</i>NCS is a job-search service, not the recruiting authority.</p>
+          <span class="tc-glare" aria-hidden="true"></span>
+          <span class="tc-rim" aria-hidden="true"></span>
+        </article>
+      </div>
+
+      <div class="tc-shell">
+        <span class="tc-shadow" aria-hidden="true"></span>
+        <figure class="tc-card tc-photo" data-tilt>
+          <div class="tc-photo-frame">
+            <img src="../../assets/ncs-launch-modi.jpg" alt="Prime Minister Narendra Modi dedicating the National Career Service portal at the 46th Indian Labour Conference, New Delhi, 20 July 2015" width="1280" height="584">
+            <span class="tc-tooltip">From the source archive <b>2015</b></span>
+          </div>
+          <figcaption class="tc-caption">
+            <strong>The NCS portal launch</strong>
+            <span>20 July 2015 · New Delhi</span>
+            <span class="tc-credit">Photo: Prime Minister’s Office · <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">GODL-India source and attribution ↗</a></span>
+          </figcaption>
+          <span class="tc-glare" aria-hidden="true"></span>
+          <span class="tc-rim" aria-hidden="true"></span>
+        </figure>
+      </div>
+    </div>
+
+    <section class="toolkit" aria-labelledby="p3-toolkit-heading">
+      <div class="toolkit-head">
+        <div>
+          <p class="toolkit-kicker">A useful next step</p>
+          <h3 id="p3-toolkit-heading">Choose a career-support tool</h3>
+        </div>
+        <p>The stack turns on its own every five seconds. Take the top card, click it, or use the arrows on the card.</p>
+      </div>
+
+      <div class="stack-stage">
+        <div>
+          <div class="stack-wrap">
+            <div class="stack" id="stack" role="tablist" aria-label="NCS career tools"></div>
+          </div>
+          <div class="stack-dots" id="stack-dots" role="tablist" aria-label="Select a tool"></div>
+        </div>
+
+        <div class="stack-copy" id="stack-copy" aria-live="polite">
+          <p class="stack-step" id="copy-step">01 · Measure</p>
+          <h4 id="copy-title">Start with your strengths.</h4>
+          <p id="copy-body">Check your current skill level before you shortlist a post. Use the result to decide what to practise next, not as proof of eligibility or a recruitment decision.</p>
+          <ul class="stack-points" id="copy-points"></ul>
+          <a class="stack-open" id="copy-link" href="https://ncs.gov.in/" target="_blank" rel="noopener">Open NCS resources <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <p class="footnote">Images are AI-generated illustrations in this site's editorial style. Tool names follow the official <a href="https://ncs.gov.in/" target="_blank" rel="noopener">National Career Service portal</a>. SarkariJobs+ is independent and is not affiliated with NCS or the Government of India.</p>
+    </section>
+  </div>
+</section>
+
+<script>
+(function () {
+  // --- React Bits Tilted Card mechanics (12deg amplitude, 1.05 scale, pointer glare) ---
+  document.querySelectorAll('.tc-shell').forEach(function (shell) {
+    var card = shell.querySelector('.tc-card');
+    var glare = card.querySelector('.tc-glare');
+    if (!card) return;
+    var AMPLITUDE = 12;
+    shell.addEventListener('mousemove', function (e) {
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      var ry = (px - 0.5) * 2 * AMPLITUDE;
+      var rx = (0.5 - py) * 2 * AMPLITUDE;
+      card.style.transform = 'rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) scale(1.05)';
+      card.classList.add('is-tilting');
+      if (glare) {
+        glare.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+        glare.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+      }
+    });
+    shell.addEventListener('mouseleave', function () {
+      card.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+      card.classList.remove('is-tilting');
+    });
+  });
+
+  // --- Aceternity Card Stack mechanics (offset 10, scale .06, top-center origin, 5s autoplay) ---
+  var TOOLS = [
+    {
+      id: 'skill', step: '01 · Measure', title: 'Start with your strengths.',
+      name: 'Employability Assessment', subtitle: '01 · Career tool',
+      art: '../../assets/generated/guide-hub-study-900.webp',
+      body: 'Check your current skill level before you shortlist a post. Use the result to decide what to practise next, not as proof of eligibility or a recruitment decision.',
+      points: ['Use it for self-assessment', 'Compare the result with the notice', 'Keep the official job criteria first'],
+      linkText: 'Open NCS resources', href: 'https://ncs.gov.in/'
+    },
+    {
+      id: 'interview', step: '02 · Prepare', title: 'Practise the conversation.',
+      name: 'Interview Coach', subtitle: '02 · Career tool',
+      art: '../../assets/generated/ncs-students-style-900.webp',
+      body: 'Use interview preparation to organise your answers around the job, your experience and the selection process. It is practice support, not an official evaluation.',
+      points: ['Structure answers with examples', 'Read the selection stages first', 'Do not script a different identity'],
+      linkText: 'Open NCS career tools', href: 'https://ncs.gov.in/'
+    },
+    {
+      id: 'resume', step: '03 · Apply', title: 'Make the application legible.',
+      name: 'AI Resume Builder', subtitle: '03 · Career tool',
+      art: '../../assets/generated/ncs-resume-style-800.webp',
+      body: 'Build a recruiter-ready resume and review every detail against your certificates and the actual vacancy. A polished layout cannot replace eligibility.',
+      points: ['Match experience to the notice', 'Check names, dates and documents', 'Review the export before sharing'],
+      linkText: 'Open the AI Resume Builder on NCS', href: 'https://ncs.gov.in/cvbuilder'
+    }
+  ];
+
+  var CARD_OFFSET = 10;
+  var SCALE_FACTOR = 0.06;
+  var FLIP_MS = 5000;
+
+  var stack = document.getElementById('stack');
+  var dotsWrap = document.getElementById('stack-dots');
+  var cards = {};
+  var order = TOOLS.map(function (_, i) { return i; });
+  var paused = false;
+  var timer = null;
+  var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var reduce = motionQuery.matches;
+  if (motionQuery.addEventListener) {
+    motionQuery.addEventListener('change', function (e) {
+      reduce = e.matches;
+      if (reduce) { clearInterval(timer); } else { restart(); }
+    });
+  }
+
+  var copyStep = document.getElementById('copy-step');
+  var copyTitle = document.getElementById('copy-title');
+  var copyBody = document.getElementById('copy-body');
+  var copyPoints = document.getElementById('copy-points');
+  var copyLink = document.getElementById('copy-link');
+
+  function paint() {
+    order.forEach(function (idx, depth) {
+      var card = cards[idx];
+      var active = depth === 0;
+      card.style.top = (depth * -CARD_OFFSET) + 'px';
+      card.style.transform = 'scale(' + (1 - depth * SCALE_FACTOR) + ')';
+      card.style.zIndex = String(TOOLS.length - depth);
+      card.style.opacity = depth > 2 ? '0' : '1';
+      card.style.pointerEvents = active ? 'auto' : 'none';
+      card.setAttribute('aria-selected', active ? 'true' : 'false');
+      card.tabIndex = active ? 0 : -1;
+    });
+    dotsWrap.querySelectorAll('.stack-dot').forEach(function (dot, i) {
+      dot.setAttribute('aria-selected', i === order[0] ? 'true' : 'false');
+      dot.tabIndex = i === order[0] ? 0 : -1;
+    });
+    var top = TOOLS[order[0]];
+    copyStep.textContent = top.step;
+    copyTitle.textContent = top.title;
+    copyBody.textContent = top.body;
+    copyPoints.innerHTML = top.points.map(function (p) { return '<li>' + p + '</li>'; }).join('');
+    copyLink.innerHTML = top.linkText + ' <span aria-hidden="true">↗</span>';
+    copyLink.href = top.href;
+  }
+
+  function advance() {
+    order.push(order.shift());
+    paint();
+  }
+
+  function restart() {
+    if (reduce) return;
+    clearInterval(timer);
+    timer = setInterval(function () { if (!paused) advance(); }, FLIP_MS);
+  }
+
+  TOOLS.forEach(function (tool, i) {
+    var card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'stack-card';
+    card.setAttribute('role', 'tab');
+    card.innerHTML = '<span class="stack-art"><img src="' + tool.art + '" alt="" width="900" height="514" loading="lazy" decoding="async"><span>' + tool.subtitle + '</span></span>' +
+      '<span class="stack-meta"><b>' + tool.name + '</b><span>National Career Service · career tool</span></span>';
+    card.addEventListener('click', function () {
+      if (order[0] === i) { advance(); restart(); return; }
+      var at = order.indexOf(i);
+      order.splice(at, 1);
+      order.unshift(i);
+      paint();
+      restart();
+    });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); advance(); restart(); }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); order.unshift(order.pop()); paint(); restart(); }
+    });
+    stack.appendChild(card);
+    cards[i] = card;
+
+    var dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'stack-dot';
+    dot.setAttribute('role', 'tab');
+    dot.setAttribute('aria-label', 'Show ' + tool.name);
+    dot.addEventListener('click', function () {
+      var at = order.indexOf(i);
+      order.splice(at, 1);
+      order.unshift(i);
+      paint();
+      restart();
+    });
+    dotsWrap.appendChild(dot);
+  });
+
+  stack.addEventListener('mouseenter', function () { paused = true; });
+  stack.addEventListener('mouseleave', function () { paused = false; });
+  stack.addEventListener('focusin', function () { paused = true; });
+  stack.addEventListener('focusout', function () { paused = false; });
+
+  paint();
+  restart();
+})();
+</script>
+</body>
+</html>

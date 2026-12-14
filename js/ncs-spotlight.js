@@ -1,46 +1,50 @@
-/* global document */
-/* NCS career-tool selector. Every panel stays in the HTML for crawlers and
-   no-JS readers; the selector only reveals one when enhancement is available. */
+/* global window, document */
+/* NCS hero tilt — React Bits Tilted Card mechanics on the two hero cards.
+   The toolkit's 3D carousel is js/ncs-coverflow.js (component, unchanged). */
 (() => {
   'use strict';
 
-  const workspace = document.querySelector('[data-ncs-tools]');
-  if (!workspace) return;
+  const reduceQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-  const buttons = [...workspace.querySelectorAll('[data-tool-choice]')];
-  const panels = [...workspace.querySelectorAll('[data-tool-panel]')];
-  if (!buttons.length || buttons.length !== panels.length) return;
+  const TILT_AMPLITUDE = 12;
+  const TILT_SCALE = 1.05;
 
-  function activate(key, moveFocus = false) {
-    const button = buttons.find(item => item.dataset.toolChoice === key);
-    if (!button) return;
+  for (const shell of document.querySelectorAll('[data-ncs-tilt]')) {
+    const card = shell.querySelector('.ncs-tilt-card');
+    if (!card) continue;
 
-    for (const item of buttons) {
-      const active = item === button;
-      item.classList.toggle('is-active', active);
-      item.setAttribute('aria-pressed', String(active));
-    }
-    for (const panel of panels) {
-      panel.hidden = panel.dataset.toolPanel !== key;
-    }
-    if (moveFocus) button.focus();
-  }
+    const glare = card.querySelector('.ncs-glare');
+    let frame = null;
 
-  for (const button of buttons) {
-    button.addEventListener('click', () => activate(button.dataset.toolChoice));
-    button.addEventListener('keydown', event => {
-      const current = buttons.indexOf(button);
-      let next = current;
-      if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (current + 1) % buttons.length;
-      if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (current - 1 + buttons.length) % buttons.length;
-      if (event.key === 'Home') next = 0;
-      if (event.key === 'End') next = buttons.length - 1;
-      if (next !== current) {
-        event.preventDefault();
-        activate(buttons[next].dataset.toolChoice, true);
-      }
+    const reset = () => {
+      frame = null;
+      card.style.transform = '';
+      card.classList.remove('is-tilting');
+    };
+
+    shell.addEventListener('pointermove', event => {
+      if (reduceQuery.matches || !finePointer.matches || event.pointerType === 'touch') return;
+      if (frame !== null) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = null;
+        const rect = card.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const px = (event.clientX - rect.left) / rect.width;
+        const py = (event.clientY - rect.top) / rect.height;
+        const rotateY = (px - 0.5) * 2 * TILT_AMPLITUDE;
+        const rotateX = (0.5 - py) * 2 * TILT_AMPLITUDE;
+        card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale(${TILT_SCALE})`;
+        card.classList.add('is-tilting');
+        if (glare) {
+          glare.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+          glare.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+        }
+      });
     });
-  }
 
-  activate('skill');
+    shell.addEventListener('pointerleave', reset);
+    shell.addEventListener('pointercancel', reset);
+    reduceQuery.addEventListener('change', reset);
+  }
 })();

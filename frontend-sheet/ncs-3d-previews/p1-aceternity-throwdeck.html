@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCS 3D preview 01 — Aceternity 3D Card + Kokonut Throw Deck</title>
+<style>
+  :root{
+    --saffron:#ff9933; --green:#138808; --ink:#102142; --muted:#60718e;
+    --border:#dde5ef; --soft:#f6f8fc; --page:#f6f8fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--page);color:var(--ink);font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .ncs3d{padding:72px 0 84px;border-top:1px solid #e3e8f0;border-bottom:1px solid #e3e8f0;background:radial-gradient(850px 500px at 100% 0%,rgba(255,153,51,.08),transparent 65%),var(--page)}
+  .wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:30px}
+  .eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 10px;color:#965000;font-size:.72rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+  .eyebrow i{width:22px;height:3px;border-radius:9px;background:var(--saffron)}
+  .head h2{margin:0;font-size:clamp(2rem,4.3vw,3.15rem);font-weight:850;letter-spacing:-.052em;line-height:1.03;text-wrap:balance}
+  .head > p{width:min(100%,440px);margin:0 0 3px;color:var(--muted);font-size:.96rem;line-height:1.7}
+
+  /* ---------- Aceternity 3D Card (component theme copied: light card, 3D lift) ---------- */
+  .ac-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:18px}
+  .ac-shell{perspective:1000px;display:flex}
+  .ac-card{position:relative;display:flex;flex-direction:column;width:100%;padding:24px;border:1px solid rgba(0,0,0,.1);border-radius:12px;background:#f9fafb;box-shadow:0 10px 30px rgba(16,33,66,.06);transform-style:preserve-3d;transition:box-shadow .2s ease-linear,transform .2s ease-linear;will-change:transform}
+  .ac-card:hover{box-shadow:0 24px 60px -18px rgba(19,148,82,.25)}
+  .ac-item{transition:transform .2s ease-linear;transform:translateZ(0);will-change:transform}
+  .ac-lift .ac-item{transform:translateZ(var(--z))}
+  .ac-kicker{margin:0 0 10px;color:#965000;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;--z:30px}
+  .ac-title{margin:0;color:#525252;font-size:clamp(1.45rem,2.4vw,1.9rem);font-weight:700;letter-spacing:-.03em;line-height:1.08;--z:50px}
+  .ac-desc{margin:10px 0 0;color:#737373;font-size:.875rem;line-height:1.6;max-width:42ch;--z:40px}
+  .ac-thumb{margin-top:16px;width:100%;height:210px;object-fit:cover;border-radius:10px;display:block;--z:100px;transition:box-shadow .2s}
+  .ac-card:hover .ac-thumb{box-shadow:0 16px 32px -12px rgba(0,0,0,.35)}
+  .ac-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:22px}
+  .ac-link{font-size:.75rem;font-weight:600;color:#171717;text-decoration:none;--z:20px}
+  .ac-link:hover{text-decoration:underline}
+  .ac-pill{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:#000;color:#fff;font-size:.75rem;font-weight:700;text-decoration:none;--z:20px}
+  .ac-pill:hover{background:#262626}
+  .ac-photo{padding:0;overflow:hidden;background:#0b1424;border-color:#1c3154}
+  .ac-photo-frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#0b1424;--z:100px}
+  .ac-photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+  .ac-badge{position:absolute;z-index:2;top:14px;left:14px;display:inline-flex;gap:8px;padding:7px 10px;border:1px solid rgba(255,255,255,.24);border-radius:6px;background:rgba(16,33,66,.62);backdrop-filter:blur(9px);color:#e9effb;font-size:.7rem;font-weight:700}
+  .ac-badge b{color:#ffc174;font-weight:800}
+  .ac-caption{position:static;z-index:2;padding:16px 18px 18px;color:#fff;--z:60px}
+  .ac-caption strong{display:block;font-size:clamp(1.3rem,2.3vw,1.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+  .ac-caption span{display:block;margin-top:5px;color:#d0daed;font-size:.78rem}
+  .ac-credit{display:block;margin-top:9px;color:#bcc9e0;font-size:.68rem;line-height:1.45}
+  .ac-credit a{color:#fff;text-underline-offset:3px}
+
+  /* ---------- Kokonut Throw Deck (card face theme copied: white zinc, art, title/subtitle) ---------- */
+  .toolkit{margin-top:18px;padding:clamp(20px,3vw,32px);border:1px solid var(--border);border-radius:24px;background:#fff;box-shadow:0 14px 38px rgba(16,33,66,.07)}
+  .toolkit-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:22px}
+  .toolkit-kicker{margin:0 0 6px;color:#965000;font-size:.69rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+  .toolkit-head h3{margin:0;font-size:clamp(1.35rem,2.4vw,1.85rem);letter-spacing:-.035em;line-height:1.2}
+  .toolkit-head > p{margin:0 0 2px;color:var(--muted);font-size:.82rem;line-height:1.5}
+  .deck-stage{display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(24px,4vw,54px);align-items:center;padding:6px 0 2px}
+  .deck{position:relative;width:100%;max-width:320px;margin:0 auto 24px;aspect-ratio:4/5;perspective:1200px}
+  .deck-card{position:absolute;inset:0;display:flex;flex-direction:column;padding:8px;border:1px solid #e4e4e7;border-radius:16px;background:#fff;text-align:left;font:inherit;color:inherit;cursor:grab;transform-origin:bottom center;box-shadow:0 1px 2px rgba(0,0,0,.05),0 4px 12px -4px rgba(0,0,0,.12);transition:transform .34s cubic-bezier(.2,.7,.2,1),box-shadow .2s;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline:none}
+  .deck-card:focus-visible{box-shadow:0 0 0 2px #a1a1aa}
+  .deck-card[data-state="drag"]{cursor:grabbing;box-shadow:0 2px 4px rgba(0,0,0,.05),0 28px 48px -16px rgba(0,0,0,.3);transition:none}
+  .deck-art{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;border-radius:10px;background:#f4f4f5}
+  .deck-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+  .deck-meta{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:10px 6px 2px}
+  .deck-meta b{display:block;color:#18181b;font-size:.875rem;font-weight:500;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .deck-meta span{display:block;color:#71717a;font-size:.75rem;line-height:1.3;margin-top:2px}
+  .deck-num{flex:0 0 auto;color:#71717a;font-size:.75rem;font-variant-numeric:tabular-nums}
+  .deck-card[data-depth]:not([data-depth="0"]) .deck-meta{visibility:hidden}
+  .deck-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;max-width:320px;margin:18px auto 0;padding:0 6px}
+  .deck-btn{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border:1px solid #e4e4e7;border-radius:999px;background:#fff;color:#52525b;cursor:pointer;transition:background .15s,color .15s,transform .1s}
+  .deck-btn:hover{background:#f4f4f5;color:#18181b}
+  .deck-btn:active{transform:translateY(1px)}
+  .deck-count{margin:0;color:#71717a;font-size:.75rem;font-variant-numeric:tabular-nums}
+  .deck-count b{color:#18181b;font-weight:500}
+  .deck-copy{min-width:0}
+  .deck-step{margin:0 0 8px;color:#965000;font-size:.69rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}
+  .deck-copy h4{margin:0 0 10px;color:var(--ink);font-size:clamp(1.3rem,2.4vw,1.85rem);font-weight:800;letter-spacing:-.035em;line-height:1.15}
+  .deck-copy > p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.65}
+  .deck-points{display:grid;gap:7px;margin:15px 0 18px;padding:0;list-style:none}
+  .deck-points li{position:relative;padding-left:17px;color:#344866;font-size:.79rem;line-height:1.45}
+  .deck-points li::before{content:"";position:absolute;top:.52em;left:0;width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .deck-open{display:inline-flex;align-items:center;gap:8px;color:#102142;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid rgba(16,33,66,.35);padding-bottom:3px}
+  .deck-open:hover{border-color:#102142}
+  .footnote{margin:18px 0 0;color:#7a8798;font-size:.72rem;line-height:1.6}
+  .footnote a{color:#5a6b85}
+
+  @media (max-width:960px){
+    .head{flex-direction:column;align-items:flex-start;gap:14px}
+    .head h2{font-size:clamp(1.9rem,7vw,2.6rem)}
+    .head > p{max-width:56ch}
+    .ac-grid{grid-template-columns:1fr}
+    .ac-photo{min-height:340px}
+    .deck-stage{grid-template-columns:1fr;gap:28px}
+    .deck{max-width:300px}
+    .toolkit-head{flex-direction:column;align-items:flex-start;gap:8px}
+    .head > p{font-size:.92rem}
+  }
+  @media (max-width:640px){
+    .ncs3d{padding:44px 0 56px}
+    .wrap{width:calc(100% - 32px)}
+    .head h2{font-size:1.9rem;letter-spacing:-.045em}
+    .ac-card{padding:18px}
+    .ac-thumb{height:170px}
+    .ac-actions{flex-direction:column;align-items:flex-start;gap:10px}
+    .ac-pill{width:100%;justify-content:center}
+    .ac-photo{min-height:300px}
+    .ac-caption{left:18px;right:18px;bottom:18px}
+    .ac-caption strong{font-size:1.35rem}
+    .toolkit{padding:18px;border-radius:18px}
+    .deck{max-width:280px}
+    .deck-nav{max-width:280px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .deck-card,.ac-card,.ac-item{transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body>
+<section class="ncs3d">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow"><i aria-hidden="true"></i>Career tools, source attached</p>
+        <h2>More than a list of job links.</h2>
+      </div>
+      <p>Prepare your application, then verify the actual vacancy on the National Career Service portal and the recruiting authority’s own notice.</p>
+    </div>
+
+    <div class="ac-grid">
+      <div class="ac-shell">
+        <article class="ac-card">
+          <p class="ac-kicker ac-item">Official service · independent tracker</p>
+          <h3 class="ac-title ac-item">One portal.<br>Three ways to get ready.</h3>
+          <p class="ac-desc ac-item">The National Career Service offers vacancies and career-support tools. Pick a tool below, see what it does, then open the official portal.</p>
+          <img class="ac-thumb ac-item" src="../../assets/generated/ncs-modi-style-700.webp" alt="" width="700" height="400">
+          <div class="ac-actions">
+            <a class="ac-link ac-item" href="https://ncs.gov.in/" target="_blank" rel="noopener">Try the portal →</a>
+            <a class="ac-pill ac-item" href="https://ncs.gov.in/job-listing?isGovernmentJob=true" target="_blank" rel="noopener">Find vacancies</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="ac-shell">
+        <figure class="ac-card ac-photo">
+          <div class="ac-photo-frame">
+            <img src="../../assets/ncs-launch-modi.jpg" alt="Prime Minister Narendra Modi dedicating the National Career Service portal at the 46th Indian Labour Conference, New Delhi, 20 July 2015" width="1280" height="584">
+            <span class="ac-badge ac-item">From the source archive <b>2015</b></span>
+          </div>
+          <figcaption class="ac-caption ac-item">
+            <strong>The NCS portal launch</strong>
+            <span>20 July 2015 · New Delhi</span>
+            <span class="ac-credit">Photo: Prime Minister’s Office · <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">GODL-India source and attribution ↗</a></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <section class="toolkit" aria-labelledby="p1-toolkit-heading">
+      <div class="toolkit-head">
+        <div>
+          <p class="toolkit-kicker">A useful next step</p>
+          <h3 id="p1-toolkit-heading">Choose a career-support tool</h3>
+        </div>
+        <p>Drag the top card or use the arrows. Select a service to see what it does and where to open it.</p>
+      </div>
+
+      <div class="deck-stage">
+        <div>
+          <div class="deck" id="deck" aria-label="NCS tool deck"></div>
+          <div class="deck-nav">
+            <button class="deck-btn" type="button" id="prev" aria-label="Previous tool">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <p class="deck-count"><b id="deck-index">01</b> / 03</p>
+            <button class="deck-btn" type="button" id="next" aria-label="Next tool">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="deck-copy" id="deck-copy">
+          <p class="deck-step" id="copy-step">01 · Measure</p>
+          <h4 id="copy-title">Start with your strengths.</h4>
+          <p id="copy-body">Check your current skill level before you shortlist a post. Use the result to decide what to practise next, not as proof of eligibility or a recruitment decision.</p>
+          <ul class="deck-points" id="copy-points"></ul>
+          <a class="deck-open" id="copy-link" href="https://ncs.gov.in/" target="_blank" rel="noopener">Open NCS resources <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <p class="footnote">Images are AI-generated illustrations in this site's editorial style. Tool names follow the official <a href="https://ncs.gov.in/" target="_blank" rel="noopener">National Career Service portal</a>. SarkariJobs+ is independent and is not affiliated with NCS or the Government of India.</p>
+    </section>
+  </div>
+</section>
+
+<script>
+(function () {
+  // --- Aceternity 3D Card mechanics (rotate container, lift CardItems on hover) ---
+  document.querySelectorAll('.ac-shell').forEach(function (shell) {
+    var card = shell.querySelector('.ac-card');
+    if (!card) return;
+    var items = card.querySelectorAll('.ac-item');
+    shell.style.perspective = '1000px';
+    card.style.transformStyle = 'preserve-3d';
+    items.forEach(function (item) { item.style.transformStyle = 'preserve-3d'; });
+    shell.addEventListener('mousemove', function (e) {
+      var r = card.getBoundingClientRect();
+      var x = (e.clientX - r.left - r.width / 2) / 25;
+      var y = (e.clientY - r.top - r.height / 2) / 25;
+      card.style.transform = 'rotateY(' + x.toFixed(2) + 'deg) rotateX(' + y.toFixed(2) + 'deg)';
+    });
+    shell.addEventListener('mouseenter', function () {
+      card.classList.add('ac-lift');
+    });
+    shell.addEventListener('mouseleave', function () {
+      card.classList.remove('ac-lift');
+      card.style.transform = 'rotateY(0deg) rotateX(0deg)';
+    });
+  });
+
+  // --- Kokonut Throw Deck (card face + stack mechanics, simplified spring) ---
+  var TOOLS = [
+    {
+      id: 'skill', step: '01 · Measure', title: 'Start with your strengths.',
+      subtitle: '01 · Employability Assessment', art: '../../assets/generated/guide-hub-study-900.webp',
+      body: 'Check your current skill level before you shortlist a post. Use the result to decide what to practise next, not as proof of eligibility or a recruitment decision.',
+      points: ['Use it for self-assessment', 'Compare the result with the notice', 'Keep the official job criteria first'],
+      linkText: 'Open NCS resources', href: 'https://ncs.gov.in/'
+    },
+    {
+      id: 'interview', step: '02 · Prepare', title: 'Practise the conversation.',
+      subtitle: '02 · Interview Coach', art: '../../assets/generated/ncs-students-style-900.webp',
+      body: 'Use interview preparation to organise your answers around the job, your experience and the selection process. It is practice support, not an official evaluation.',
+      points: ['Structure answers with examples', 'Read the selection stages first', 'Do not script a different identity'],
+      linkText: 'Open NCS career tools', href: 'https://ncs.gov.in/'
+    },
+    {
+      id: 'resume', step: '03 · Apply', title: 'Make the application legible.',
+      subtitle: '03 · AI Resume Builder', art: '../../assets/generated/ncs-resume-style-800.webp',
+      body: 'Build a recruiter-ready resume and review every detail against your certificates and the actual vacancy. A polished layout cannot replace eligibility.',
+      points: ['Match experience to the notice', 'Check names, dates and documents', 'Review the export before sharing'],
+      linkText: 'Open the AI Resume Builder on NCS', href: 'https://ncs.gov.in/cvbuilder'
+    }
+  ];
+
+  var deck = document.getElementById('deck');
+  var order = TOOLS.map(function (_, i) { return i; });
+  var cards = [];
+  var navIndex = document.getElementById('deck-index');
+  var copyStep = document.getElementById('copy-step');
+  var copyTitle = document.getElementById('copy-title');
+  var copyBody = document.getElementById('copy-body');
+  var copyPoints = document.getElementById('copy-points');
+  var copyLink = document.getElementById('copy-link');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function pose(depth) {
+    var tilt = [0, -2, 1.5][depth] || 0;
+    return 'translate3d(0,' + (depth * 9) + 'px,0) rotate(' + tilt + 'deg) scale(' + (1 - depth * 0.035) + ')';
+  }
+
+  function render() {
+    order.forEach(function (idx, depth) {
+      var card = cards[idx];
+      if (!card) return;
+      card.style.transform = pose(depth);
+      card.style.zIndex = String(order.length - depth);
+      card.dataset.depth = String(depth);
+      card.style.pointerEvents = depth === 0 ? 'auto' : 'none';
+      card.setAttribute('aria-hidden', depth === 0 ? 'false' : 'true');
+      card.tabIndex = depth === 0 ? 0 : -1;
+    });
+    var top = TOOLS[order[0]];
+    navIndex.textContent = String(order[0] + 1).padStart(2, '0');
+    copyStep.textContent = top.step;
+    copyTitle.textContent = top.title;
+    copyBody.textContent = top.body;
+    copyPoints.innerHTML = top.points.map(function (p) { return '<li>' + p + '</li>'; }).join('');
+    copyLink.innerHTML = top.linkText + ' <span aria-hidden="true">↗</span>';
+    copyLink.href = top.href;
+  }
+
+  TOOLS.forEach(function (tool, i) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'deck-card';
+    btn.dataset.state = 'rest';
+    btn.innerHTML = '<span class="deck-art"><img src="' + tool.art + '" alt="" width="900" height="514" loading="eager" decoding="async"></span>' +
+      '<span class="deck-meta"><span><b>' + tool.subtitle.split(' · ')[1] + '</b><span>' + tool.subtitle.split(' · ')[0] + ' · career tool</span></span><span class="deck-num">' + String(i + 1).padStart(2, '0') + '</span></span>';
+    btn.addEventListener('click', function () {
+      if (suppressClick) { suppressClick = false; return; }
+      if (order[0] === i) cycle(1);
+    });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); cycle(1); }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); cycle(-1); }
+    });
+    deck.appendChild(btn);
+    cards[i] = btn;
+  });
+
+  var animating = false;
+  var suppressClick = false;
+
+  function cycle(dir) {
+    if (animating || order.length < 2) return;
+    animating = true;
+    var topIdx = order[0];
+    var topCard = cards[topIdx];
+    var outX = dir > 0 ? 1 : -1;
+    if (!reduce) {
+      topCard.dataset.state = 'drag';
+      topCard.style.transform = 'translate3d(' + (outX * 130) + '%,-14%,0) rotate(' + (outX * 24) + 'deg) scale(1)';
+      topCard.style.opacity = '0';
+    }
+    setTimeout(function () {
+      order.shift();
+      order.push(topIdx);
+      topCard.style.transition = 'none';
+      topCard.style.opacity = '';
+      topCard.dataset.state = 'rest';
+      render();
+      requestAnimationFrame(function () {
+        topCard.style.transition = '';
+        render();
+        animating = false;
+      });
+    }, reduce ? 0 : 300);
+  }
+
+  document.getElementById('next').addEventListener('click', function () { cycle(1); });
+  document.getElementById('prev').addEventListener('click', function () { cycle(-1); });
+
+  // drag the top card; a short drag springs home, a long one throws it
+  deck.addEventListener('pointerdown', function (e) {
+    if (animating) return;
+    var top = cards[order[0]];
+    if (!top || e.target.closest('.deck-nav')) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    var rect = top.getBoundingClientRect();
+    var startX = e.clientX, startY = e.clientY, moved = false;
+    var base = { x: 0, y: 0 };
+    suppressClick = false;
+    top.setPointerCapture(e.pointerId);
+    top.dataset.state = 'drag';
+
+    function move(ev) {
+      if (ev.pointerId !== e.pointerId) return;
+      var dx = ev.clientX - startX, dy = ev.clientY - startY;
+      if (!moved) {
+        if (Math.hypot(dx, dy) < 5) return;
+        if (ev.pointerType !== 'mouse' && Math.abs(dy) > Math.abs(dx)) { cleanup(); return; }
+        moved = true;
+      }
+      base.x = dx; base.y = dy;
+      var rotate = Math.max(-1, Math.min(1, dx / rect.width)) * 18;
+      top.style.transform = 'translate3d(' + dx + 'px,' + dy + 'px,0) rotate(' + rotate + 'deg) scale(1)';
+    }
+    function up(ev) {
+      if (ev.pointerId !== e.pointerId) return;
+      cleanup();
+      if (!moved) return;
+      suppressClick = true;
+      if (Math.abs(base.x) > rect.width * 0.35) {
+        cycle(base.x > 0 ? 1 : -1);
+      } else {
+        top.dataset.state = 'rest';
+        top.style.transform = pose(0);
+      }
+    }
+    function cleanup() {
+      top.removeEventListener('pointermove', move);
+      top.removeEventListener('pointerup', up);
+      top.removeEventListener('pointercancel', up);
+    }
+    top.addEventListener('pointermove', move);
+    top.addEventListener('pointerup', up);
+    top.addEventListener('pointercancel', up);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
