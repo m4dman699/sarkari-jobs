@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:29:48.542Z",
+  "generatedAt": "2026-12-15T21:43:53.711Z",
   "total": 7,
   "jobs": [
     {
@@ -328,6 +328,14 @@
         {
           "url": "https://www.aiimsjodhpur.edu.in",
           "label": "Official Website"
+        },
+        {
+          "url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/advt-1-1.pdf",
+          "label": "Official notification PDF"
+        },
+        {
+          "url": "https://aiimsbhubaneswar.nic.in",
+          "label": "AIIMS Bhubaneswar official website"
         }
       ],
       "officialLink": "https://www.aiimsjodhpur.edu.in",
@@ -347,7 +355,8 @@
           "date": "2026-12-21",
           "dateText": "21 December 2026"
         }
-      ]
+      ],
+      "vacancies": "7"
     }
   ]
 }

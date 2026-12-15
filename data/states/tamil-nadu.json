@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:29:48.542Z",
-  "total": 31,
+  "generatedAt": "2026-12-15T21:43:53.711Z",
+  "total": 32,
   "jobs": [
     {
       "id": "aHR0cHM6Ly93d3cudG5wc2MuZ292LmluL0hvZC9SZWNydWl0bWVudFJlcXVpc2l0aW9uLmFzcHg",
@@ -231,6 +231,10 @@
         {
           "url": "https://www.tnrd.tn.gov.in",
           "label": "Apply Online"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf",
+          "label": "Chengalpattu Village Panchayat Secretary Notification PDF"
         }
       ],
       "officialLink": "https://www.tnrd.tn.gov.in",
@@ -255,7 +259,9 @@
           "date": "2026-12-18",
           "dateText": "18 December 2026"
         }
-      ]
+      ],
+      "vacancies": "52",
+      "notificationLink": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf"
     },
     {
       "id": "competitor-freejobalert-9b1c3a8af3127fa2",
@@ -996,6 +1002,49 @@
           "label": "Date of notice",
           "date": "2026-12-09",
           "dateText": "9 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-8ef3a7fe2d8ed46b",
+      "type": "job",
+      "title": "Kallakurichi District Fisheries Assistant Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "UPSC",
+      "state": "See linked notice",
+      "link": "https://kallakurichi.nic.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kallakurichi-district-fisheries-assistant-recruitment-2026-apply-offline-3090371",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "organization": "Kallakurichi District, Tamil Nadu",
+      "ageLimit": "Maximum 40 years for Adi Dravida, maximum 37 years for Backward Classes and Most Backward Classes",
+      "eligibility": "Must be able to read and write in Tamil, know swimming, fishing net weaving/mending, boat operation, and possess a preliminary swimming test certificate.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3c7e1249ffc03eb9ded908c236bd1996d/uploads/2026/12/17972253191137.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3c7e1249ffc03eb9ded908c236bd1996d/uploads/2026/12/17972253191137.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://kallakurichi.nic.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://kallakurichi.nic.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
         }
       ]
     }

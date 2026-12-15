@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:29:48.542Z",
-  "total": 20,
+  "generatedAt": "2026-12-15T21:43:53.711Z",
+  "total": 22,
   "jobs": [
     {
       "id": "competitor-freejobalert-cea874d3b6822dfe",
@@ -816,6 +816,107 @@
           "label": "Last Date for Submission of Applications",
           "date": "2026-12-18",
           "dateText": "18 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-f8d25ca59715db3b",
+      "type": "job",
+      "title": "SDO Asansol ASHA Worker Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://paschimbardhaman.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sdo-asansol-asha-worker-recruitment-2026-3090423",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "organization": "Office of the Sub-Divisional Officer, Asansol Sub-Division, Asansol, Paschim Bardhaman (SDO Asansol), West Bengal",
+      "ageLimit": "30 to 40 years for general candidates; 22 to 40 years for SC and ST candidates (as on 11 December 2026)",
+      "eligibility": "Madhyamik or equivalent pass from a board recognised by the Central or State Government. Candidates who did not pass Madhyamik or equivalent will also be considered. Higher qualification gets no extra weightage; Madhyamik marks are considered.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972509127172.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972509127172.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://paschimbardhaman.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://paschimbardhaman.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Last Date for Application Submission",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-183e197d07e6b336",
+      "type": "job",
+      "title": "M R Bangur Hospital Senior Resident Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.mrbangurhospital.org",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/m-r-bangur-hospital-senior-resident-non-bonded-recruitment-2026-3090415",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "organization": "M R Bangur Hospital & M R Bangur Super Speciality Hospital, Department of Health & Family Welfare, Kolkata, West Bengal",
+      "ageLimit": "Maximum 45 years (as on the date of appointment)",
+      "eligibility": "MS/DNB in General Surgery from a recognised university of India",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://mrbangurhospital.org/assets/upload/notice/1797246525_80ee1d70_Advt_SR_Surgery.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mrbangurhospital.org/assets/upload/notice/1797246525_80ee1d70_Advt_SR_Surgery.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.mrbangurhospital.org",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.mrbangurhospital.org",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date for Submission of Application (up to 4.00 pm)",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (01.00 pm)",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
         }
       ]
     }

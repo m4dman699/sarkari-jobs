@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:29:48.542Z",
-  "total": 4,
+  "generatedAt": "2026-12-15T21:43:53.711Z",
+  "total": 5,
   "jobs": [
     {
       "id": "competitor-freejobalert-e5878e4d52ad965f",
@@ -226,6 +226,54 @@
           "label": "Last date for online registration and application (17.00 hours)",
           "date": "2027-01-10",
           "dateText": "10 January 2027 (17:00 hours)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-d1d46723eabfd0ef",
+      "type": "job",
+      "title": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.megsoil.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mswwda-executive-engineer-contractual-recruitment-2026-3090431",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "organization": "Meghalaya State Watershed & Wasteland Development Agency (MSWWDA), Shillong",
+      "ageLimit": "Below 65 years",
+      "eligibility": "Retired State Government/Body officers who have held the rank of Executive Engineer and above",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://megsoil.gov.in/notice/2026-12-14-MSWWDA-ADB-14-84-727Megh%20soil%20advt.pdf",
+      "officialLinks": [
+        {
+          "url": "https://megsoil.gov.in/notice/2026-12-14-MSWWDA-ADB-14-84-727Megh%20soil%20advt.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.megsoil.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.megsoil.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        },
+        {
+          "label": "Date of Advertisement Notice",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Last Date for Submission (by 4:30 PM)",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:29:48.542Z",
-  "total": 5,
+  "generatedAt": "2026-12-15T21:43:53.711Z",
+  "total": 6,
   "jobs": [
     {
       "id": "competitor-freejobalert-8044cf354ba9cd04",
@@ -147,6 +147,54 @@
           "label": "Last date of application",
           "date": "2026-12-24",
           "dateText": "24.12.2026, 5:00 PM"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-49d4d6734989cdd4",
+      "type": "job",
+      "title": "GSL Consultant (R&D) Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.goashipyard.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gsl-consultant-r-d-recruitment-2026-3090388",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-14",
+      "publishedDate": "2026-12-14",
+      "organization": "Goa Shipyard Limited (GSL)",
+      "lastDate": "2026-12-28",
+      "vacancies": "01",
+      "ageLimit": "Upper age limit 63 years as on 30.11.2026",
+      "notificationLink": "https://goashipyard.in/storage/clients_logo/1797251171.pdf",
+      "officialLinks": [
+        {
+          "url": "https://goashipyard.in/storage/clients_logo/1797251171.pdf",
+          "label": "GSL Advt. No. 11/2026 notification PDF"
+        },
+        {
+          "url": "https://www.goashipyard.in",
+          "label": "Goa Shipyard Limited official website"
+        }
+      ],
+      "officialLink": "https://www.goashipyard.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-28",
+          "dateText": "28.12.2026"
+        },
+        {
+          "label": "Cut-off for upper age limit and experience",
+          "date": "2026-11-30",
+          "dateText": "30.11.2026"
+        },
+        {
+          "label": "Last date to receive hard copy with documents",
+          "date": "2026-12-28",
+          "dateText": "28.12.2026"
         }
       ]
     },
