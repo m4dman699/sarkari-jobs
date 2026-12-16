@@ -1,82 +1,7 @@
 {
-  "generatedAt": "2026-12-15T21:43:53.711Z",
+  "generatedAt": "2026-12-16T13:30:41.157Z",
   "total": 15,
   "jobs": [
-    {
-      "id": "competitor-freejobalert-69f5d7e00b3d0cfe",
-      "type": "job",
-      "title": "Assam Rifles 354 Technical & Tradesman Rally 2026",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Assam",
-      "link": "https://www.assamrifles.gov.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597",
-      "discoveredVia": "https://www.freejobalert.com/government-jobs/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-12",
-      "organization": "Office of the Directorate General Assam Rifles",
-      "publishedDate": "2026-11-12",
-      "openDate": "2026-11-15",
-      "lastDate": "2026-12-14",
-      "vacancies": "354",
-      "ageLimit": "18–23 / 18–25 Years, Trade-Wise",
-      "eligibility": "10th / 12th / ITI / Diploma / Degree, Trade-Wise",
-      "applicationFee": "Rs. 100 / Exempted",
-      "notificationLink": "https://www.assamrifles.gov.in/ar-recruitment-pdf-viewer/9004",
-      "officialLinks": [
-        {
-          "url": "https://www.assamrifles.gov.in/",
-          "label": "Official Website"
-        },
-        {
-          "url": "https://www.assamrifles.gov.in/ar-recruitment-pdf-viewer/9004",
-          "label": "Cancelled Notification PDF"
-        },
-        {
-          "url": "https://www.assamrifles.gov.in/ar-recruitment-pdf-viewer/8215",
-          "label": "Recruitment Notification"
-        }
-      ],
-      "officialLink": "https://www.assamrifles.gov.in/",
-      "milestones": [
-        {
-          "label": "Notification Date",
-          "date": "2026-11-03",
-          "dateText": "3 November 2026"
-        },
-        {
-          "label": "Age Calculation Date",
-          "date": "2026-07-01",
-          "dateText": "1 July 2026"
-        },
-        {
-          "label": "Application Start Date",
-          "date": "2026-11-15",
-          "dateText": "15 November 2026"
-        },
-        {
-          "label": "Application Last Date",
-          "date": "2026-12-14",
-          "dateText": "14 December 2026"
-        },
-        {
-          "label": "Online Application Start Date",
-          "date": "2026-11-15",
-          "dateText": "15 November 2026"
-        },
-        {
-          "label": "Last Date to Apply Online",
-          "date": "2026-12-14",
-          "dateText": "14 December 2026"
-        },
-        {
-          "label": "Recruitment Rally Start Date",
-          "date": "2027-01-18",
-          "dateText": "18 January 2027 Onwards (Tentative)"
-        }
-      ]
-    },
     {
       "id": "competitor-freejobalert-4f10cf86ed459a22",
       "type": "job",
@@ -108,6 +33,57 @@
           "label": "Last Date to Apply",
           "date": "2026-12-15",
           "dateText": "15.12.2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9869dbea231c182b",
+      "type": "job",
+      "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://recruitment.purabi.coop/jobs",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/wamul-recruitment-2026-assistant-sr-assistant-supervisor-3085024",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "organization": "West Assam Milk Producers' Cooperative Union Ltd. (WAMUL)",
+      "lastDate": "2026-12-15",
+      "vacancies": "3",
+      "notificationLink": "https://recruitment.purabi.coop/files/REOI_WAMUL_%20November%202026%20.pdf",
+      "officialLinks": [
+        {
+          "url": "https://recruitment.purabi.coop/jobs",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://recruitment.purabi.coop/files/REOI_WAMUL_%20November%202026%20.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://recruitment.purabi.coop",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://recruitment.purabi.coop/jobs",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026 (Assistant-I (Cattle Feed Plant)); 21 December 2026 (Sr. Assistant/Superv"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-11-25",
+          "dateText": "25.11.2026"
+        },
+        {
+          "label": "Last date to apply online",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026 (Assistant-I (Cattle Feed Plant)); 21 December 2026 (Sr. Assistant/Superv"
         }
       ]
     },

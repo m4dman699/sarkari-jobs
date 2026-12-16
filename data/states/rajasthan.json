@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T21:43:53.711Z",
-  "total": 7,
+  "generatedAt": "2026-12-16T13:30:41.157Z",
+  "total": 9,
   "jobs": [
     {
       "id": "competitor-sarkariresult-c61d8c707a4628c2",
@@ -357,6 +357,91 @@
         }
       ],
       "vacancies": "7"
+    },
+    {
+      "id": "competitor-freejobalert-c8dbffbd769d3e3f",
+      "type": "job",
+      "title": "ICAR-CAZRI Recruitment 2026 – Walkin for 24 Field Assistant, Young Professional and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://cazri.res.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/icar-cazri-recruitment-2026-field-assistant-young-professional-3090796",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "organization": "ICAR - Central Arid Zone Research Institute, CAZRI Road, Jodhpur - 342 003 (Rajasthan)",
+      "vacancies": "24",
+      "ageLimit": "Varies by post (as on the date of interview)",
+      "notificationLink": "https://cazri.res.in/English/jobs/1walk2-2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cazri.res.in/English/jobs/1walk2-2026.pdf",
+          "label": "ICAR-CAZRI Official Notification PDF"
+        },
+        {
+          "url": "https://cazri.res.in/",
+          "label": "ICAR-CAZRI Official Website"
+        }
+      ],
+      "officialLink": "https://cazri.res.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-28",
+          "dateText": "28-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e83b3dc8b59f639e",
+      "type": "job",
+      "title": "University of Rajasthan Project Assistant (Botany) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Rajasthan",
+      "link": "https://uniraj.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/university-of-rajasthan-project-assistant-botany-recruitment-2026-3090723",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "organization": "University of Rajasthan, Jaipur",
+      "ageLimit": "Maximum 50 years",
+      "eligibility": "Bachelor's degree in science from a recognized University OR three-year Diploma in Engineering and Technology",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://uniraj.ac.in/circular/notice/1529-15-12-2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://uniraj.ac.in/circular/notice/1529-15-12-2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://uniraj.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://uniraj.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Date of notice (signed)",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last date to email application (12:59 p.m.)",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        }
+      ]
     }
   ]
 }
