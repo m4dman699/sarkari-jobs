@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:30:41.157Z",
-  "total": 23,
+  "generatedAt": "2026-12-17T08:29:47.340Z",
+  "total": 24,
   "jobs": [
     {
       "id": "competitor-freejobalert-50989fb296a02d26",
@@ -969,6 +969,65 @@
           "label": "Closing date of online application (18:00 hrs)",
           "date": "2027-01-21",
           "dateText": "21 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-99c4bc52818f9d06",
+      "type": "job",
+      "title": "CMOH Purulia Recruitment 2026 – Apply Online for 9 Community Health Assistant, Block Data Manager Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.wbhealth.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cmoh-purulia-recruitment-2026-community-health-assistant-3091147",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Office of the Chief Medical Officer of Health, Purulia (CMOH Purulia), West Bengal",
+      "openDate": "2026-12-18",
+      "ageLimit": "Minimum 21 years maximum age limit 40 years (as on 1 April 2026)",
+      "eligibility": "Block Data Manager: Graduate with at least 1 year diploma course in Computer Application from a Govt. Registered Institution, computer knowledge and 3 years' Government or 5 years' private sector experience in data recording and data analysis. Community Health Assistant (Urban): ANM course (Indian Nursing Council recognised) or GNM course with WBNC registration certificate.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17974173856917.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17974173856917.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.wbhealth.gov.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://www.wbhealth.gov.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last Date of Online Registration",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        },
+        {
+          "label": "Last Date of Online Application",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
         }
       ]
     }

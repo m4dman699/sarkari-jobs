@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:30:41.157Z",
-  "total": 19,
+  "generatedAt": "2026-12-17T08:29:47.340Z",
+  "total": 21,
   "jobs": [
     {
       "id": "competitor-freejobalert-405c5565489b7146",
@@ -429,6 +429,59 @@
           "label": "Pay Exam Fee Last Date",
           "date": "2026-12-31",
           "dateText": "31/12/2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e849e4d0a148ee81",
+      "type": "job",
+      "title": "BASU Young Professional I Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.basu.org.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/basu-young-professional-i-yp-i-recruitment-2026-3091114",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Bihar Animal Sciences University, Patna (College of Fisheries, Kishanganj)",
+      "lastDate": "2027-01-04",
+      "vacancies": "1",
+      "ageLimit": "Minimum 21 years and maximum 45 years, with relaxation as per rules of the State Government and funding agency",
+      "notificationLink": "https://basu.org.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Young-Professional.pdf",
+      "officialLinks": [
+        {
+          "url": "https://basu.org.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Young-Professional.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.basu.org.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.basu.org.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Last date to email the application",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Attendance signing on interview day",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027, by 09:00 AM"
+        },
+        {
+          "label": "Job-specific interaction/personal interview",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027, from 10:00 AM onwards"
         }
       ]
     },
@@ -988,6 +1041,49 @@
           "label": "Walk-in Interview (09.30 AM)",
           "date": "2026-12-21",
           "dateText": "21 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-6f19fbdbd7fc1edc",
+      "type": "job",
+      "title": "Begusarai Collectorate Creche Worker Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://begusarai.nic.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/begusarai-collectorate-creche-worker-recruitment-2026-3091191",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Collectorate, Begusarai (Palna Ghar) (Begusarai Collectorate), Bihar",
+      "ageLimit": "Maximum 40 years (Unreserved category, Female) (as on date of publication of the advertisement)",
+      "eligibility": "Graduate pass, with 3 years of work experience with children in any institution, school, anganwadi, play school or similar",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/12/17974216309699.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/12/17974216309699.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://begusarai.nic.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://begusarai.nic.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Last Date for Application by Email (till 05:00 PM)",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
         }
       ]
     }

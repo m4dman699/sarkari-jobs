@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:30:41.157Z",
-  "total": 11,
+  "generatedAt": "2026-12-17T08:29:47.340Z",
+  "total": 12,
   "jobs": [
     {
       "id": "competitor-freejobalert-bc75a2349aa236b2",
@@ -155,6 +155,59 @@
           "label": "Last Date to Apply Online",
           "date": "2026-12-23",
           "dateText": "23 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-53428226c6dca5da",
+      "type": "job",
+      "title": "CGPSC Recruitment 2026 – Apply Online for 341 Subedar / Sub Inspector Cadre / Platoon Commander Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Police",
+      "state": "Chhattisgarh",
+      "link": "https://www.psc.cg.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cgpsc-subedar-sub-inspector-cadre-platoon-commander-recruitment-2026-3091131",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Chhattisgarh Public Service Commission (CGPSC), Nava Raipur Atal Nagar",
+      "openDate": "2026-12-21",
+      "lastDate": "2026-12-26",
+      "eligibility": "As per original advertisement 02/2024",
+      "notificationLink": "https://psc.cg.gov.in/PDFs/Notifications/SUBEDAR,_SUB_INSPECTOR_CADRE_&_PLATOON_COMMANDER_RECRUITMENT-2024_MAINS_ONLINE_APPLICATION_DATE_EXTEND_NOTIFICATION%20%20(16-12-2026).pdf",
+      "officialLinks": [
+        {
+          "url": "https://psc.cg.gov.in/PDFs/Notifications/SUBEDAR,_SUB_INSPECTOR_CADRE_&_PLATOON_COMMANDER_RECRUITMENT-2024_MAINS_ONLINE_APPLICATION_DATE_EXTEND_NOTIFICATION%20%20(16-12-2026).pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.psc.cg.gov.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://www.psc.cg.gov.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-16",
+          "dateText": "16 December 2026"
+        },
+        {
+          "label": "Online Application Last Date (11:59 PM)",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026"
         }
       ]
     },

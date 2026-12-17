@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:30:41.157Z",
-  "total": 30,
+  "generatedAt": "2026-12-17T08:29:47.340Z",
+  "total": 33,
   "jobs": [
     {
       "id": "aHR0cHM6Ly91cHBzYy51cC5uaWMuaW4vQ2FuZGlkYXRlUGFnZXMvTm90aWZpY2F0aW9ucy5hc3B4",
@@ -10,19 +10,6 @@
       "category": "Judiciary",
       "state": "Uttar Pradesh",
       "link": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
-      "type": "job",
-      "title": "Recruitment Comp. Operator",
-      "source": "UP Police",
-      "category": "Police",
-      "state": "Uttar Pradesh",
-      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -581,6 +568,59 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-af9ecb210c5ac345",
+      "type": "job",
+      "title": "ECHS Recruitment 2026 – Apply Offline for 4 Officer-in-Charge, Medical Specialist and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.echs.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-officer-in-charge-medical-specialist-3086953",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-03",
+      "publishedDate": "2026-12-02",
+      "organization": "Ex-Servicemen Contributory Health Scheme (ECHS), Ministry of Defence, Lucknow, Uttar Pradesh",
+      "eligibility": "Qualification criteria for each post are given on the ECHS website www.echs.gov.in; not printed in the notice",
+      "notificationLink": "https://www.echs.gov.in/assets/advertisement/DocScanner%20Nov%2020,%202026%201-48%20PM_removed.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.echs.gov.in/assets/advertisement/DocScanner%20Nov%2020,%202026%201-48%20PM_removed.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.echs.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.echs.gov.in/assets/advertisement/STN%20HQ%20CLEMENT%20TOWN.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.echs.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-11-25",
+          "dateText": "25 November 2026"
+        },
+        {
+          "label": "Last Date of Receipt of Application",
+          "date": "2026-12-05",
+          "dateText": "5 December 2026"
+        }
+      ],
+      "lastDate": "2026-12-31",
+      "vacancies": "4",
+      "ageLimit": "Varies by post"
+    },
+    {
       "id": "competitor-freejobalert-24c2e76c27ef3a04",
       "type": "job",
       "title": "KMCLU Recruitment 2026 – Apply Online for 9 Assistant Professor Posts",
@@ -687,6 +727,19 @@
       ]
     },
     {
+      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
+      "type": "job",
+      "title": "Recruitment Comp. Operator",
+      "source": "UP Police",
+      "category": "Police",
+      "state": "Uttar Pradesh",
+      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
       "id": "competitor-freejobalert-20fab1d89823ee36",
       "type": "job",
       "title": "District Basic Education Officer, Jhansi Recruitment 2026 – Apply Offline for 6 Accountant, Part-time Teacher and More Posts",
@@ -737,52 +790,6 @@
           "label": "Last Date for Receipt of Application (05:00 PM)",
           "date": "2026-12-11",
           "dateText": "11 December 2026"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-af9ecb210c5ac345",
-      "type": "job",
-      "title": "ECHS Recruitment 2026 – Apply Offline for 4 Officer-in-Charge, Medical Specialist and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.echs.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/echs-recruitment-2026-officer-in-charge-medical-specialist-3086953",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-03",
-      "publishedDate": "2026-12-02",
-      "organization": "Ex-Servicemen Contributory Health Scheme (ECHS), Ministry of Defence, Lucknow, Uttar Pradesh",
-      "eligibility": "Qualification criteria for each post are given on the ECHS website www.echs.gov.in; not printed in the notice",
-      "notificationLink": "https://www.echs.gov.in/assets/advertisement/DocScanner%20Nov%2020,%202026%201-48%20PM_removed.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.echs.gov.in/assets/advertisement/DocScanner%20Nov%2020,%202026%201-48%20PM_removed.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.echs.gov.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.echs.gov.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-05",
-          "dateText": "5 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-11-25",
-          "dateText": "25 November 2026"
-        },
-        {
-          "label": "Last Date of Receipt of Application",
-          "date": "2026-12-05",
-          "dateText": "5 December 2026"
         }
       ]
     },
@@ -1474,6 +1481,151 @@
           "label": "Last date for submission of application (till 05:00 PM)",
           "date": "2026-12-28",
           "dateText": "28 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-58d86424222bcc87",
+      "type": "job",
+      "title": "PGICH Noida Faculty Recruitment 2026 – Apply Online for 74 Professor, Associate & Assistant Professor Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://www.pgich.edu.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pgich-noida-faculty-recruitment-2026-3090913",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Post Graduate Institute of Child Health (PGICH Noida), Noida, Uttar Pradesh",
+      "eligibility": "As per MCI/NMC norms for faculty positions",
+      "applicationFee": "for PGICH Noida Recruitment 2027? The non-refundable processing fee is Rs. 5000 for UR and Rs. 3500 for SC/ST/OBC/EWS, paid by Demand Draft payable at Noida. Q10. What is the",
+      "notificationLink": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
+          "label": "Detailed Notification PDF"
+        },
+        {
+          "url": "https://www.pgich.edu.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.pgich.edu.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Last Date of Receipt of Applications (by email)",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027 (5:00 PM)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c3014c5d71c4a231",
+      "type": "job",
+      "title": "ECC Junior Research Assistant (Physics) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.ecc.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ecc-junior-research-assistant-jra-recruitment-2026-3091170",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Ewing Christian College (ECC), Prayagraj, Uttar Pradesh",
+      "ageLimit": "Maximum 28 years (as on 1 April 2026)",
+      "eligibility": "High Academic Attainment with M.Sc. (Physics) and First Class in Graduate and Post Graduate Examinations",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.eccprayagraj.org/uploads/notices/Date%20extend%20to%20send%20resume%20for%20the%20post%20of%20Junior%20Research%20Assistant%20-XatJwR.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.eccprayagraj.org/uploads/notices/Date%20extend%20to%20send%20resume%20for%20the%20post%20of%20Junior%20Research%20Assistant%20-XatJwR.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.ecc.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.ecc.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-11",
+          "dateText": "11 December 2026"
+        },
+        {
+          "label": "Last Date to Send Application by Email (extended)",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-22469a761d623d62",
+      "type": "job",
+      "title": "JNMC AMU Senior Resident (Radiodiagnosis) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://careers.amuonline.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jnmc-amu-senior-resident-radiodiagnosis-recruitment-2026-3091042",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Jawaharlal Nehru Medical College, Aligarh Muslim University, Aligarh (JNMC AMU), Uttar Pradesh",
+      "eligibility": "As per NMC norms/Residency Scheme, adopted by AMU",
+      "notificationLink": "https://api.amu.ac.in/storage/file/8003/jobs/1797407109.pdf",
+      "officialLinks": [
+        {
+          "url": "https://api.amu.ac.in/storage/file/8003/jobs/1797407109.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://careers.amuonline.ac.in",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.amu.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://careers.amuonline.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last Date for Online Application (upto 11:59 P.M.)",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Last Date for Hard Copy Submission (not received after 04:00 p.m.)",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
         }
       ]
     }

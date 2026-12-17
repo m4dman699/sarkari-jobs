@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:30:41.157Z",
-  "total": 9,
+  "generatedAt": "2026-12-17T08:29:47.340Z",
+  "total": 10,
   "jobs": [
     {
       "id": "competitor-freejobalert-fa0f5a71982585c9",
@@ -310,6 +310,55 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-cce5b38cbf2d8aa2",
+      "type": "job",
+      "title": "APSRTC Medical Officer Recruitment 2026 – Apply Offline for 7 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.apsrtc.ap.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/apsrtc-medical-officer-general-recruitment-2026-3091199",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Andhra Pradesh Public Transport Department (Andhra Pradesh State Road Transport Corporation)",
+      "lastDate": "2026-12-29",
+      "vacancies": "7",
+      "ageLimit": "Must not be above 34 years of age as on 1st July, 2026",
+      "applicationFee": "Rs.400/- by Demand Draft",
+      "notificationLink": "https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.apsrtc.ap.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf",
+          "label": "APSRTC Medical Officer (General) Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.apsrtc.ap.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-29",
+          "dateText": "29.12.2026, 05:30 p.m. (receipt of application)"
+        },
+        {
+          "label": "Notification date",
+          "date": "2026-12-15",
+          "dateText": "15.12.2026"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2026-12-29",
+          "dateText": "29.12.2026, 05:30 p.m."
+        }
+      ]
+    },
+    {
       "id": "competitor-freejobalert-6f80a718724f3c1b",
       "type": "job",
       "title": "Visakhapatnam District Court Head Clerk Recruitment 2026 – Apply Offline",
@@ -479,6 +528,14 @@
         },
         {
           "url": "https://www.ccras.nic.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://ouat.ac.in/wp-content/uploads/2026/12/SRF-NICRA.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ouat.ac.in",
           "label": "Official Website"
         }
       ],
