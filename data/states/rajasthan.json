@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:29:47.340Z",
-  "total": 9,
+  "generatedAt": "2026-12-18T08:19:57.676Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-sarkariresult-c61d8c707a4628c2",
@@ -145,6 +145,48 @@
           "label": "Last Date to Apply",
           "date": "2027-01-01",
           "dateText": "1 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-728dc876873b3cda",
+      "type": "job",
+      "title": "CURAJ Junior Research Fellow (Physics) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.curaj.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/curaj-junior-research-fellow-jrf-recruitment-2026-3091463",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "organization": "Central University of Rajasthan",
+      "lastDate": "2027-01-04",
+      "vacancies": "1",
+      "notificationLink": "https://curaj.ac.in/public/files/Advertisement%20for%20a%20position%20of%20one%20Junior%20Research%20Fellow%20(JRF)%20under%20an%20ANRF-funded%20research%20project%20in%20the%20Department%20of%20Physics.pdf",
+      "officialLinks": [
+        {
+          "url": "https://curaj.ac.in/public/files/Advertisement%20for%20a%20position%20of%20one%20Junior%20Research%20Fellow%20(JRF)%20under%20an%20ANRF-funded%20research%20project%20in%20the%20Department%20of%20Physics.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.curaj.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.curaj.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-04",
+          "dateText": "Within 21 days from the date of advertisement (4 January 2027)"
+        },
+        {
+          "label": "Date of advertisement",
+          "date": "2026-12-14",
+          "dateText": "14-12-2026"
         }
       ]
     },
@@ -440,6 +482,64 @@
           "label": "Last date to email application (12:59 p.m.)",
           "date": "2026-12-31",
           "dateText": "31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ad54479c0927febe",
+      "type": "job",
+      "title": "RSSB Computer Instructor DV Notice 2026 Released - Check Candidates List & Physical DV Date",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Defence",
+      "state": "See linked notice",
+      "link": "https://rssb.rajasthan.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/rssb-computer-instructor-dv-notice-2026-3086864",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "organization": "RSSB Computer Instructor DV Notice 2026 Released - Check Candidates List & Physical DV Date",
+      "examDate": "2026-08-23",
+      "resultDate": "2026-11-04",
+      "vacancies": "3,951",
+      "eligibility": "Degree and All Applicable Marksheets",
+      "officialLinks": [
+        {
+          "url": "https://rssb.rajasthan.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://rssb.rajasthan.gov.in/storage/news_item/1797422080.pdf",
+          "label": "RSSB Basic and Senior Computer Instructor Last Chance DV Notice PDF"
+        }
+      ],
+      "officialLink": "https://rssb.rajasthan.gov.in/",
+      "milestones": [
+        {
+          "label": "Written Examination Dates",
+          "date": "2026-08-23",
+          "dateText": "22 and 23 August 2026"
+        },
+        {
+          "label": "Written Result Date",
+          "date": "2026-11-04",
+          "dateText": "4 November 2026"
+        },
+        {
+          "label": "Physical DV Starting Date",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Written Examination",
+          "date": "2026-08-23",
+          "dateText": "22–23 August 2026"
+        },
+        {
+          "label": "Written Result and DV Shortlist",
+          "date": "2026-11-04",
+          "dateText": "4 November 2026"
         }
       ]
     }

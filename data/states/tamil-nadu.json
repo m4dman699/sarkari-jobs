@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:29:47.340Z",
-  "total": 29,
+  "generatedAt": "2026-12-18T08:19:57.676Z",
+  "total": 30,
   "jobs": [
     {
       "id": "aHR0cHM6Ly93d3cudG5wc2MuZ292LmluL0hvZC9SZWNydWl0bWVudFJlcXVpc2l0aW9uLmFzcHg",
@@ -889,6 +889,59 @@
           "label": "Notification Date",
           "date": "2026-12-11",
           "dateText": "11 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-19d5720856c59456",
+      "type": "job",
+      "title": "NIOT Recruitment 2026 – Apply Online for 19 Project Engineer, Technical Associate Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.niot.res.in/recruitment_details.php",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/niot-recruitment-2026-project-engineer-and-technical-associate-3091459",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-17",
+      "publishedDate": "2026-12-17",
+      "organization": "National Institute of Ocean Technology (NIOT), Chennai, Tamil Nadu",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Project Engineer posts: M.E/M.Tech, B.E/B.Tech or Master's/M.Sc in the post's discipline with not less than 60% marks (Project Engineer-II also needs three years' experience); Technical Associate-I: B.Sc. Chemistry/Environmental Science with not less than 60% marks.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.niot.res.in/media/Recruitment/CSR_Advertisement_No_07_202620261217170139.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.niot.res.in/media/Recruitment/CSR_Advertisement_No_07_202620261217170139.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.niot.res.in/recruitment_details.php",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://www.niot.res.in/recruitment_details.php",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Last Date for Online Applications",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Interview reporting 8.30 AM - Project Engineer-II (Civil)",
+          "date": "2027-01-27",
+          "dateText": "27 January 2027"
+        },
+        {
+          "label": "Interview reporting 8.30 AM - Project Engineer-I (Civil)",
+          "date": "2027-01-28",
+          "dateText": "28 January 2027"
         }
       ]
     }

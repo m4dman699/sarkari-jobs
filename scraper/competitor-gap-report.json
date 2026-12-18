@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-17T08:29:52.515Z",
+  "generatedAt": "2026-12-18T08:20:02.832Z",
   "durationSeconds": 5,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 2174,
-    "jobs": 1036,
-    "admitCards": 304,
-    "results": 834,
-    "jobsMissingPublicationDate": 148,
-    "jobsMissingClosingDate": 596,
-    "jobsMissingOrganization": 172,
-    "jobsMissingVacancies": 438,
+    "total": 2190,
+    "jobs": 1026,
+    "admitCards": 308,
+    "results": 856,
+    "jobsMissingPublicationDate": 147,
+    "jobsMissingClosingDate": 586,
+    "jobsMissingOrganization": 171,
+    "jobsMissingVacancies": 431,
     "jobsMissingEligibility": 547,
-    "jobsMissingApplicationFee": 695,
+    "jobsMissingApplicationFee": 692,
     "jobsMissingOfficialLink": 0,
-    "admitCardsMissingPublishedDate": 30,
-    "resultsMissingPublishedDate": 69,
-    "resultsMissingResultDate": 408
+    "admitCardsMissingPublishedDate": 29,
+    "resultsMissingPublishedDate": 71,
+    "resultsMissingResultDate": 418
   },
   "after": {
-    "total": 2218,
-    "jobs": 1055,
-    "admitCards": 309,
-    "results": 854,
-    "jobsMissingPublicationDate": 146,
-    "jobsMissingClosingDate": 585,
-    "jobsMissingOrganization": 170,
-    "jobsMissingVacancies": 432,
-    "jobsMissingEligibility": 562,
-    "jobsMissingApplicationFee": 713,
+    "total": 2234,
+    "jobs": 1057,
+    "admitCards": 314,
+    "results": 863,
+    "jobsMissingPublicationDate": 145,
+    "jobsMissingClosingDate": 592,
+    "jobsMissingOrganization": 169,
+    "jobsMissingVacancies": 442,
+    "jobsMissingEligibility": 565,
+    "jobsMissingApplicationFee": 714,
     "jobsMissingOfficialLink": 0,
-    "admitCardsMissingPublishedDate": 30,
-    "resultsMissingPublishedDate": 69,
-    "resultsMissingResultDate": 416
+    "admitCardsMissingPublishedDate": 29,
+    "resultsMissingPublishedDate": 70,
+    "resultsMissingResultDate": 419
   },
   "imported": {
-    "job": 50,
-    "admit-card": 5,
-    "result": 20
+    "job": 63,
+    "admit-card": 6,
+    "result": 7
   },
-  "matchedExisting": 37,
-  "filledItems": 17,
+  "matchedExisting": 31,
+  "filledItems": 18,
   "removedStale": 0,
-  "removedUncertain": 29,
+  "removedUncertain": 30,
   "skippedClosed": 1,
   "removedNavigation": 2,
   "removalLog": [
@@ -65,187 +65,192 @@
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "IOCL Apprentice Online Form 2026 (500 Vacancy)"
+      "title": "DMET Odisha Assistant Professor Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Great Sherlock EFMS Electrical Safety Officer Recruitment 2026 – Apply Online"
+      "title": "DIS Uttar Dinajpur Recruitment 2026 – Walkin for 12 Guest Teacher, Group C and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "TMC Senior Resident (Pathology) Recruitment 2026 – Walkin"
+      "title": "Seraikela-Kharsawan Civil Court Assistant Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "MILIT Recruitment 2026 – Apply Online for 9 Adjunct Faculty Posts"
+      "title": "APS Pithoragarh PGT Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "JKSSB Recruitment 2027 – Apply Online for 178 Driver, ANM and More Posts"
+      "title": "Satara DCCB Data Protection Officer Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline"
+      "title": "AJNIFM Ayurvedic Doctor Recruitment 2027 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "MAMC Recruitment 2026 – Apply Online for 10 DEO, MTS and More Posts"
+      "title": "Visakhapatnam District Court Head Clerk Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "ICAR-IISS Young Professional II Recruitment 2026 – Walkin"
+      "title": "Collector Office Sukma Data Entry Operator Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Udupi District Health and Family Welfare Office Pharmacy Officer Recruitment 2026 – Walkin"
+      "title": "NTA Invigilator Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "UBKV Research Scholar (Seed Science and Technology) Recruitment 2026 – Walkin"
+      "title": "PM SHRI KV Sector-24 Noida Recruitment 2026 – Walkin for 2 TGT and Vocational Trainer Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Jadavpur University Project Associate I Recruitment 2026 – Walkin"
+      "title": "IPGME&R Recruitment 2026 – Apply Offline for 2 Junior Staff Nurse, Lab Attendant Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Collectorate Munger PDS Dealer Recruitment 2026 – Apply Offline for 41 Posts"
+      "title": "PM SHRI Primary School Kanya Ashram Badegumiyapal Music Instructor Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "District Basic Education Officer, Jhansi Recruitment 2026 – Apply Offline for 6 Accountant, Part-time Teacher and More P"
+      "title": "INST Junior Research Fellow (JRF) Recruitment 2026 – Walk-in"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "MPDNLU Recruitment 2026 – Apply Online for 5 Research Assistant, Research Associate and More Posts"
+      "title": "MVH Junior Resident (MBBS) Recruitment 2026 – Walk-in for 6 Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Bhadradri Kothagudem District Court Recruitment 2026 – Apply Offline for 5 Process Server, Office Subordinate Posts"
+      "title": "NISD Consultant Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "IMU Design Engineer Recruitment 2026 – Apply Online"
+      "title": "ANGRAU Part time Medical Officer Recruitment 2026 – Walk-in"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts"
+      "title": "Embassy of India Marketing Assistant (Commercial wing) Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "NEHU JRF Recruitment 2026 – Apply Online"
+      "title": "AUS Multi-Tasking Staff Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DFSL Maharashtra Recruitment 2026 – Apply Online for 2 Scientific Officer, Scientific Assistant Posts"
+      "title": "NHM DNH & DD Recruitment 2026 – Walkin for 3 Audiologist, Psychologist and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "RMLIMS Recruitment 2026 – Walkin for 7 Assistant Engineer, Junior Engineer Posts"
+      "title": "KGMU Project Technical Support I Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "NIT Nagaland Centre In-Charge Recruitment 2026 – Apply Online"
+      "title": "Mayiladuthurai District Non-official Member Recruitment 2026 – Apply Offline for 13 Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Office of the Collector Bhadradri Kothagudem District Road Safety Coordinator Recruitment 2026 – Apply Offline"
+      "title": "BMC Recruitment 2026 – Apply Offline for 19 Medical Officer, Gynaecologist and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "UBKV Project Fellow (Plant Pathology) Recruitment 2026 – Walkin"
+      "title": "NDUAT Guest Faculty (Veterinary Science & Animal Husbandry) Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DFO Kendujhar Legal Expert Recruitment 2026 – Apply Online"
+      "title": "NCCS Recruitment 2026 – Apply Offline for 4 Junior Telecom Officer, Junior Engineer Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "KRCL Recruitment 2026 – Walkin for 2 Junior Technical Assistant / Design and Drawing Posts"
+      "title": "NIT Warangal Visiting Assistant Professor Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "WCCB Recruitment 2026 – Apply Offline for 2 Hindi Consultant, IT Consultant and More Posts"
+      "title": "CCSU Junior Research Assistant Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DFO Kendujhar Wildlife Veterinary Surgeon Recruitment 2026 – Apply Online"
+      "title": "MDU Rohtak Recruitment 2026 – Walkin for 13 PRT, TGT Mathematics and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "NEIGRIHMS Recruitment 2026 – Walkin for 2 Project Research Scientist, Project Technical Posts"
+      "title": "ANGRAU Senior Research Fellow (SRF) Recruitment 2026 – Walk-in"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DRDO NSTL Apprentice Recruitment 2026 – Apply Online for 42 Technician, Graduate Apprentice Posts"
+      "title": "BRIC-THSTI Recruitment 2026 – Walkin for 3 Junior Resident, Consultant and More Posts"
+    },
+    {
+      "reason": "stale competitor job without dates",
+      "type": "job",
+      "publisher": "FreeJobAlert",
+      "title": "Delhi Labour Department Recruitment 2026 – Apply for 08 Joint Labour Commissioner Posts"
     }
   ],
   "detailPages": {
     "targets": 101,
-    "fetched": 94,
-    "cacheHits": 7
+    "fetched": 99,
+    "cacheHits": 2
   },
   "remainingGaps": {
     "jobsMissingDate": [
       "Notifications & Practice Directions",
       "Notification regarding Arrangement of Mentioning and Hearing of Urgent Matters during Winter Vacation - 2026. Download PDF (5.58 MB)",
-      "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT). Download PDF (2.57 MB)",
       "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT).Download PDF 2.57 MB",
       "Click to view current posts",
       "CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026.",
@@ -262,12 +267,12 @@
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
       "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026"
+      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026",
+      "Recruitment of Drug Inspector Advt.No.-12/2025"
     ],
     "jobsMissingClosingDate": [
       "Notifications & Practice Directions",
       "Notification regarding Arrangement of Mentioning and Hearing of Urgent Matters during Winter Vacation - 2026. Download PDF (5.58 MB)",
-      "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT). Download PDF (2.57 MB)",
       "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT).Download PDF 2.57 MB",
       "Click to view current posts",
       "CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026.",
@@ -284,14 +289,14 @@
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
       "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026",
-      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026"
+      "Recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026",
+      "Recruitment of Drug Inspector Advt.No.-12/2025"
     ],
     "jobsMissingOrganization": [
       "Economics & Statistics - Notification - Engagement of one Consultant on Contract basis - Applications from the retired Officials - Called for - Reg.",
       "Welfare of Backward Classes & Minorities - Applications for engaging Consultant on Contract basis from the Retired Officials - Called for - Reg.",
       "Notifications & Practice Directions",
       "Notification regarding Arrangement of Mentioning and Hearing of Urgent Matters during Winter Vacation - 2026. Download PDF (5.58 MB)",
-      "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT). Download PDF (2.57 MB)",
       "Vacancy Circular for the posts of Member (Judicial) and Member (Technical) in Customs, Excise and Service Tax Appellate Tribunal (CESTAT).Download PDF 2.57 MB",
       "Click to view current posts",
       "CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026.",
@@ -306,11 +311,10 @@
       "Recruitment of Assistant Professor in Medical Colleges(Super Specialist)Department Advt.No.-07/2026",
       "Recruitment of Jharkhand Combined Civil Services Examination (Backlog)-2025 Advt.No.-05/2026",
       "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Regular), Advt.No.-04/2026",
-      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026"
+      "Recruitment of Lecturer in Govt. Polytechnic/Govt. Women's Polytechnic(Backlog),Advt.No.-03/2026",
+      "Recruitment of Assistant Professor in Government Engineering colleges (Backlog),Advt.No.-02/2026"
     ],
     "jobsMissingVacancies": [
-      "DPO Mirzapur Anganwadi Sahayika Recruitment 2026 – Apply Online for 167 Posts",
-      "BAU Sabour Start-up Cell Coordinator Recruitment 2026 – Apply Online",
       "OFBL Danger Building Worker Recruitment 2026 – Apply Offline for 70 Posts",
       "Akola Nagar Parishad Recruitment 2026 – Apply Online for 103 Peon, Driver and More Posts",
       "Kerala State Lotteries Panel Artist Recruitment 2026 – Apply Offline",
@@ -328,7 +332,9 @@
       "KEA Recruitment 2026 – Apply Online for 38 Sericulture Inspector, Marketing Overseer Posts",
       "NHSRC Finance Analyst Recruitment 2026 – Apply Online",
       "UPTET February 2027 Exam Online Form 2026",
-      "MLBGGC Principal Recruitment 2026 – Apply Online"
+      "MLBGGC Principal Recruitment 2026 – Apply Online",
+      "DU Non Teaching Recruitment 2026 - Apply Online for 112 Technical Assistant and Laboratory Assistant Posts",
+      "ICDS Magarlod Anganwadi Worker Recruitment 2026 – Apply Online"
     ],
     "jobsMissingOfficialLink": []
   },
