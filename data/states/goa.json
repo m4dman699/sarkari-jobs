@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:19:57.676Z",
+  "generatedAt": "2026-12-19T07:58:05.562Z",
   "total": 5,
   "jobs": [
     {
@@ -179,6 +179,14 @@
         {
           "url": "https://dcngoa.dcourts.gov.in/",
           "label": "North Goa DLSA Official Website"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0451e6d6e679953c6311757004d8cb/uploads/2026/12/2026121825.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ecourts.warangal.in",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://dcngoa.dcourts.gov.in/",
@@ -198,7 +206,8 @@
           "date": "2026-12-31",
           "dateText": "31/12/2026 by 05.00 p.m."
         }
-      ]
+      ],
+      "applicationFee": "is mentioned in the notification"
     },
     {
       "id": "competitor-freejobalert-c43eda8ca181003a",

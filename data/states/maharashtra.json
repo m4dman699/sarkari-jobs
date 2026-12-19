@@ -1,62 +1,48 @@
 {
-  "generatedAt": "2026-12-18T08:19:57.676Z",
-  "total": 31,
+  "generatedAt": "2026-12-19T07:58:05.562Z",
+  "total": 32,
   "jobs": [
     {
-      "id": "competitor-freejobalert-9bd636be9dc3d816",
+      "id": "competitor-freejobalert-eba44634bce3a6eb",
       "type": "job",
-      "title": "Akola Nagar Parishad Recruitment 2026 – Apply Online for 103 Peon, Driver and More Posts",
+      "title": "NFDC Electrician – Electrical, Plumbing & Basic Civil Maintenance Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
       "publisher": "FreeJobAlert",
       "category": "Government jobs",
       "state": "See linked notice",
-      "link": "https://akola.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/akola-nagar-parishad-recruitment-2026-peon-driver-fitter-3084817",
+      "link": "https://nfdcindia.com",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nfdc-electrician-electrical-plumbing-basic-civil-recruitment-2026-3091785",
       "discoveredVia": "https://www.freejobalert.com/feed/",
       "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-26",
-      "publishedDate": "2026-11-26",
-      "organization": "Municipal Council Administration (Nagar Parishad Prashasan), Collector Office, Akola (Akola Nagar Parishad), Maharashtra",
-      "openDate": "2026-11-26",
-      "lastDate": "2026-12-17",
-      "eligibility": "10th, B.Sc, Graduate, ITI, depending on the post",
-      "notificationLink": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "National Film Development Corporation Ltd. (NFDC), Mumbai, Maharashtra",
+      "lastDate": "2026-12-27",
+      "ageLimit": "Maximum 30 years",
+      "eligibility": "10th passed; valid Tamil Nadu Government Electrical Contractor/Supervisor/Workman competency licence, preferably a Tamil Nadu Government 'B' Grade Electrical Licence",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://nfdcindia.com/nfdcapi/apifile/1797513445817_8377291.pdf",
       "officialLinks": [
         {
-          "url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
+          "url": "https://nfdcindia.com/nfdcapi/apifile/1797513445817_8377291.pdf",
           "label": "Official Notification PDF"
         },
         {
-          "url": "https://akola.gov.in",
+          "url": "https://nfdcindia.com",
           "label": "Apply Online"
         }
       ],
-      "officialLink": "https://akola.gov.in",
+      "officialLink": "https://nfdcindia.com",
       "milestones": [
         {
-          "label": "Start Date",
-          "date": "2026-11-26",
-          "dateText": "26 November 2026"
-        },
-        {
           "label": "Last Date",
-          "date": "2026-12-17",
-          "dateText": "17 December 2026"
+          "date": "2026-12-27",
+          "dateText": "27 December 2026"
         },
         {
-          "label": "Date of advertisement",
-          "date": "2026-11-25",
-          "dateText": "25 November 2026"
-        },
-        {
-          "label": "Online application last date",
-          "date": "2026-12-17",
-          "dateText": "17 December 2026"
-        },
-        {
-          "label": "Last date to pay exam fee online",
-          "date": "2026-12-17",
-          "dateText": "17 December 2026"
+          "label": "Last Date to Apply (till 6:00 pm)",
+          "date": "2026-12-27",
+          "dateText": "27 December 2026"
         }
       ]
     },
@@ -1419,6 +1405,14 @@
         {
           "url": "https://latur.gov.in/",
           "label": "Official Website"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/12/17975711502700.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.latur.gov.in",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://latur.gov.in/",
@@ -1453,7 +1447,8 @@
           "date": "2027-01-17",
           "dateText": "17 January 2027"
         }
-      ]
+      ],
+      "resultDate": "2027-01-19"
     },
     {
       "id": "competitor-freejobalert-ebc36886f18d6514",
@@ -1852,6 +1847,86 @@
           "label": "Original document verification",
           "date": "2027-01-20",
           "dateText": "20 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-3d388c77cf6b526b",
+      "type": "job",
+      "title": "Tahsil Office Malshiras Recruitment 2026 – Apply Offline for 8 Revenue Sevak Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://solapur.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/tahsil-office-malshiras-recruitment-2026-revenue-sevak-kotwal-3091910",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Tahsil Office Malshiras, Maharashtra",
+      "examDate": "2027-01-17",
+      "resultDate": "2027-01-18",
+      "ageLimit": "18 to 40 years (as on 16 December 2026)",
+      "eligibility": "Minimum 4th standard pass, and able to read and write Marathi",
+      "applicationFee": "Rs. 100",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3acc3e0404646c57502b480dc052c4fe1/uploads/2026/12/17975735865679.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3acc3e0404646c57502b480dc052c4fe1/uploads/2026/12/17975735865679.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://solapur.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://solapur.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Last date for application (during office hours)",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "List of eligible candidates",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Admit card issue starts",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Admit card issue ends",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Written examination",
+          "date": "2027-01-17",
+          "dateText": "17 January 2027"
+        },
+        {
+          "label": "Answer key and result",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        },
+        {
+          "label": "Document verification starts",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        },
+        {
+          "label": "Document verification ends",
+          "date": "2027-01-25",
+          "dateText": "25 January 2027"
         }
       ]
     }

@@ -1,61 +1,7 @@
 {
-  "generatedAt": "2026-12-18T08:19:57.676Z",
+  "generatedAt": "2026-12-19T07:58:05.562Z",
   "total": 11,
   "jobs": [
-    {
-      "id": "competitor-sarkariresult-c61d8c707a4628c2",
-      "type": "job",
-      "title": "RSSB Junior Engineer JE Online Form 2026 (Re Open)",
-      "source": "SarkariResult.com listing (recruiting authority named in notice)",
-      "publisher": "SarkariResult.com",
-      "category": "Defence",
-      "state": "Rajasthan",
-      "link": "https://sso.rajasthan.gov.in/",
-      "sourceListingUrl": "https://www.sarkariresult.com/2026/rajasthan-rssb-je-august26/",
-      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
-      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-19",
-      "lastDate": "2026-12-17",
-      "organization": "Rajasthan Staff Selection Board (RSSB)",
-      "publishedDate": "2026-11-18",
-      "vacancies": "1909",
-      "ageLimit": "18–40 years",
-      "eligibility": "Engineering Diploma or Degree in Related Trade / Branch from any Recognized Institute in India. More Eligibility Details Read the Notification",
-      "applicationFee": "(OTR) General / OBC / Other State : 600/- OBC NCL / MBC / EWS / SC / ST / PH (Rajasthan) : 400/- Correction Charge : 300/-",
-      "notificationLink": "https://doc.sarkariresults.org.in/1794922282.pdf",
-      "officialLinks": [
-        {
-          "url": "https://sso.rajasthan.gov.in/",
-          "label": "Apply Online"
-        },
-        {
-          "url": "https://doc.sarkariresults.org.in/1794922282.pdf",
-          "label": "Download Reopen Notification"
-        },
-        {
-          "url": "https://rssb.rajasthan.gov.in/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://sso.rajasthan.gov.in/",
-      "milestones": [
-        {
-          "label": "Post Date / Update",
-          "date": "2026-11-18",
-          "dateText": "18 November 2026 | 10:55 AM"
-        },
-        {
-          "label": "Last Date for Apply Online",
-          "date": "2026-12-17",
-          "dateText": "17/12/2026"
-        },
-        {
-          "label": "Pay Exam Fee Last Date",
-          "date": "2026-12-17",
-          "dateText": "17/12/2026"
-        }
-      ]
-    },
     {
       "id": "competitor-freejobalert-e2c0dff665518222",
       "type": "job",
@@ -540,6 +486,54 @@
           "label": "Written Result and DV Shortlist",
           "date": "2026-11-04",
           "dateText": "4 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-6544da994c91c4cc",
+      "type": "job",
+      "title": "HJU Recruitment 2026 – Apply Offline for 14 Guest Faculty Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "http://www.hju.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/hju-recruitment-2026-guest-faculty-assistant-professor-3091815",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Haridev Joshi University of Journalism and Mass Communication (HJU), Jaipur, Rajasthan",
+      "ageLimit": "Maximum 65 years (as on last date of submission of application)",
+      "eligibility": "Minimum 55% marks (or equivalent grade) at the Master's level with good academic record from an Indian University or an equivalent foreign degree, plus NET (UGC/CSIR) or SLET/SET; Ph.D. holders under the UGC Regulations 2009/2016, or with a Ph.D. from a top-500 ranked foreign university, are exempted from NET/SLET/SET. 5% relaxation for SC/ST/BC (Non-creamy Layer)/Differently-abled.",
+      "applicationFee": "for this recruitment? General / Others: Rs. 250. SC/ST: Rs. 125. Q5. What is the",
+      "notificationLink": "https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf",
+      "officialLinks": [
+        {
+          "url": "https://hju.ac.in/announcements/communique/Notification%20of%20Vidya%20Sambal%202026-27.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://www.hju.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "http://www.hju.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-16",
+          "dateText": "16 December 2026"
+        },
+        {
+          "label": "Last date for submission of application (4:00 PM)",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
         }
       ]
     }

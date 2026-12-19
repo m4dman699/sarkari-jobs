@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:19:57.676Z",
-  "total": 19,
+  "generatedAt": "2026-12-19T07:58:05.562Z",
+  "total": 20,
   "jobs": [
     {
       "id": "competitor-freejobalert-157d5d34e3a4a2b3",
@@ -970,6 +970,58 @@
           "label": "Last Date for Application by Email (till 05:00 PM)",
           "date": "2027-01-05",
           "dateText": "5 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-29143300bcf42b51",
+      "type": "job",
+      "title": "Bihar SCB Recruitment 2026 – Apply Online for 5 Chief Technology Officer, Risk Management Officer and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Bihar",
+      "link": "https://biharscb.bank.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/bihar-scb-recruitment-2026-chief-technology-officer-3091883",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "The Bihar State Co-operative Bank Ltd. (Bihar SCB), Patna",
+      "openDate": "2026-12-18",
+      "eligibility": "Experienced professionals; eligibility criteria are given on the bank website https://biharscb.bank.in",
+      "notificationLink": "https://biharscb.bank.in/public/uploads/careers/1797573910_0.pdf",
+      "officialLinks": [
+        {
+          "url": "https://biharscb.bank.in/public/uploads/careers/1797573910_0.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://biharscb.bank.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://biharscb.bank.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Application Start Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
         }
       ]
     }

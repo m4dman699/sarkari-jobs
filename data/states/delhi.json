@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:19:57.676Z",
-  "total": 56,
+  "generatedAt": "2026-12-19T07:58:05.562Z",
+  "total": 61,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -10,6 +10,19 @@
       "category": "Judiciary",
       "state": "Delhi",
       "link": "https://delhihighcourt.nic.in/web/notifications-practice-directions",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
+      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMi9hbm5vdW5jZW1lbnRzLzU4NTFjYWxjdXR0YWFkdmVydC5wZGY",
+      "type": "job",
+      "title": "Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the West Bengal Judicial Service by way of Direct Recruitment for the year",
+      "source": "Delhi High Court",
+      "category": "Judiciary",
+      "state": "Delhi",
+      "link": "https://delhihighcourt.nic.in/files/2026-12/announcements/5851calcuttaadvert.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -79,74 +92,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-ecd614f00e32e7e3",
-      "type": "job",
-      "title": "AIIMS Delhi Project Research Scientist II Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Delhi",
-      "link": "https://www.aiims.edu",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-delhi-project-research-scientist-ii-recruitment-2026-apply-online-3087960",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-05",
-      "publishedDate": "2026-12-05",
-      "organization": "All India Institute of Medical Sciences (A.I.I.M.S.), New Delhi",
-      "lastDate": "2026-12-17",
-      "vacancies": "1",
-      "ageLimit": "Upto 40 years",
-      "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-1-12-26.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-1-12-26.pdf",
-          "label": "AIIMS New Delhi Project Research Scientist-II Notification PDF"
-        },
-        {
-          "url": "https://www.aiims.edu",
-          "label": "AIIMS New Delhi Official Website"
-        },
-        {
-          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/PRS-09-12-26.pdf",
-          "label": "AIIMS NDDTC Project Research Scientist - I Notification PDF"
-        },
-        {
-          "url": "https://aiims.edu/",
-          "label": "AIIMS New Delhi Official Website"
-        },
-        {
-          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-12-12-26_rotated.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/stemcell-16-12-26.pdf",
-          "label": "AIIMS New Delhi ICMR Project Posts Notification PDF"
-        },
-        {
-          "url": "https://forms.gle/3okN3m29x714Jicj8",
-          "label": "Apply Online"
-        },
-        {
-          "url": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/icmr_mct_ren_advt_20261217_053205_0ac07f0b.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://aiimskalyani.edu.in/",
-          "label": "AIIMS Kalyani Official Website"
-        }
-      ],
-      "officialLink": "https://www.aiims.edu",
-      "milestones": [
-        {
-          "label": "Last Date to Apply",
-          "date": "2026-12-17",
-          "dateText": "17.12.2026"
-        }
-      ],
-      "eligibility": "Project Research Scientist - III (Medical): MBBS/BVSc/BDS + Post graduate degree, including the integrated PG degree with three years' experience or MPH/PhD. Project Research Scientist - I (Medical): MBBS/BVSc/BDS. Desirable for both: MDS in Conservative Dentistry and Endodontics from a DCI recognized university.",
-      "applicationFee": "is mentioned in the notification"
     },
     {
       "id": "competitor-freejobalert-ee06a33f63cf2cc6",
@@ -332,7 +277,8 @@
       ],
       "lastDate": "2026-12-18",
       "ageLimit": "Maximum 28 years (relaxation for OBC/ SC/ST and others as per GoI norms)",
-      "applicationFee": "Rs.100/- (non-refundable); SC/ST/Divyang/Women candidates are excepted"
+      "applicationFee": "Rs.100/- (non-refundable); SC/ST/Divyang/Women candidates are excepted",
+      "eligibility": "37000 + applicable HRA"
     },
     {
       "id": "competitor-sarkariresult-067560d11e6c3af7",
@@ -699,6 +645,62 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-0fc6f95a1ca2a313",
+      "type": "job",
+      "title": "IIT Delhi Recruitment 2026 – Walkin for 2 Project Scientist, Senior Project Scientist and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Delhi",
+      "link": "http://ird.iitd.ac.in/rec",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-scientist-3091104",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-16",
+      "publishedDate": "2026-12-16",
+      "organization": "Indian Institute of Technology Delhi (IIT Delhi), New Delhi",
+      "eligibility": "PhD in Operations Research/Operations Management/Supply Chain Management/Industrial Engineering (post a) or PhD in Textile/Chemical/Materials Engineering (post b), with First class in all preceding degrees and at least two publications in SCI Indexed journal.",
+      "notificationLink": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797400390735_2i82tzo-bef6bd23.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797400390735_2i82tzo-bef6bd23.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://ird.iitd.ac.in/rec",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797506722857_oq21k1o-aaadc9ce.pdf",
+          "label": "Extension Notice (17 December 2026)"
+        },
+        {
+          "url": "https://ird.iitd.ac.in",
+          "label": "IIT Delhi IRD Official Website"
+        }
+      ],
+      "officialLink": "http://ird.iitd.ac.in/rec",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Walk-in Test / Interview",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        }
+      ],
+      "lastDate": "2026-12-28",
+      "vacancies": "5"
+    },
+    {
       "id": "competitor-freejobalert-2bda86c48733075e",
       "type": "job",
       "title": "CGPDTM Upper Division Clerk Recruitment 2026 – Apply Offline",
@@ -745,6 +747,48 @@
           "label": "Last Date to Apply",
           "date": "2026-12-30",
           "dateText": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-548c99a2495f5e02",
+      "type": "job",
+      "title": "SVC Research Assistant Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.svc.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/svc-research-assistant-recruitment-2026-3091874",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Sri Venkateswara College (University of Delhi)",
+      "lastDate": "2026-12-31",
+      "vacancies": "2",
+      "officialLinks": [
+        {
+          "url": "https://www.svc.ac.in",
+          "label": "Sri Venkateswara College Official Website"
+        }
+      ],
+      "officialLink": "https://www.svc.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-31",
+          "dateText": "31/12/2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date to Apply (Google form)",
+          "date": "2026-12-31",
+          "dateText": "31/12/2026"
         }
       ]
     },
@@ -803,48 +847,97 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-e2f0af077c3c23ab",
+      "id": "competitor-freejobalert-1b458d76683e0bc0",
       "type": "job",
-      "title": "Delhi Labour Department Recruitment 2026 – Apply for 08 Joint Labour Commissioner Posts",
+      "title": "DU South Campus Junior Research Fellow Recruitment 2026 – Apply Offline",
       "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
       "publisher": "FreeJobAlert",
       "category": "Government jobs",
-      "state": "Delhi",
-      "link": "https://labour.delhi.gov.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/delhi-labour-department-joint-labour-commissioner-recruitment-2026-3087304",
+      "state": "See linked notice",
+      "link": "https://www.du.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/du-south-campus-junior-research-fellow-recruitment-2026-3091896",
       "discoveredVia": "https://www.freejobalert.com/feed/",
       "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-04",
-      "publishedDate": "2026-12-03",
-      "organization": "Labour Department, Government of NCT of Delhi",
-      "eligibility": "Requirement",
-      "notificationLink": "https://labour.delhi.gov.in/sites/default/files/Labour/important-news/circular_jlc_application.pdf",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "University of Delhi South Campus",
+      "lastDate": "2027-01-06",
+      "vacancies": "1",
+      "ageLimit": "28 years (for General Category); relaxation for reserved categories per Govt. of India rules",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/18122026-boichem-JRF%20(Ntification).pdf",
       "officialLinks": [
         {
-          "url": "https://labour.delhi.gov.in/",
-          "label": "Official Website"
+          "url": "https://www.du.ac.in/uploads/new-web/18122026-boichem-JRF%20(Ntification).pdf",
+          "label": "DU South Campus Junior Research Fellow Notification PDF"
         },
         {
-          "url": "https://labour.delhi.gov.in/sites/default/files/Labour/important-news/circular_jlc_application.pdf",
-          "label": "Official Notification PDF Includes prescribed application form"
+          "url": "https://www.du.ac.in",
+          "label": "Official Website"
         }
       ],
-      "officialLink": "https://labour.delhi.gov.in/",
+      "officialLink": "https://www.du.ac.in",
       "milestones": [
         {
-          "label": "Notification Date",
-          "date": "2026-12-01",
-          "dateText": "1 December 2026"
+          "label": "Last Date to Apply",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
         },
         {
-          "label": "Last Date for Receipt of Applications",
-          "date": "2026-12-31",
-          "dateText": "31 December 2026 (Thursday)"
+          "label": "Date of notification",
+          "date": "2026-12-16",
+          "dateText": "December 16, 2026"
         },
         {
-          "label": "Age Limit Calculation Date",
-          "date": "2026-12-31",
-          "dateText": "31 December 2026"
+          "label": "Last date for submission of applications",
+          "date": "2027-01-06",
+          "dateText": "January 6, 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-94d9dc3f92f48213",
+      "type": "job",
+      "title": "New Delhi District Court Law Researcher Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Judiciary",
+      "state": "Delhi",
+      "link": "https://newdelhi.dcourts.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/new-delhi-district-court-law-researcher-recruitment-2026-3091777",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Office of the Principal District & Sessions Judge, New Delhi District, Patiala House Courts, New Delhi",
+      "lastDate": "2027-01-30",
+      "vacancies": "01",
+      "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026121792.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026121792.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://newdelhi.dcourts.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://newdelhi.dcourts.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-30",
+          "dateText": "30.01.2027 (04:30 PM)"
+        },
+        {
+          "label": "Dated",
+          "date": "2026-12-15",
+          "dateText": "15/12/2026"
+        },
+        {
+          "label": "Last Date for Physical Submission of Application",
+          "date": "2027-01-30",
+          "dateText": "30.01.2027 (04:30 PM)"
         }
       ]
     },
@@ -2370,52 +2463,6 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-0fc6f95a1ca2a313",
-      "type": "job",
-      "title": "IIT Delhi Recruitment 2026 – Walkin for 2 Project Scientist, Senior Project Scientist and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Delhi",
-      "link": "http://ird.iitd.ac.in/rec",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-project-scientist-3091104",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "organization": "Indian Institute of Technology Delhi (IIT Delhi), New Delhi",
-      "eligibility": "PhD in Operations Research/Operations Management/Supply Chain Management/Industrial Engineering (post a) or PhD in Textile/Chemical/Materials Engineering (post b), with First class in all preceding degrees and at least two publications in SCI Indexed journal.",
-      "notificationLink": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797400390735_2i82tzo-bef6bd23.pdf",
-      "officialLinks": [
-        {
-          "url": "https://ird.iitd.ac.in/api/uploadsProjectPositions/project_position_1797400390735_2i82tzo-bef6bd23.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "http://ird.iitd.ac.in/rec",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "http://ird.iitd.ac.in/rec",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-31",
-          "dateText": "31 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-12-15",
-          "dateText": "15 December 2026"
-        },
-        {
-          "label": "Walk-in Test / Interview",
-          "date": "2026-12-31",
-          "dateText": "31 December 2026"
-        }
-      ]
-    },
-    {
       "id": "competitor-freejobalert-2b3ae05345c19317",
       "type": "job",
       "title": "Hansraj College Research Associate Recruitment 2026 – Apply Online",
@@ -2604,6 +2651,160 @@
           "label": "Last date of online submission of application",
           "date": "2026-12-30",
           "dateText": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c75e460bde77f17b",
+      "type": "job",
+      "title": "PESB Managing Director Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://pesb.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pesb-managing-director-recruitment-2026-3091900",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Public Enterprises Selection Board (PESB), Department of Personnel & Training, New Delhi, Delhi",
+      "vacancies": "1",
+      "ageLimit": "Minimum 45 years (on the date of occurrence of vacancy (DOV))",
+      "eligibility": "Engineering Graduate or Chartered Accountant or Cost Accountant or Post Graduate or Graduate with MBA/ PGDIM from a recognized institute, with at least 5 years' cumulative experience in the last 10 years in Finance, Business Development, Production, Operations, Marketing or Project Management (or the HR option)",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.cwceportal.com/Careers/Guidelines/46/46_Advertisement%20for%20MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.cwceportal.com/Careers/Guidelines/46/46_Advertisement%20for%20MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://pesb.gov.in/",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://pesb.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Last Date for Online Application by Applicant (03:00 PM)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Vacancy",
+          "date": "2027-10-01",
+          "dateText": "1 October 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-42f06e2cf59c2252",
+      "type": "job",
+      "title": "SVC Software Programmer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.svc.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/svc-software-programmer-professional-experts-recruitment-2026-3091889",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Sri Venkateswara College (University of Delhi) (SVC), New Delhi",
+      "ageLimit": "Maximum 32 years (at the time of appointment)",
+      "eligibility": "M.Sc. in Physics, with a strong background in computational physics. B. Tech Computer Science/Electronics or an equivalent relevant Discipline.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/18122026-svc-Professional%20Experts-Physics%20Dept-DRDO%20.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/18122026-svc-Professional%20Experts-Physics%20Dept-DRDO%20.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.svc.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.svc.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last Date to Send CV by Email",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-908e9ec3c68708db",
+      "type": "job",
+      "title": "IHE Recruitment 2026 – Apply Online for 14 Guest Faculty Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://forms.gle/9xm2aVX6RxGw5Bca7",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ihe-recruitment-2026-guest-faculty-3091842",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-18",
+      "publishedDate": "2026-12-18",
+      "organization": "Institute of Home Economics (University of Delhi) (IHE), New Delhi",
+      "ageLimit": "Maximum 70 years",
+      "eligibility": "Postgraduate degree in the relevant discipline with 55% marks and UGC NET qualification. B.El.Ed and Human Development & Childhood Studies have their own subject combinations. Ph.D. in the relevant field is desirable.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/18122026-ihe-Guest_Advertisement.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/18122026-ihe-Guest_Advertisement.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://forms.gle/9xm2aVX6RxGw5Bca7",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.ihe.du.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://forms.gle/9xm2aVX6RxGw5Bca7",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Last Date to Complete Registration Form (5:00 p.m.)",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
         }
       ]
     }
