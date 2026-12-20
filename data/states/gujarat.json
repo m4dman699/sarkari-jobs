@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T07:58:05.562Z",
-  "total": 31,
+  "generatedAt": "2026-12-20T08:14:32.085Z",
+  "total": 33,
   "jobs": [
     {
       "id": "competitor-freejobalert-c1e5642cf6f185fa",
@@ -991,6 +991,106 @@
           "label": "Walk-in Interview Date",
           "date": "2026-12-24",
           "dateText": "24 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ec6c293baa66aca9",
+      "type": "job",
+      "title": "AAU Recruitment 2026 – Walkin for 10 Research Associate, SRF and Agriculture Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.aau.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/aau-recruitment-2026-office-assistant-driver-agriculture-assistant-3090536",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "organization": "Anand Agricultural University (AAU), Gujarat",
+      "ageLimit": "Maximum 35 years for male candidates; 40 years for female candidates",
+      "eligibility": "Research Associate: Ph.D. or Master's with 4-year professional Bachelor's, 60%, 3 years experience and SCI/NAAS paper. SRF (Agri/IT): Master's in relevant field with NET/GATE (Category-I) or 2 years experience (Category-II). Agriculture Assistant: B.Sc. (Hons) Agriculture or Diploma with experience. The Laboratory Assistant, Office Assistant, Computer Operator and Driver posts are cancelled in the revised notice",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://aau.in/sites/default/files/walkin_interview_ra_srf_com_operator_rega_career_dec_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://aau.in/sites/default/files/walkin_interview_ra_srf_com_operator_rega_career_dec_2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://aau.in/sites/default/files/walkin_revised_ra_srf_agri_assi_career_dec_2026_0.pdf",
+          "label": "Revised Walk-in Notice PDF"
+        },
+        {
+          "url": "https://www.aau.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.aau.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Date of Revised Notice",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (9.00 hrs)",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-bcb6eca931fe0800",
+      "type": "job",
+      "title": "Gujarat Vidyapith Junior Research Fellow Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Gujarat",
+      "link": "https://gujaratvidyapith.org/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gujarat-vidyapith-junior-research-fellow-jrf-recruitment-2026-3092099",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-19",
+      "publishedDate": "2026-12-18",
+      "organization": "Gujarat Vidyapith, Ahmedabad",
+      "ageLimit": "Maximum 35 years (as on closing date of advertisement)",
+      "eligibility": "M.Sc. (Microbiology), with minimum of 55% marks. CSIR-UGCNET/DBT-JRF/ICMR-JRF/GATE etc. qualified candidates preferred.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.gujaratvidyapith.org/common/media/report_26121805535459.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.gujaratvidyapith.org/common/media/report_26121805535459.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://gujaratvidyapith.org/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://gujaratvidyapith.org/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
         }
       ]
     }

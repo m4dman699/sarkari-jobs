@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T07:58:05.562Z",
-  "total": 19,
+  "generatedAt": "2026-12-20T08:14:32.085Z",
+  "total": 20,
   "jobs": [
     {
       "id": "competitor-freejobalert-ad460f3bac36c100",
@@ -798,6 +798,54 @@
           "label": "Last Date of Online Application",
           "date": "2027-01-03",
           "dateText": "3 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-51dbdd22a8b55174",
+      "type": "job",
+      "title": "Malda Medical College Recruitment 2026 – Apply Offline for 6 Data Entry Officer, Laboratory Technician and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Railways",
+      "state": "See linked notice",
+      "link": "https://www.maldamedicalcollege.co.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/malda-medical-college-recruitment-2026-data-entry-officer-3092157",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-19",
+      "publishedDate": "2026-12-18",
+      "organization": "Office of the Principal, Malda Medical College, Malda (Government of West Bengal)",
+      "ageLimit": "21 to 35 years (as on 1 January 2027)",
+      "eligibility": "Project Research Scientist-I: 1st class Master's in Bio-medical Science, or 2nd class M.Sc. + Ph.D; Laboratory Technician: B.Sc. / Intermediate with diploma in MLT; Research Assistant: M.Sc. Virology/Microbiology/Biotechnology 1st Class (60%) + 3 months PCR experience; Data Entry Officer: Graduate with data entry knowledge",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s349ae49a23f67c759bf4fc791ba842aa2/uploads/2026/12/17975958521385.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s349ae49a23f67c759bf4fc791ba842aa2/uploads/2026/12/17975958521385.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.maldamedicalcollege.co.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.maldamedicalcollege.co.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application (by 4 PM)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
         }
       ]
     }
