@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:14:32.085Z",
-  "total": 3,
+  "generatedAt": "2026-12-21T08:58:30.434Z",
+  "total": 4,
   "jobs": [
     {
       "id": "competitor-freejobalert-cde0b7f50c412d2c",
@@ -98,6 +98,54 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-a62f1307cc8dcccd",
+      "type": "job",
+      "title": "Sainik School Chhingchhip Recruitment 2026 – Apply Offline for 6 Lab Assistant, TGT and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://sschhingchhip.mizoram.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sainik-school-chhingchhip-recruitment-2026-lab-assistant-3092240",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-20",
+      "publishedDate": "2026-12-19",
+      "organization": "Sainik School Chhingchhip, Mizoram",
+      "examDate": "2027-01-21",
+      "vacancies": "6",
+      "eligibility": "Varies by post: Class X, Intermediate Science, or degree with teaching qualification and CTET",
+      "notificationLink": "https://sschhingchhip.mizoram.gov.in/uploads/attachments/2026/12/7e2855f4241a54ef61ff1542f91a3d33/new-dec-advt-1.pdf",
+      "officialLinks": [
+        {
+          "url": "https://sschhingchhip.mizoram.gov.in/uploads/attachments/2026/12/7e2855f4241a54ef61ff1542f91a3d33/new-dec-advt-1.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://sschhingchhip.mizoram.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://sschhingchhip.mizoram.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date (receipt)",
+          "date": "2027-01-08",
+          "dateText": "08 Jan 2027"
+        },
+        {
+          "label": "Last date of receipt of application",
+          "date": "2027-01-08",
+          "dateText": "08 Jan 2027"
+        },
+        {
+          "label": "Written exam, TGT Social Science (tentative)",
+          "date": "2027-01-21",
+          "dateText": "21 Jan 2027"
+        }
+      ]
     }
   ]
 }

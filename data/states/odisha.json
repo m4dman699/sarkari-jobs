@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:14:32.085Z",
-  "total": 9,
+  "generatedAt": "2026-12-21T08:58:30.434Z",
+  "total": 10,
   "jobs": [
     {
       "id": "competitor-freejobalert-d0ec2d96740352f8",
@@ -421,6 +421,54 @@
           "label": "Last date of receipt of applications (up to 5.00 PM)",
           "date": "2026-12-20",
           "dateText": "20 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-10192eb9e9dc248f",
+      "type": "job",
+      "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://vikramdevuniversity.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-20",
+      "publishedDate": "2026-12-20",
+      "organization": "Vikram Dev University, Jayapur, Odisha",
+      "ageLimit": "Maximum 70 years",
+      "eligibility": "A retired Vice-Chancellor; or a retired Professor who has served as Dean/Head of Department (HOD) with at least 10 years of experience as a Professor in State/Central Universities, Institutions of National Importance or Deemed to be Universities; or a former District Judge.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://vikramdevuniversity.ac.in/API//writable/uploads/20261219/1797674018_41be21929358c65d0f0c.pdf",
+      "officialLinks": [
+        {
+          "url": "https://vikramdevuniversity.ac.in/API//writable/uploads/20261219/1797674018_41be21929358c65d0f0c.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://vikramdevuniversity.ac.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://vikramdevuniversity.ac.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
         }
       ]
     }

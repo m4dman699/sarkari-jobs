@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T08:14:32.085Z",
-  "total": 5,
+  "generatedAt": "2026-12-21T08:58:30.434Z",
+  "total": 6,
   "jobs": [
     {
       "id": "competitor-freejobalert-89886fa6ff4f4fdb",
@@ -195,6 +195,14 @@
         {
           "url": "https://narnaul.dcourts.gov.in",
           "label": "Official Website"
+        },
+        {
+          "url": "https://districts-ecourts-gov-in/moradabad",
+          "label": "District Court Moradabad Official Website"
+        },
+        {
+          "url": "https://moradabad.dcourts.gov.in",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://dcngoa.dcourts.gov.in/",
@@ -263,6 +271,55 @@
           "label": "Last Date to Apply",
           "date": "2027-01-03",
           "dateText": "03/01/2027 (Sunday)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-sarkariresult-2225cdb7573ada75",
+      "type": "job",
+      "title": "Goa SSC GSSC Various Post Online Form 2026",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
+      "category": "SSC",
+      "state": "Goa",
+      "link": "https://cbes.goa.gov.in/advertisement",
+      "sourceListingUrl": "https://www.sarkariresult.com/2026/goa-gssc-advt-05-06-2026/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-20",
+      "lastDate": "2027-01-04",
+      "organization": "Goa Staff Selection Commission (GSSC)",
+      "publishedDate": "2026-12-17",
+      "openDate": "2026-12-14",
+      "vacancies": "708",
+      "eligibility": "Post Name Total Post GSSC Various Post Eligibility Sailor 42 Class 10th Exam Passed OR ITI Certificate in Related Trade. Passed Maritime School New Entrants Course. Proficient in Swimming Knowledge of Konkani Heavy Vehicle Driver 05 Class 10th Pass from any Recognized Board. OR ITI in a Relevant Trade Valid Driving License for Heavy Vehicle Knowledge of Konkani. More Details Read the Notification. Barber 04 Class 10th Pass from any Recognized Board. OR ITI in a Relevant Trade. Practical experien",
+      "applicationFee": "General / OBC / EWS : NA SC / ST / PH : NA No Application Fees Details Mention in Notification.",
+      "officialLinks": [
+        {
+          "url": "https://cbes.goa.gov.in/advertisement",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://cbes.goa.gov.in/landing",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://cbes.goa.gov.in/advertisement",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026 | 12:54 PM"
+        },
+        {
+          "label": "Last Date for Apply Online Advt No 05/2026",
+          "date": "2027-01-04",
+          "dateText": "04/01/2027"
+        },
+        {
+          "label": "Last Date for Apply Online Advt No 06/2026",
+          "date": "2027-01-05",
+          "dateText": "05/01/2027"
         }
       ]
     }

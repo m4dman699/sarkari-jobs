@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:14:32.085Z",
+  "generatedAt": "2026-12-21T08:58:30.434Z",
   "total": 20,
   "jobs": [
     {
@@ -391,55 +391,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-def3cf6d4ffa6ea8",
-      "type": "job",
-      "title": "IPGME&R Laboratory Technician Recruitment 2026 – Walkin",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Railways",
-      "state": "See linked notice",
-      "link": "https://ipgmer.gov.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ipgme-r-laboratory-technician-recruitment-2026-3087968",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-05",
-      "publishedDate": "2026-12-05",
-      "organization": "Institute of Post Graduate Medical Education and Research, Kolkata (IPGME&R), West Bengal",
-      "examDate": "2026-12-21",
-      "ageLimit": "Maximum 30 years",
-      "eligibility": "12th pass in Science + DMLT from a recognized University + Five Years of Experience in relevant subject / field; or Three Years Graduate degree (B.Sc MLT) + two years of experience in relevant subject",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://ipgmer.gov.in/pdf/notice/notice-04122026-7090.pdf",
-      "officialLinks": [
-        {
-          "url": "https://ipgmer.gov.in/pdf/notice/notice-04122026-7090.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://ipgmer.gov.in/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://ipgmer.gov.in/",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-21",
-          "dateText": "21 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-12-04",
-          "dateText": "4 December 2026"
-        },
-        {
-          "label": "Walk-in Interview (reporting 10.30 am, written examination from 11 am)",
-          "date": "2026-12-21",
-          "dateText": "21 December 2026"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-d7c502bfbb2af4de",
@@ -846,6 +797,62 @@
           "label": "Last Date for Receipt of Application (by 4 PM)",
           "date": "2027-01-07",
           "dateText": "7 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-d290f77356256ff3",
+      "type": "job",
+      "title": "Visva-Bharati Recruitment 2026 – Apply Online for 4 Junior Engineer, Deputy Finance Officer and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.visva-bharati.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/visva-bharati-recruitment-2026-junior-engineer-3081264",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-20",
+      "publishedDate": "2026-12-19",
+      "organization": "Visva-Bharati, Santiniketan, West Bengal",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Deputy Finance Officer: Master's Degree with 55% and 5 years as Assistant Registrar or equivalent (Pay Level 10+). Senior System Analyst: B.E./B.Tech. (CSE) 55% + 9 years, or M.Sc. (CS)/MCA/M.Tech. (CSE) 55% + 8 years. Junior Engineer (Civil): B.E./B.Tech. in relevant field + 1 year, or Diploma in Engineering + 3 years.",
+      "applicationFee": "for this recruitment? Group A Posts (Level 12) - UR/OBC: Rs. 1600. Group B Posts (Level 6) - UR: Rs. 1200. Group B Posts (Level 6) - SC: Rs. 300. Women applicants: Exempted. Q5. What is the",
+      "notificationLink": "https://www.visvabharati.ac.in/files/716141126_SSA_AVDVT.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.visvabharati.ac.in/files/716141126_SSA_AVDVT.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/11/SCAN_20261117_111255656.pdf",
+          "label": "Corrigendum (16 Nov 2026)"
+        },
+        {
+          "url": "https://www.visvabharati.ac.in/home/wp-content/uploads/2026/12/Notification-3-3.pdf",
+          "label": "Last Date Extension Notice PDF (19 Dec 2026)"
+        },
+        {
+          "url": "https://www.visva-bharati.ac.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://www.visva-bharati.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Advertisement date",
+          "date": "2026-11-13",
+          "dateText": "13 November 2026"
+        },
+        {
+          "label": "Last date of online application (11:59 P.M.)",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
         }
       ]
     }
