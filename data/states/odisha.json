@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:58:30.434Z",
-  "total": 10,
+  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-d0ec2d96740352f8",
@@ -469,6 +469,45 @@
           "label": "Last Date for Receipt of Application",
           "date": "2026-12-31",
           "dateText": "31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-fda2e9539cf58fed",
+      "type": "job",
+      "title": "DMET Odisha Assistant Professor Tentative Schedule 2026 Out - Check Stage-Wise Dates & Status",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "Odisha",
+      "link": "https://dmet.odisha.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/dmet-odisha-assistant-professor-tentative-schedule-2026-3092420",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "organization": "Directorate of Medical Education & Training Odisha (DMET Odisha)",
+      "officialLinks": [
+        {
+          "url": "https://dmet.odisha.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://dmet.odisha.gov.in/storage/administrativenotice/1797598598_tentative-schedule-for-selection-to-the-post-of-assistant-professor-in-different-govt-mch-of-the-state-on-contractual-deputation-basis-vide-no-29214-dtd17122026.pdf",
+          "label": "Assistant Professor Selection Schedule PDF"
+        }
+      ],
+      "officialLink": "https://dmet.odisha.gov.in",
+      "milestones": [
+        {
+          "label": "Notice Date",
+          "date": "2026-12-17",
+          "dateText": "17-12-2026"
+        },
+        {
+          "label": "Interview Dates",
+          "date": "2026-12-22",
+          "dateText": "22-12-2026 and 23-12-2026"
         }
       ]
     }

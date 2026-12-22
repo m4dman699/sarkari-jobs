@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:58:30.434Z",
-  "total": 15,
+  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "total": 16,
   "jobs": [
     {
       "id": "competitor-freejobalert-6e548bb8d64db410",
@@ -745,6 +745,37 @@
           "dateText": "31 December 2026"
         }
       ]
+    },
+    {
+      "id": "competitor-freejobalert-f74cf921ab2f2cb4",
+      "type": "job",
+      "title": "KEA RPC & KK Exam Schedule 2026 Out - Download Upcoming Exams Timetable PDF for RPC & KK",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Karnataka",
+      "link": "https://cetonline.karnataka.gov.in/kea/indexnew",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kea-rpc-and-kk-exam-schedule-2026-out-3092431",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "organization": "KEA RPC & KK",
+      "officialLinks": [
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/teharpc2026/20261216150736kannada.pdf",
+          "label": "KEA Upcoming Exams Schedule 2026 (RPC) PDF"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/tehakk2026/20261216150722kannada.pdf",
+          "label": "KEA Upcoming Exams Schedule 2026 (KK) PDF"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/kea/indexnew",
+          "label": "KEA Official Website"
+        }
+      ],
+      "officialLink": "https://cetonline.karnataka.gov.in/kea/indexnew"
     }
   ]
 }

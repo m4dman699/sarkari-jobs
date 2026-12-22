@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:58:30.434Z",
-  "total": 39,
+  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "total": 40,
   "jobs": [
     {
       "id": "competitor-freejobalert-b3334dd2fd9a2b70",
@@ -796,6 +796,54 @@
           "label": "Test Structure and Syllabus PDF (file date)",
           "date": "2024-01-25",
           "dateText": "25-01-2024"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9acc8ce84ef9975e",
+      "type": "job",
+      "title": "PSTCL Apprentices Recruitment 2027 – Apply Online for 40 Technician, Graduate Apprentice Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Railways",
+      "state": "See linked notice",
+      "link": "https://www.pstcl.org/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pstcl-apprentices-recruitment-2027-3092400",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "organization": "Punjab State Transmission Corporation Limited (PSTCL), Patiala",
+      "ageLimit": "Minimum 18 years (as on starting date of application)",
+      "eligibility": "Degree in Engineering/Technology, General Stream Graduates, or Diploma in Engineering/Technology",
+      "applicationFee": "is mentioned in the notification",
+      "officialLinks": [
+        {
+          "url": "https://www.pstcl.org/",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://www.pstcl.org/",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
+        },
+        {
+          "label": "Start date of receiving online applications",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Closing date of online registration",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
         }
       ]
     }

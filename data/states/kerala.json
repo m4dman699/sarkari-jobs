@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:58:30.434Z",
-  "total": 24,
+  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "total": 26,
   "jobs": [
     {
       "id": "competitor-freejobalert-78a931b55626b4a3",
@@ -1147,6 +1147,106 @@
           "label": "Last Date for Receipt of Applications",
           "date": "2026-12-28",
           "dateText": "28 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c9c981292a8b4c99",
+      "type": "job",
+      "title": "ICAR-CMFRI Junior Research Fellow Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.cmfri.org.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/icar-cmfri-junior-research-fellow-recruitment-2026-3092071",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "organization": "Central Marine Fisheries Research Institute (ICAR-CMFRI), Kochi, Kerala",
+      "ageLimit": "21 to 40 years",
+      "eligibility": "Post Graduates in Fisheries Science/ Zoology/ Life Sciences with NET qualification (ICAR, CSIR, UGC etc).",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cmfri.org.in/uploads/jobs/career_6b2524c11b670.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cmfri.org.in/uploads/jobs/career_6b2524c11b670.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://cmfri.org.in/uploads/jobs/career_6b28ab42eea5f.pdf",
+          "label": "Advertisement PDF (dated 18.12.2026)"
+        },
+        {
+          "url": "https://www.cmfri.org.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.cmfri.org.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Last Date to Email Application (till 17.00 hrs)",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e6b965a6a69aa617",
+      "type": "job",
+      "title": "IIM Kozhikode Executive Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://iimk.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/iim-kozhikode-executive-c-a-r-e-recruitment-2026-3092390",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "organization": "Indian Institute of Management Kozhikode (IIM Kozhikode), Kerala",
+      "ageLimit": "Maximum 40 years",
+      "eligibility": "Master's Degree (two-year course) in Management or allied disciplines from a recognized institution/university, with a minimum of 7 years of experience in sales or business development.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1797824425.pdf",
+      "officialLinks": [
+        {
+          "url": "https://webapps.iimk.ac.in/jobportal/notifications/Notif_1797824425.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://iimk.ac.in/",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://iimk.ac.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Last Date for Online Application (5:00 PM)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
         }
       ]
     }

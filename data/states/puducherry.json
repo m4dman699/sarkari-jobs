@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:58:30.434Z",
+  "generatedAt": "2026-12-22T08:57:46.523Z",
   "total": 5,
   "jobs": [
     {
@@ -93,6 +93,10 @@
         {
           "url": "https://jipmer.edu.in",
           "label": "JIPMER Official Website"
+        },
+        {
+          "url": "https://jipmer.edu.in/sites/default/files/Amendment%20Recruitment%20ICMR%20NCTB%20Mudra.pdf",
+          "label": "Official Notification PDF"
         }
       ],
       "officialLink": "https://jipmer.edu.in",
@@ -112,7 +116,8 @@
           "date": "2026-12-25",
           "dateText": "25.12.2026, up to 5.00 pm"
         }
-      ]
+      ],
+      "eligibility": "Postgraduate degree in any discipline of life sciences from a recognized university"
     },
     {
       "id": "competitor-freejobalert-8467e3ac1c720e77",
