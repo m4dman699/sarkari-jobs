@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
-  "total": 2,
+  "generatedAt": "2026-12-23T08:50:29.622Z",
+  "total": 3,
   "jobs": [
+    {
+      "id": "competitor-freejobalert-98461fa3cd9f730c",
+      "type": "job",
+      "title": "Sikkim High Court Senior Technical Officer Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Judiciary",
+      "state": "Sikkim",
+      "link": "https://hcs.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sikkim-high-court-senior-technical-officer-recruitment-2026-3092953",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "High Court of Sikkim, Gangtok",
+      "lastDate": "2027-01-21",
+      "vacancies": "1",
+      "ageLimit": "Not less than 18 years and not more than 40 years",
+      "eligibility": "BE / B.Tech / MCA / M.Sc (Computer Science / Electronics / IT) with 02 years' experience",
+      "notificationLink": "https://hcs.gov.in/hcs/sites/default/files/Notification/37_5.pdf",
+      "officialLinks": [
+        {
+          "url": "https://hcs.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://hcs.gov.in/hcs/sites/default/files/Notification/37_5.pdf",
+          "label": "Official Notification PDF (No. 37/COMP/HCS)"
+        }
+      ],
+      "officialLink": "https://hcs.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-21",
+          "dateText": "21.01.2027 (must reach; by hand before 03:00 p.m.)"
+        },
+        {
+          "label": "Date of Employment Notice",
+          "date": "2026-12-21",
+          "dateText": "21.12.2026"
+        },
+        {
+          "label": "Last date for receipt by speed post",
+          "date": "2027-01-21",
+          "dateText": "21.01.2027"
+        },
+        {
+          "label": "Last date for submission by hand",
+          "date": "2027-01-21",
+          "dateText": "21.01.2027, before 03:00 p.m."
+        }
+      ]
+    },
     {
       "id": "competitor-freejobalert-3e0029ccab6b51ca",
       "type": "job",
@@ -58,67 +112,54 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-ce6c01d0fd2a7405",
+      "id": "competitor-freejobalert-d327c0658d30d5ad",
       "type": "job",
-      "title": "Sikkim PSC Assistant Professor Document Verification Schedule 2026 Out - Check Subject-Wise Dates & Documents",
+      "title": "Sikkim High Court Accepted and Rejected List 2026 Out - Download Sr Dev., Dev. & IT Asst. PDF",
       "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
       "publisher": "FreeJobAlert",
-      "category": "Teaching",
+      "category": "Judiciary",
       "state": "Sikkim",
-      "link": "https://spsc.sikkim.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/sikkim-psc-assistant-professor-document-verification-schedule-2026-3088287",
+      "link": "https://hcs.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sikkim-high-court-accepted-and-rejected-list-2026-3092842",
       "discoveredVia": "https://www.freejobalert.com/feed/",
       "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-07",
-      "publishedDate": "2026-12-07",
-      "organization": "Sikkim Public Service Commission (SPSC)",
-      "vacancies": "61",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "HCS",
+      "notificationLink": "https://hcs.gov.in/hcs/notification-all",
       "officialLinks": [
         {
-          "url": "https://spsc.sikkim.gov.in",
-          "label": "Official Website"
+          "url": "https://hcs.gov.in/hcs/sites/default/files/Notification/Accepted_Sr%20Dev.pdf",
+          "label": "Sr Dev."
         },
         {
-          "url": "https://spsc.sikkim.gov.in/Notices/Assistant_professor_Notice_05_12_2026.pdf",
-          "label": "Document Verification Notice PDF"
+          "url": "https://hcs.gov.in/hcs/sites/default/files/Notification/Accepted_Dev.pdf",
+          "label": "Dev."
+        },
+        {
+          "url": "https://hcs.gov.in/hcs/sites/default/files/Notification/Accepted_IT%20Asst.pdf",
+          "label": "IT Asst."
+        },
+        {
+          "url": "https://hcs.gov.in/hcs/notification-all",
+          "label": "Notification Page"
+        },
+        {
+          "url": "https://hcs.gov.in/",
+          "label": "Official Website"
         }
       ],
-      "officialLink": "https://spsc.sikkim.gov.in",
+      "officialLink": "https://hcs.gov.in/",
       "milestones": [
         {
-          "label": "Document Verification Dates",
-          "date": "2027-01-14",
-          "dateText": "11, 12, 13 & 14 January 2027"
+          "label": "Release Date",
+          "date": "2026-12-21",
+          "dateText": "21-12-2026"
         },
         {
-          "label": "Advertisement Date",
-          "date": "2025-07-21",
-          "dateText": "21.07.2025"
-        },
-        {
-          "label": "Document Verification Notice",
-          "date": "2026-12-05",
-          "dateText": "05/12/2026"
-        },
-        {
-          "label": "Document Verification - Day 1",
-          "date": "2027-01-11",
-          "dateText": "11 January 2027"
-        },
-        {
-          "label": "Document Verification - Day 2",
-          "date": "2027-01-12",
-          "dateText": "12 January 2027"
-        },
-        {
-          "label": "Document Verification - Day 3",
-          "date": "2027-01-13",
-          "dateText": "13 January 2027"
-        },
-        {
-          "label": "Document Verification - Day 4",
-          "date": "2027-01-14",
-          "dateText": "14 January 2027"
+          "label": "Accepted and Rejected Lists Released (Sr Dev., Dev., IT Asst.)",
+          "date": "2026-12-21",
+          "dateText": "21-12-2026"
         }
       ]
     }

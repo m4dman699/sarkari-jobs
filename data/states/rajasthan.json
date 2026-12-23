@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
-  "total": 10,
+  "generatedAt": "2026-12-23T08:50:29.622Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-f7e9513827938174",
@@ -300,6 +300,14 @@
         {
           "url": "https://cazri.res.in/",
           "label": "ICAR-CAZRI Official Website"
+        },
+        {
+          "url": "https://www.bckv.edu.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.bckv.edu.in//images/contentfiles/1797845157_dr_s_2062_goi__26_805.pdf",
+          "label": "BCKV Walk-in Notification PDF (DR/S-2062(GoI)/26/805)"
         }
       ],
       "officialLink": "https://cazri.res.in/",
@@ -462,6 +470,59 @@
           "label": "Last date for submission of application (4:00 PM)",
           "date": "2027-01-02",
           "dateText": "2 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-66d278976889e1d9",
+      "type": "job",
+      "title": "AIIMS Jodhpur Technical Coordinator Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.aiimsjodhpur.edu.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-jodhpur-technical-coordinator-recruitment-2026-3092881",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "All India Institute of Medical Sciences, Jodhpur (AIIMS Jodhpur), Rajasthan",
+      "ageLimit": "Maximum 45 years (as on the closing date of application)",
+      "eligibility": "Master's in Public Health / Community Medicine / Health Management / Hospital Management / Public Health Informatics and related subjects OR MSW or equivalent from a recognized university; at least 5 years' experience in the Public Health Sector for MSW; familiarity with Public Health Systems (Rare Diseases) and Government Health Schemes.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1797920234_recruitment%20notice.pdf",
+      "officialLinks": [
+        {
+          "url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1797920234_recruitment%20notice.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.aiimsjodhpur.edu.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.aiimsjodhpur.edu.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Last Date to Email Application (till 5 PM)",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (9.30 AM)",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
         }
       ]
     }

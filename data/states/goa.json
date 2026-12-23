@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
-  "total": 6,
+  "generatedAt": "2026-12-23T08:50:29.622Z",
+  "total": 7,
   "jobs": [
     {
       "id": "competitor-freejobalert-89886fa6ff4f4fdb",
@@ -320,6 +320,47 @@
           "label": "Last Date for Apply Online Advt No 06/2026",
           "date": "2027-01-05",
           "dateText": "05/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-4eac6278350bbbe7",
+      "type": "job",
+      "title": "GSHEC Programmer Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.dhe.goa.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gshec-programmer-recruitment-2026-3092955",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "Goa State Higher Education Council (GSHEC), Porvorim",
+      "eligibility": "Bachelor’s Degree in Computer Engineering/Information Technology /Electronics and Telecommunications or Master in Computer Applications/Computer Science",
+      "notificationLink": "https://dhe.goa.gov.in/resource/getDocument/pdf%20%200%201674/",
+      "officialLinks": [
+        {
+          "url": "https://dhe.goa.gov.in/resource/getDocument/pdf%20%200%201674/",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.dhe.goa.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.dhe.goa.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Last Date for Submission of Online Applications",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
         }
       ]
     }

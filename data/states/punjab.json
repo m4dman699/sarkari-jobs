@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "generatedAt": "2026-12-23T08:50:29.622Z",
   "total": 40,
   "jobs": [
     {
@@ -206,6 +206,14 @@
         {
           "url": "https://www.nitj.ac.in/",
           "label": "Apply Online"
+        },
+        {
+          "url": "https://v1.nitj.ac.in/faculty_recruitment/login",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://nitj.ac.in/files/1797665495233-Faculty_Advt_Final_December_2026.pdf",
+          "label": "Official Notification"
         }
       ],
       "officialLink": "https://www.nitj.ac.in/",
@@ -220,7 +228,12 @@
           "date": "2027-01-21",
           "dateText": "21 January 2027"
         }
-      ]
+      ],
+      "openDate": "2026-12-22",
+      "vacancies": "86",
+      "eligibility": "Relevant PhD with prescribed academic qualifications and experience",
+      "applicationFee": "for NIT Jalandhar Faculty Recruitment? The fee is ₹2,000 for General/OBC candidates and ₹1,000 for SC/ST/EWS/PwBD candidates and women. Overseas candidates pay ₹2,000 or USD 50. Q7. What is the",
+      "notificationLink": "https://nitj.ac.in/files/1797665495233-Faculty_Advt_Final_December_2026.pdf"
     },
     {
       "id": "aHR0cHM6Ly9wcHNjLmdvdi5pbi9pbmRleC5hc3B4P3BhZ2U9MTQ4NiZ0YWJpZD00MyZ0YWJsaW5raWQ9NDUyNiZ0YWJsaW5reWVzPTE",
@@ -299,19 +312,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": "2026-09-01"
-    },
-    {
-      "id": "aHR0cHM6Ly9wcHNjLmdvdi5pbi9pbmRleC5hc3B4P3BhZ2U9Mjc5MyZ0YWJpZD0xMCZ0YWJsaW5raWQ9NjgzMg",
-      "type": "job",
-      "title": "PUBLIC NOTICE REGARDING RESCHEDULE OF COMPETITIVE EXAMINATION FOR THE POSTS OF RESEARCH OFFICER GROUP-A IN THE DEPARTMENT OF PLANNING STATE DIRECTORATE OF STATISTICS UPLOADED ON 25",
-      "source": "PPSC",
-      "category": "State PSC",
-      "state": "Punjab",
-      "link": "https://ppsc.gov.in/index.aspx?page=2793&tabid=10&tablinkid=6832",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": "2026-08-25"
     },
     {
       "id": "aHR0cHM6Ly9wcHNjLmdvdi5pbi9pbmRleC5hc3B4P3BhZ2U9Mjc2MSZ0YWJpZD0xMCZ0YWJsaW5raWQ9NjgwMA",
@@ -844,6 +844,52 @@
           "label": "Closing date of online registration",
           "date": "2027-01-20",
           "dateText": "20 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-b60e72ff2f5563dd",
+      "type": "job",
+      "title": "IISER Mohali Junior Research Fellow Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://iisermohali.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/iiser-mohali-junior-research-fellow-jrf-recruitment-2026-3092865",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "IISER Mohali, SAS Nagar, Punjab",
+      "eligibility": "Postgraduate degree in Biotechnology or Microbiology; Graduate or Postgraduate degree in Bioscience & Bioengineering OR Chemical Engineering also considered; national-level tests like NET, GATE, etc. are mandatory",
+      "notificationLink": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/walk-in-interview-for-a-jrf-position-in-a-dst-funded-project-2",
+      "officialLinks": [
+        {
+          "url": "https://web.iisermohali.ac.in/noticeportal/iiserm-project-openings/walk-in-interview-for-a-jrf-position-in-a-dst-funded-project-2",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://iisermohali.ac.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://iisermohali.ac.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
         }
       ]
     }

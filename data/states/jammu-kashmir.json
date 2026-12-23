@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
-  "total": 51,
+  "generatedAt": "2026-12-23T08:50:29.622Z",
+  "total": 52,
   "jobs": [
     {
       "id": "competitor-freejobalert-92bbc0cb66d2817b",
@@ -1040,6 +1040,45 @@
           "label": "Open Merit (OM)",
           "date": "2008-01-01",
           "dateText": "40 Years 01-01-1986 01-01-2008"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-f760e4cd7b2c3a8e",
+      "type": "job",
+      "title": "JK Police Telecommunication Syllabus & Exam Pattern - Download PDF",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Police",
+      "state": "Jammu & Kashmir",
+      "link": "https://jkssb.nic.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jk-police-telecommunication-syllabus-and-exam-pattern-3092909",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "JK Police Telecommunication Syllabus &",
+      "notificationLink": "https://www.jkssb.nic.in/Pdf/Advertisement_15OF2025_31122025.pdf",
+      "officialLinks": [
+        {
+          "url": "https://jkssb.nic.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/Syllabus_Constable_Telecommunication_photographer_21102026.pdf",
+          "label": "JK Police Telecommunication Syllabus 2026 PDF"
+        },
+        {
+          "url": "https://www.jkssb.nic.in/Pdf/Advertisement_15OF2025_31122025.pdf",
+          "label": "Official Recruitment Notification"
+        }
+      ],
+      "officialLink": "https://jkssb.nic.in/",
+      "milestones": [
+        {
+          "label": "Syllabus Release Date",
+          "date": "2026-10-21",
+          "dateText": "21 October 2026"
         }
       ]
     }

@@ -1,52 +1,7 @@
 {
-  "generatedAt": "2026-12-22T08:57:46.523Z",
+  "generatedAt": "2026-12-23T08:50:29.622Z",
   "total": 14,
   "jobs": [
-    {
-      "id": "competitor-freejobalert-248e8fe28682d409",
-      "type": "job",
-      "title": "AIIMS Bilaspur Recruitment 2026 – Apply Offline for 73 Professor, Associate Professor and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://aiimsbilaspur.edu.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-bilaspur-recruitment-2026-apply-offline-for-73-professor-associate-professor-and-more-posts-3084131",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-24",
-      "publishedDate": "2026-11-24",
-      "organization": "All India Institute of Medical Sciences, Bilaspur, Himachal Pradesh",
-      "lastDate": "2026-12-21",
-      "vacancies": "73",
-      "notificationLink": "https://aiimsbilaspur.edu.in/sites/default/files/2026-11/Advertisement%20Nov%202026.pdf",
-      "officialLinks": [
-        {
-          "url": "https://aiimsbilaspur.edu.in",
-          "label": "Official Website"
-        },
-        {
-          "url": "https://aiimsbilaspur.edu.in/sites/default/files/2026-11/Advertisement%20Nov%202026.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://aiimsgorakhpur.edu.in",
-          "label": "Official Website"
-        },
-        {
-          "url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/Advertisement-13.pdf",
-          "label": "AIIMS Gorakhpur Faculty Notification PDF"
-        }
-      ],
-      "officialLink": "https://aiimsbilaspur.edu.in",
-      "milestones": [
-        {
-          "label": "Last Date to Apply",
-          "date": "2026-12-21",
-          "dateText": "21 December 2026, 5:00 PM (hard copy must reach); Google form closes 14 December 2026, 5:0"
-        }
-      ]
-    },
     {
       "id": "competitor-freejobalert-db68a610ffa92e25",
       "type": "job",
@@ -247,6 +202,66 @@
           "label": "Online Application Last Date (11:59 PM)",
           "date": "2027-01-18",
           "dateText": "18 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-d1cd1ee2ae53191c",
+      "type": "job",
+      "title": "HPPSC Allied Services Recruitment 2026 – Apply Online for 52 Election Kanungo and Excise Officer Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Himachal Pradesh",
+      "link": "https://hppsc.hp.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/hppsc-allied-services-recruitment-2026-notification-out-3092850",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "HPPSC Allied Services",
+      "lastDate": "2027-01-18",
+      "vacancies": "52",
+      "ageLimit": "18 to below 45 Years",
+      "eligibility": "Any Bachelor's Degree",
+      "applicationFee": "Rs. 600",
+      "notificationLink": "https://hppsc.hp.gov.in/CommonControls/CMSFileView?qs=oeMK915q2HkdpWSZ%2B0aaIFmLDoF0cTjGvKykbXugJ5FH4sUacllacTPKnFWXJ1fOCjWSHS8dDLP0G6jj39A5Q3ibz9ZTQSNEnziwfPuOH2k%3D",
+      "officialLinks": [
+        {
+          "url": "https://hppsc.hp.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://hppsc.hp.gov.in/CommonControls/CMSFileView?qs=oeMK915q2HkdpWSZ%2B0aaIFmLDoF0cTjGvKykbXugJ5FH4sUacllacTPKnFWXJ1fOCjWSHS8dDLP0G6jj39A5Q3ibz9ZTQSNEnziwfPuOH2k%3D",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://hppsc.hp.gov.in/",
+      "milestones": [
+        {
+          "label": "Notification Release Date",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027 (11:59 PM)"
+        },
+        {
+          "label": "Last Date to Apply Online",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027 (11:59 PM)"
+        },
+        {
+          "label": "Last Date for Fee Payment",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027 (11:59 PM)"
+        },
+        {
+          "label": "Age Calculation Date",
+          "date": "2026-01-01",
+          "dateText": "1 January 2026"
         }
       ]
     },
