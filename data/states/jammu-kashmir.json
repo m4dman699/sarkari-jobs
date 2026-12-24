@@ -1,61 +1,7 @@
 {
-  "generatedAt": "2026-12-23T08:50:29.622Z",
+  "generatedAt": "2026-12-24T08:54:41.670Z",
   "total": 52,
   "jobs": [
-    {
-      "id": "competitor-freejobalert-92bbc0cb66d2817b",
-      "type": "job",
-      "title": "JK Anganwadi Boniyar Sahayikas Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Jammu & Kashmir",
-      "link": "https://baramulla.nic.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/child-development-project-officer-poshan-project-recruitment-2026-3088286",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-17",
-      "publishedDate": "2026-12-17",
-      "organization": "JK Anganwadi Boniyar Sahayikas",
-      "lastDate": "2026-12-22",
-      "vacancies": "1",
-      "ageLimit": "18-37 years",
-      "eligibility": "Matriculation (not less than 8th standard if no matriculate is available in the panch ward)",
-      "notificationLink": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17966287703495.pdf",
-      "officialLinks": [
-        {
-          "url": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17966287703495.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://baramulla.nic.in/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://baramulla.nic.in/",
-      "milestones": [
-        {
-          "label": "Notification No. and date",
-          "date": "2026-12-05",
-          "dateText": "CDPO/POSHAN/Adv/2026/ 386-99, dated 05-12-2026"
-        },
-        {
-          "label": "Last Date to Apply",
-          "date": "2026-12-22",
-          "dateText": "22-12-2026"
-        },
-        {
-          "label": "Date of advertisement notice",
-          "date": "2026-12-05",
-          "dateText": "05-12-2026"
-        },
-        {
-          "label": "Last date to deposit the application with documents",
-          "date": "2026-12-22",
-          "dateText": "22-12-2026"
-        }
-      ]
-    },
     {
       "id": "competitor-sarkariresult-a58bfc1badc0557f",
       "type": "job",
@@ -259,6 +205,77 @@
           "label": "Cut-off date for post-qualification experience",
           "date": "2026-08-01",
           "dateText": "01-08-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7be1eb3aed6c6ca2",
+      "type": "job",
+      "title": "JKSSB JE Recruitment 2026 Notification Out – Apply Online for 127 Junior Engineer Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Defence",
+      "state": "See linked notice",
+      "link": "https://www.jkssb.nic.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jkssb-junior-engineer-recruitment-2026-3074735",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "organization": "JKSSB JE",
+      "openDate": "2026-11-23",
+      "lastDate": "2027-01-01",
+      "vacancies": "127",
+      "applicationFee": "SC, ST-1, ST-2, EWS and PwBD Rs. 500/- Other candidates Rs. 600/- Applications received without the prescribed fee are summarily rejected. The fee once paid is not refunded under any circumstances and is not adjusted against any other examination or selection. JKSSB Junior Engineer Mechanical",
+      "notificationLink": "https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://jkssb.nic.in/Pdf/Extension_Notice_10OF2026_22122026.pdf",
+          "label": "Extension Notice (22 December 2026)"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.jkssb.nic.in",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/Notice_10OF2026_15112026.pdf",
+          "label": "Postponement Notice (15 Nov 2026)"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/Corrigendum_Advt_10OF2026_19112026.pdf",
+          "label": "Corrigendum (19 Nov 2026)"
+        }
+      ],
+      "officialLink": "https://www.jkssb.nic.in",
+      "milestones": [
+        {
+          "label": "Application Start Date",
+          "date": "2026-11-23",
+          "dateText": "23.11.2026 (12:00 AM)"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027 (11:59 PM)"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-10-21",
+          "dateText": "21.10.2026"
+        },
+        {
+          "label": "Online Application Start Date",
+          "date": "2026-11-23",
+          "dateText": "23.11.2026 (12:00 AM)"
+        },
+        {
+          "label": "Last Date for Online Application",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027 (11:59 PM)"
         }
       ]
     },

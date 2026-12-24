@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T08:50:29.622Z",
-  "total": 23,
+  "generatedAt": "2026-12-24T08:54:41.670Z",
+  "total": 24,
   "jobs": [
     {
       "id": "competitor-freejobalert-62cabeea8b96cfb0",
@@ -1168,6 +1168,54 @@
         },
         {
           "label": "Last Date for Receipt of Application",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-4f1f398e1ce35621",
+      "type": "job",
+      "title": "IGIMS Patna Senior Resident Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.igims.org",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/igims-patna-senior-resident-recruitment-2026-3093392",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "organization": "Indira Gandhi Institute of Medical Sciences (IGIMS Patna), Patna, Bihar",
+      "ageLimit": "Maximum 45 years",
+      "eligibility": "The notice prints no separate essential qualification; its marking scheme gives marks for MBBS and MS/MD/DNB, additional qualification, publications, presentations, awards, training, projects and subject knowledge.",
+      "applicationFee": "for this recruitment? General / Others: Rs. 1000. SC/ST: Rs. 250. Q5. What is the",
+      "notificationLink": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.igims.org/resources/uploads/TenderManagement/179800473967.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.igims.org",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.igims.org",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-21",
+          "dateText": "21 December 2026"
+        },
+        {
+          "label": "Walk-in Interview",
           "date": "2027-01-09",
           "dateText": "9 January 2027"
         }
