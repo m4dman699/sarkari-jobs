@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:54:41.670Z",
-  "total": 3,
+  "generatedAt": "2026-12-25T09:03:21.260Z",
+  "total": 4,
   "jobs": [
     {
       "id": "competitor-freejobalert-98461fa3cd9f730c",
@@ -160,6 +160,59 @@
           "label": "Accepted and Rejected Lists Released (Sr Dev., Dev., IT Asst.)",
           "date": "2026-12-21",
           "dateText": "21-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-4eed939dc3d98881",
+      "type": "job",
+      "title": "Sikkim University Faculty Recruitment 2026 – Apply Online for 71 Professor, Associate & Assistant Professor Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "Sikkim",
+      "link": "https://www.cus.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sikkim-university-recruitment-2026-professor-3093797",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-24",
+      "publishedDate": "2026-12-24",
+      "organization": "Sikkim University Faculty",
+      "vacancies": "71",
+      "eligibility": "Ph.D. for Professor and Associate Professor; Assistant Professor as per UGC Regulations, 2018 (details below)",
+      "applicationFee": "Rs. 1,000/- for General and OBC; Nil for SC/ST/PwBD/Women",
+      "notificationLink": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/TEACHING%20ADVERTISEMENT-%202026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.cus.ac.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/TEACHING%20ADVERTISEMENT-%202026.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.cus.ac.in",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-24",
+          "dateText": "24-12-2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-25",
+          "dateText": "Last date 25-01-2027; hard copy must reach by 01-02-2027"
+        },
+        {
+          "label": "Date of Appointment Notice",
+          "date": "2026-12-24",
+          "dateText": "24-12-2026"
+        },
+        {
+          "label": "Last date of online application",
+          "date": "2027-01-25",
+          "dateText": "25-01-2027"
         }
       ]
     }

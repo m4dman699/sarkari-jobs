@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:54:41.670Z",
-  "total": 9,
+  "generatedAt": "2026-12-25T09:03:21.260Z",
+  "total": 10,
   "jobs": [
     {
       "id": "competitor-freejobalert-4c35e0b31b27f3d5",
@@ -88,6 +88,14 @@
         {
           "url": "https://siddipet.telangana.gov.in/",
           "label": "Siddipet District Official Website"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s389f0fd5c927d466d6ec9a21b9ac34ffa/uploads/2026/12/17980942417426.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://mulugu.telangana.gov.in",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://Khammam.telangana.gov.in",
@@ -415,6 +423,52 @@
           "label": "Last date for applications to reach the office",
           "date": "2027-01-15",
           "dateText": "Within 30 days from the date of advertisement - about 15-01-2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e61ff2358393f59c",
+      "type": "job",
+      "title": "Hanumakonda District Court Addl. Public Prosecutor Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Judiciary",
+      "state": "See linked notice",
+      "link": "https://hanumakonda.dcourts.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/hanumakonda-district-court-addl-public-prosecutor-recruitment-2026-3093893",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-24",
+      "publishedDate": "2026-12-24",
+      "organization": "Office of the Principal District Judge, Hanumakonda (Hanumakonda District Court), Telangana",
+      "eligibility": "Advocates having (10) years and above standing at the Bar and not involved in any Criminal Case",
+      "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec04ddcbe25988981920c872c1787382/uploads/2026/12/2026122415.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec04ddcbe25988981920c872c1787382/uploads/2026/12/2026122415.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://hanumakonda.dcourts.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://hanumakonda.dcourts.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Date of Circular",
+          "date": "2026-12-15",
+          "dateText": "15 December 2026"
+        },
+        {
+          "label": "Last Date for Submission of Applications (by 5:00 PM)",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
         }
       ]
     }

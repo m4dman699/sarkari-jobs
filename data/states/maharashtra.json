@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:54:41.670Z",
+  "generatedAt": "2026-12-25T09:03:21.260Z",
   "total": 33,
   "jobs": [
     {
@@ -77,6 +77,10 @@
         {
           "url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
           "label": "ECHS Joshimath Notification PDF"
+        },
+        {
+          "url": "https://echs.gov.in",
+          "label": "ECHS Official Website"
         }
       ],
       "officialLink": "https://www.echs.gov.in",
@@ -1100,52 +1104,6 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-cd0677e2614b1e79",
-      "type": "job",
-      "title": "Deccan Education Society Sangli Recruitment 2026 – Walkin for 28 CHB Teacher Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Teaching",
-      "state": "See linked notice",
-      "link": "https://www.unishivaji.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/deccan-education-society-sangli-recruitment-2026-chb-teacher-3089076",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-09",
-      "publishedDate": "2026-12-09",
-      "organization": "Deccan Education Society, Pune (Sangli Divisional Office) (Deccan Education Society Sangli), Maharashtra",
-      "eligibility": "As per Maharashtra Government Higher and Technical Education Department norms.",
-      "notificationLink": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Dec/09-Dec/sangali.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Dec/09-Dec/sangali.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.unishivaji.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.unishivaji.ac.in",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-15",
-          "dateText": "15 December 2026"
-        },
-        {
-          "label": "Date of notice",
-          "date": "2026-12-09",
-          "dateText": "9 December 2026"
-        },
-        {
-          "label": "Walk-in interview (3:00 PM)",
-          "date": "2026-12-15",
-          "dateText": "15 December 2026"
-        }
-      ]
-    },
-    {
       "id": "competitor-freejobalert-0710ca6566946e43",
       "type": "job",
       "title": "KRCL Deputy Chief Mechanical Engineer Recruitment 2026 – Apply Offline",
@@ -2114,6 +2072,52 @@
           "label": "Last Date (approx: 21 days from publication)",
           "date": "2027-01-12",
           "dateText": "12 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c3349ed035ce68a0",
+      "type": "job",
+      "title": "PDKV Assistant Professor Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://pdkv.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pdkv-contractual-assistant-professor-statistics-recruitment-2026-3093864",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-24",
+      "publishedDate": "2026-12-24",
+      "organization": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth, Akola - College of Agriculture, Nagpur (PDKV), Maharashtra",
+      "eligibility": "M. Sc (Statistics), with NET or Ph. D",
+      "notificationLink": "https://www.pdkv.ac.in/Recruitment/adcoanagpur_advt_3312_241226.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.pdkv.ac.in/Recruitment/adcoanagpur_advt_3312_241226.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://pdkv.ac.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://pdkv.ac.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (reporting 10:00 AM)",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
         }
       ]
     }

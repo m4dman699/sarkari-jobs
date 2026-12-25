@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:54:41.670Z",
-  "total": 61,
+  "generatedAt": "2026-12-25T09:03:21.260Z",
+  "total": 58,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -23,19 +23,6 @@
       "category": "Judiciary",
       "state": "Delhi",
       "link": "https://delhihighcourt.nic.in/files/2026-12/announcements/drat.pdf",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vZmlsZXMvMjAyNi0xMi9hbm5vdW5jZW1lbnRzLzU4NTFjYWxjdXR0YWFkdmVydC5wZGY",
-      "type": "job",
-      "title": "Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the West Bengal Judicial Service by way of Direct Recruitment for the year",
-      "source": "Delhi High Court",
-      "category": "Judiciary",
-      "state": "Delhi",
-      "link": "https://delhihighcourt.nic.in/files/2026-12/announcements/5851calcuttaadvert.pdf",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -461,6 +448,14 @@
         {
           "url": "https://www.iiitd.ac.in",
           "label": "IIIT-Delhi Official Website"
+        },
+        {
+          "url": "https://aiimsjodhpur.edu.in/recruitment/Research/2026/1798088813_Dr.%20Kirti%20Chaudhry%20(Project%20Research%20Scientist-I).pdf",
+          "label": "AIIMS Jodhpur Official Notification PDF"
+        },
+        {
+          "url": "http://www.aiimsjodhpur.edu.in",
+          "label": "AIIMS Jodhpur Official Website"
         }
       ],
       "officialLink": "https://www.aiims.edu",
@@ -850,21 +845,35 @@
     {
       "id": "competitor-freejobalert-e7ace83e153bc39f",
       "type": "job",
-      "title": "IIT Delhi Recruitment 2026 – Apply Online for 200 Assistant, Technical Assistant and More Posts",
+      "title": "IIT Delhi Non Teaching Online Form 2026 (200 Vacancy)",
       "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
       "publisher": "FreeJobAlert",
-      "category": "Government jobs",
+      "category": "Teaching",
       "state": "Delhi",
       "link": "https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html",
       "sourceListingUrl": "https://www.freejobalert.com/articles/iit-delhi-recruitment-2026-assistant-technical-assistant-3093446",
       "discoveredVia": "https://www.freejobalert.com/feed/",
       "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-23",
+      "factCheckedAt": "2026-12-24",
       "publishedDate": "2026-12-23",
-      "organization": "Indian Institute of Technology Delhi (IIT Delhi)",
       "openDate": "2026-12-23",
       "lastDate": "2027-01-22",
+      "organization": "Indian Institute of Technology Delhi (IIT Delhi)",
       "vacancies": "200",
+      "eligibility": "Diploma, Graduate, B.E./B.Tech, Postgraduate, MBBS and Other Relevant Qualifications",
+      "milestones": [
+        {
+          "label": "Application Start Date",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-22",
+          "dateText": "22 January 2027"
+        }
+      ],
+      "officialLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html",
       "notificationLink": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
       "officialLinks": [
         {
@@ -878,19 +887,18 @@
         {
           "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
           "label": "Official Notification PDF (Advt. No. Rectt./03/2026(DR))"
-        }
-      ],
-      "officialLink": "https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html",
-      "milestones": [
-        {
-          "label": "Application Start Date",
-          "date": "2026-12-23",
-          "dateText": "23 December 2026"
         },
         {
-          "label": "Last Date to Apply",
-          "date": "2027-01-22",
-          "dateText": "22 January 2027"
+          "url": "https://home.iitd.ac.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://g03.tcsion.com/per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5101581061.pdf",
+          "label": "Online Application Instructions PDF"
+        },
+        {
+          "url": "https://owncloud.iitd.ac.in/s/SKJcbReXBiPPf7b",
+          "label": "Examination Scheme and Syllabus"
         }
       ]
     },
@@ -982,101 +990,6 @@
           "label": "Last Date for Physical Submission of Application",
           "date": "2027-01-30",
           "dateText": "30.01.2027 (04:30 PM)"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-f90f978680f3c755",
-      "type": "job",
-      "title": "Lady Irwin College Assistant Professor Recruitment 2026 – Walkin",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Teaching",
-      "state": "See linked notice",
-      "link": "https://www.du.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/lady-irwin-college-assistant-professor-recruitment-2026-3089122",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-09",
-      "publishedDate": "2026-12-09",
-      "organization": "Lady Irwin College (University of Delhi), New Delhi",
-      "ageLimit": "Maximum 70 years",
-      "eligibility": "Same as prescribed for appointment of regular Assistant Professor of Universities/College in UGC regulations",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://www.du.ac.in/uploads/new-web/09122026_Walk-in-Interview-Psychology-Guest%20faculty%20.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.du.ac.in/uploads/new-web/09122026_Walk-in-Interview-Psychology-Guest%20faculty%20.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.du.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.du.ac.in",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-28",
-          "dateText": "28 December 2026"
-        },
-        {
-          "label": "Notice Date",
-          "date": "2026-12-09",
-          "dateText": "9 December 2026"
-        },
-        {
-          "label": "Walk-in Interview (9:30 am)",
-          "date": "2026-12-28",
-          "dateText": "28 December 2026"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-410eea1f0639304d",
-      "type": "job",
-      "title": "AUD Delhi Recruitment 2026 – Apply Online for 6 Steno, Deputy Registrar and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Delhi",
-      "link": "https://aud.delhi.gov.in/#careers",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/aud-delhi-recruitment-2026-apply-online-for-6-steno-deputy-registrar-and-more-posts-3082173",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-09",
-      "publishedDate": "2026-12-09",
-      "organization": "Dr. B.R. Ambedkar University Delhi",
-      "vacancies": "6",
-      "ageLimit": "Varies by post",
-      "applicationFee": "Rs. 1000/-, Rs. 500/- or Rs. 300/- by post group for UR, OBC and EWS; none for SC/ ST/ PWD/ Women",
-      "notificationLink": "https://aud.delhi.gov.in/sites/default/files/2026-11/2026_detailed_advertisement_nts_2.pdf",
-      "officialLinks": [
-        {
-          "url": "https://aud.delhi.gov.in/#careers",
-          "label": "Apply Online – AUD careers portal"
-        },
-        {
-          "url": "https://aud.delhi.gov.in/sites/default/files/2026-11/2026_detailed_advertisement_nts_2.pdf",
-          "label": "AUD Recruitment 2026 Official Notification PDF"
-        },
-        {
-          "url": "https://aud.delhi.gov.in",
-          "label": "Dr. B.R. Ambedkar University Delhi Official Website"
-        }
-      ],
-      "officialLink": "https://aud.delhi.gov.in/#careers",
-      "milestones": [
-        {
-          "label": "Date of advertisement",
-          "date": "2026-11-12",
-          "dateText": "12.11.2026"
-        },
-        {
-          "label": "Last Date Extension Notice PDF (09 Dec 2026)",
-          "date": "2026-12-09",
-          "dateText": "Public Notice dated 09.12.2026 - last date for online applications"
         }
       ]
     },
@@ -1308,93 +1221,6 @@
           "label": "Last Date of Submission",
           "date": "2027-01-22",
           "dateText": "22 January 2027"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-8ad7a17c3f4cfeb4",
-      "type": "job",
-      "title": "UCMS Recruitment 2026 – Apply for 43 Senior Resident / Senior Demonstrator Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.ucms.ac.in/ucmsSRSD2026/index.html",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ucms-recruitment-2026-senior-resident-senior-demonstrator-3090003",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-12",
-      "publishedDate": "2026-12-09",
-      "organization": "University College of Medical Sciences (UCMS), University of Delhi",
-      "openDate": "2026-12-09",
-      "vacancies": "43",
-      "ageLimit": "Maximum 40 years for postgraduate and postdoctoral degree holders, with applicable relaxation",
-      "eligibility": "Relevant PG Degree/Diploma, M.Sc. (Medical), MDS or MBBS, subject to prescribed conditions",
-      "applicationFee": "Rs. 500 for UR/OBC/EWS; Nil for SC/ST/PwBD/Women",
-      "notificationLink": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/notifications/2/194/bb4xYpg0fhL6nDqTdHh9QpKyxazHxHVTnyEgilMV.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.ucms.ac.in/",
-          "label": "Official Website"
-        },
-        {
-          "url": "https://www.ucms.ac.in/ucmsSRSD2026/index.html",
-          "label": "Apply Online"
-        },
-        {
-          "url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/notifications/2/194/bb4xYpg0fhL6nDqTdHh9QpKyxazHxHVTnyEgilMV.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.ucms.ac.in/common/onlinepayment",
-          "label": "Application Fee Payment"
-        },
-        {
-          "url": "https://www.ucms.ac.in/administration/showcareers",
-          "label": "Official Recruitment Page"
-        }
-      ],
-      "officialLink": "https://www.ucms.ac.in/ucmsSRSD2026/index.html",
-      "milestones": [
-        {
-          "label": "Notification Date",
-          "date": "2026-12-09",
-          "dateText": "9 December 2026"
-        },
-        {
-          "label": "Walk-in Interview Dates",
-          "date": "2026-12-16",
-          "dateText": "16 and 16 December 2026 (Department-wise)"
-        },
-        {
-          "label": "Notification Release Date",
-          "date": "2026-12-09",
-          "dateText": "9 December 2026"
-        },
-        {
-          "label": "Online Application Start Date",
-          "date": "2026-12-09",
-          "dateText": "9 December 2026"
-        },
-        {
-          "label": "Walk-in Interview for 7 Departments",
-          "date": "2026-12-16",
-          "dateText": "16 December 2026"
-        },
-        {
-          "label": "Walk-in Interview for 8 Departments",
-          "date": "2026-12-16",
-          "dateText": "16 December 2026"
-        },
-        {
-          "label": "End Date as per Official Recruitment Listing",
-          "date": "2026-12-18",
-          "dateText": "18 December 2026"
-        },
-        {
-          "label": "Interview Dates",
-          "date": "2026-12-16",
-          "dateText": "16 and 16 December 2026"
         }
       ]
     },
@@ -2741,6 +2567,37 @@
           "label": "Date of Advertisement",
           "date": "2026-11-06",
           "dateText": "6 November 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-baaafd72cbfb94de",
+      "type": "job",
+      "title": "Kamala Nehru College Assistant Professor Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://knc.du.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kamala-nehru-college-assistant-professor-recruitment-2026-3093890",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-24",
+      "publishedDate": "2026-12-24",
+      "organization": "Kamala Nehru College (University of Delhi)",
+      "vacancies": "1",
+      "officialLinks": [
+        {
+          "url": "https://knc.du.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://knc.du.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2026-12-31",
+          "dateText": "31.12.2026"
         }
       ]
     }

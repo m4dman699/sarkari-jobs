@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:54:41.670Z",
-  "total": 7,
+  "generatedAt": "2026-12-25T09:03:21.260Z",
+  "total": 8,
   "jobs": [
     {
       "id": "competitor-freejobalert-89886fa6ff4f4fdb",
@@ -203,6 +203,14 @@
         {
           "url": "https://moradabad.dcourts.gov.in",
           "label": "Official Website"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec03ca3ec598002d2e7662e2ef4bdd58/uploads/2026/12/2026122428.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://jhajjar.dcourts.gov.in/",
+          "label": "Official Website"
         }
       ],
       "officialLink": "https://dcngoa.dcourts.gov.in/",
@@ -320,6 +328,81 @@
           "label": "Last Date for Apply Online Advt No 06/2026",
           "date": "2027-01-05",
           "dateText": "05/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-615c02add6574348",
+      "type": "job",
+      "title": "Goa SSC Group C Recruitment 2026 - Apply Online for 676 MTS, Driver, Sailor and Other Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "SSC",
+      "state": "Goa",
+      "link": "https://cbes.goa.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/goa-ssc-group-c-recruitment-2026-3090472",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-24",
+      "publishedDate": "2026-12-14",
+      "organization": "Goa SSC Group C",
+      "lastDate": "2027-01-04",
+      "vacancies": "676",
+      "eligibility": "SSC/10th Pass or Relevant ITI with Additional Post-Wise Qualifications",
+      "applicationFee": "Rs. 50 to Rs. 200 (Category Wise)",
+      "notificationLink": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://gssc.goa.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cbes.goa.gov.in/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+          "label": "Detailed Notification PDF"
+        },
+        {
+          "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/supplementary-to-advt-no-5-year-2026-dated-23-12-2026.pdf",
+          "label": "Supplementary Notice PDF (23 Dec 2026)"
+        },
+        {
+          "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/brief-advt-no-5-year-2026-dated-14-12-2026.pdf",
+          "label": "Short Notification PDF"
+        },
+        {
+          "url": "https://www.gssc.goa.gov.in/recruitment/candidates/advertisements/",
+          "label": "Official Recruitment Page"
+        }
+      ],
+      "officialLink": "https://cbes.goa.gov.in/",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-04",
+          "dateText": "04 January 2027"
+        },
+        {
+          "label": "Notification Release Date",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date to Apply Online",
+          "date": "2027-01-04",
+          "dateText": "04 January 2027"
+        },
+        {
+          "label": "Age, Qualification and Experience Cut-off Date",
+          "date": "2027-01-04",
+          "dateText": "04 January 2027"
         }
       ]
     },
