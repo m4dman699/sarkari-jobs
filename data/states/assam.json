@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:03:21.260Z",
-  "total": 16,
+  "generatedAt": "2026-12-26T08:41:57.208Z",
+  "total": 18,
   "jobs": [
     {
       "id": "competitor-sarkariresult-7199e6c843a3476c",
@@ -500,6 +500,89 @@
           "label": "Last Date",
           "date": "2027-01-07",
           "dateText": "07/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e4708d26e77862aa",
+      "type": "job",
+      "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://kamrup.assam.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/district-commissioner-kamrup-recruitment-2026-cook-counsellor-3094194",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "Office of the District Commissioner, Kamrup, Assam (Women and Child Development)",
+      "vacancies": "18",
+      "eligibility": "8th pass to a postgraduate degree, depending on the post; local candidate required",
+      "notificationLink": "https://kamrup.assam.gov.in/sites/default/files/public_utility/x3757/kamrup/assets/2026/12/v2-r6t3/MissionVatsalyaAdv%20%282%29.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kamrup.assam.gov.in/sites/default/files/public_utility/x3757/kamrup/assets/2026/12/v2-r6t3/MissionVatsalyaAdv%20%282%29.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://kamrup.assam.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://kamrup.assam.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-22",
+          "dateText": "22 January 2027 (the notice calls it the last date for submission)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9734606d06eccdf2",
+      "type": "job",
+      "title": "Gauhati University Teaching Associate Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://gauhati.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gauhati-university-teaching-associate-recruitment-2026-3094134",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "Gauhati University, Guwahati, Assam",
+      "eligibility": "UGC NET/SLET/Ph.D. as basic criteria; preference to candidates with UGC/CSIR NET and Ph.D. with consistent academic record",
+      "officialLinks": [
+        {
+          "url": "https://gauhati.ac.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://gauhati.ac.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-25",
+          "dateText": "25 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        },
+        {
+          "label": "Last date of submission of application",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
         }
       ]
     }

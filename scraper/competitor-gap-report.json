@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-25T09:03:27.340Z",
-  "durationSeconds": 6,
+  "generatedAt": "2026-12-26T08:42:02.103Z",
+  "durationSeconds": 4,
   "sources": [
     "SarkariResult.com",
     "FreeJobAlert.com"
   ],
   "before": {
-    "total": 2374,
-    "jobs": 1067,
-    "admitCards": 338,
-    "results": 969,
-    "jobsMissingPublicationDate": 150,
-    "jobsMissingClosingDate": 624,
-    "jobsMissingOrganization": 172,
-    "jobsMissingVacancies": 456,
-    "jobsMissingEligibility": 561,
-    "jobsMissingApplicationFee": 710,
-    "jobsMissingOfficialLink": 0,
-    "admitCardsMissingPublishedDate": 20,
-    "resultsMissingPublishedDate": 75,
-    "resultsMissingResultDate": 474
-  },
-  "after": {
-    "total": 2427,
-    "jobs": 1110,
+    "total": 2406,
+    "jobs": 1089,
     "admitCards": 341,
     "results": 976,
-    "jobsMissingPublicationDate": 148,
-    "jobsMissingClosingDate": 633,
-    "jobsMissingOrganization": 170,
-    "jobsMissingVacancies": 459,
-    "jobsMissingEligibility": 572,
-    "jobsMissingApplicationFee": 734,
+    "jobsMissingPublicationDate": 150,
+    "jobsMissingClosingDate": 635,
+    "jobsMissingOrganization": 172,
+    "jobsMissingVacancies": 458,
+    "jobsMissingEligibility": 561,
+    "jobsMissingApplicationFee": 721,
     "jobsMissingOfficialLink": 0,
     "admitCardsMissingPublishedDate": 20,
     "resultsMissingPublishedDate": 75,
     "resultsMissingResultDate": 476
   },
-  "imported": {
-    "job": 79,
-    "admit-card": 3,
-    "result": 7
+  "after": {
+    "total": 2412,
+    "jobs": 1086,
+    "admitCards": 344,
+    "results": 982,
+    "jobsMissingPublicationDate": 148,
+    "jobsMissingClosingDate": 616,
+    "jobsMissingOrganization": 170,
+    "jobsMissingVacancies": 454,
+    "jobsMissingEligibility": 563,
+    "jobsMissingApplicationFee": 720,
+    "jobsMissingOfficialLink": 0,
+    "admitCardsMissingPublishedDate": 20,
+    "resultsMissingPublishedDate": 75,
+    "resultsMissingResultDate": 478
   },
-  "matchedExisting": 29,
-  "filledItems": 15,
+  "imported": {
+    "job": 34,
+    "admit-card": 3,
+    "result": 6
+  },
+  "matchedExisting": 77,
+  "filledItems": 12,
   "removedStale": 0,
-  "removedUncertain": 34,
-  "skippedClosed": 1,
+  "removedUncertain": 35,
+  "skippedClosed": 0,
   "removedNavigation": 2,
   "removalLog": [
     {
@@ -65,211 +65,217 @@
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "CRPF Various Posts Walkin Form 2026 (19 Vacancy)"
+      "title": "District Health and Family Welfare Society Rohtak Recruitment 2026 – Apply Offline for 6 Laboratory Technician and More "
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "NIHE Recruitment 2026 – Apply Online for 8 LDC, Tech. Group IV Technical Assistant and More Posts"
+      "title": "SJHIFM Assistant Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "SIHFW Recruitment 2026 – Apply Offline for 252 Midwifery Educator, Nurse Practitioner Midwifery Posts"
+      "title": "RIMS Recruitment 2026 – Apply Offline for 20 Senior Resident, Senior Resident/Tutor Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin"
+      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "GMRC Recruitment 2026 – Apply Online for Chief General Manager / General Manager Posts"
+      "title": "UPSRLM Retainer Consultant Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DMU Recruitment 2026 – Apply Offline for 29 Professor, Assistant Professor Posts"
+      "title": "NCRPB Young Professional Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "ANGRAU Teaching Associate (Agribusiness Management) Recruitment 2026 – Walk-in"
+      "title": "BRDC Recruitment 2026 – Apply Offline for 4 Molecular Biologist, Analyst and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Gujarat Vidyapith Field Investigator Recruitment 2026 – Walkin for 10 Posts"
+      "title": "District Magistrate Mahisagar Additional Public Prosecutor Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "NIT Uttarakhand Project Associate Recruitment 2026 – Walkin"
+      "title": "ABDM (ABDM State Programme Management Unit) Recruitment 2026 – Walkin for 20 Project Manager, Business Analyst and More "
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline"
+      "title": "DMRC General Manager Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "IIEST Shibpur Site Engineer (Civil Engineering) Recruitment 2026 – Walkin"
+      "title": "CCRAS Senior Research Fellow Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "JKNLU First Vice-Chancellor Recruitment 2026 – Apply Online"
+      "title": "KRCL Deputy Chief Mechanical Engineer Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "UFD Recruitment 2026 – Apply Offline for 6 Research Assistant Posts"
+      "title": "IISER Kolkata Field Worker Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "DFCCIL Tower Wagon Driver (Electrical) Recruitment 2026 – Walkin"
+      "title": "KGMU Junior Research Assistant (Obstetrics and Gynaecology) Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Panjab University Field Investigator Recruitment 2026 – Walk-in"
+      "title": "AVFU Semi-Skilled Worker Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Poshan Project Narbal Recruitment 2026 – Apply Offline for 6 Sanginis, Sahayikas Posts"
+      "title": "ICAR-CTCRI Skill development training Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin"
+      "title": "TMC ACTREC Programmer Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Civil Surgeon Purnia Recruitment 2026 – Walkin for 2 Data Manager-ART, Staff Nurse-ART Posts"
+      "title": "UPSC Assistant Legislative Counsel Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "CDPO Budgam Recruitment 2026 – Apply Offline for 6 Sanginis, Sahayikas Posts"
+      "title": "SRCASW Assistant Professor Recruitment 2026 – Apply Online"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline"
+      "title": "ANSI Office Superintendent Recruitment 2026 – Apply Offline for 7 Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "MGU Aaya Recruitment 2026 – Apply Offline"
+      "title": "AIIMS Jodhpur Junior Research Fellow Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "KAU Assistant Professor (Agricultural Statistics) Recruitment 2026 – Walkin"
+      "title": "GBPUAT Research Fellow (Agronomy) Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "IIFM Recruitment 2026 – Apply Offline for 9 Assistant, Assistant Manager and More Posts"
+      "title": "IISER Berhampur Recruitment 2026 – Walkin for 3 Pediatrician, Gynecologist and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "ESIC Tiruppur Recruitment 2026 – Walkin for 17 Specialist, Senior Resident Posts"
+      "title": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "HP JSV Steno Typist Recruitment 2026 – Apply Offline"
+      "title": "AnSI Senior Secretariat Assistant Recruitment 2026 – Apply Offline for 12 Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Dr. PDKV Recruitment 2026 – Apply Offline for 8 Assistant Professor, Physical Education Instructor Posts"
+      "title": "SCTIMST Junior Research Fellow Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "ChPA Executive Engineer Recruitment 2026 – Apply Online"
+      "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "RRC WR Level-1 DV Date 2026 Out - Download Block Date Notice for Absent Candidates PDF"
+      "title": "NIMS Senior Resident (Medical Gastroenterology) Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "Pulwama KGBV Candidate List 2026 Out - Download Assistant Accountant, Head Cook & Other Posts PDF"
+      "title": "Ordnance Factory Khamari Tenure Based DBW Recruitment 2026 – Apply Offline for 54 Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "KAU Recruitment 2026 – Walkin for 13 Project Associate, Skilled Assistant Posts"
+      "title": "SSB Recruitment 2026 – Apply Offline for 4 Additional Judge Attorney General, Deputy Judge Attorney General Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "AIIMS Nagpur Recruitment 2026 – Apply Online for Research Assistant / Research Nurse Posts"
+      "title": "ESIC Dental College Kalaburagi Faculty Recruitment 2026 – Walkin for 2 Associate Professor, Assistant Professor Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "CHESS Recruitment 2026 – Apply Offline for 25 Graduate Apprentice, Technician Apprentice Posts"
+      "title": "Shivaji University Recruitment 2026 – Walkin for 24 Daily Wage Junior Clerk, Temporary Junior Engineer and More Posts"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "RRAP CARI Consultant (Store) Recruitment 2026 – Walk-in"
+      "title": "NIT Patna Temporary Faculty Recruitment 2026 – Walkin"
     },
     {
       "reason": "stale competitor job without dates",
       "type": "job",
       "publisher": "FreeJobAlert",
-      "title": "IPGME&R Recruitment 2026 – Walkin for 5 Project Nurse, Project Technical Support Posts"
+      "title": "TCIL FTTH Technician with Splicing knowledge Recruitment 2026 – Apply Online for 10 Posts"
+    },
+    {
+      "reason": "stale competitor job without dates",
+      "type": "job",
+      "publisher": "FreeJobAlert",
+      "title": "IISER Kolkata Research Associate II Recruitment 2026 – Walkin"
     }
   ],
   "detailPages": {
-    "targets": 109,
-    "fetched": 108,
-    "cacheHits": 1
+    "targets": 102,
+    "fetched": 102,
+    "cacheHits": 0
   },
   "remainingGaps": {
     "jobsMissingDate": [
@@ -339,9 +345,6 @@
       "Recruitment of Director Advt.No.-07/2025"
     ],
     "jobsMissingVacancies": [
-      "Reserve Bank of India RBI Officers Grade A Online Form 2026",
-      "APSU Recruitment 2026 – Apply Online for 17 Lecturer / Assistant Professor, Lecturer Posts",
-      "NHM Balangir Peer Supporter Recruitment 2026 – Walkin",
       "UKSSSC Constable and Other Post Online Form 2026",
       "IFFCO Management Trainee Online Form 2026",
       "CGPSC Recruitment 2026 – Apply Online for 341 Subedar / Sub Inspector Cadre / Platoon Commander Posts",
@@ -358,7 +361,10 @@
       "AVFCCL Executive Online Form 2026",
       "Indian Army Sports Quota Offline Form 2026",
       "UKSSSC Sub-Inspector Civil Police Online Form 2026",
-      "Collectorate West Champaran Gender Specialist Recruitment 2026 – Apply Online"
+      "Collectorate West Champaran Gender Specialist Recruitment 2026 – Apply Online",
+      "Revenue Department Revenue Sevak Recruitment 2026 – Apply Online for 109 Posts",
+      "Tahsildar Nagpur City Revenue Servant Recruitment 2026 – Apply Online",
+      "Tahsil Office Katol Recruitment 2026 – Apply Online for 10 Kotwal Posts"
     ],
     "jobsMissingOfficialLink": []
   },

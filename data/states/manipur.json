@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:03:21.260Z",
+  "generatedAt": "2026-12-26T08:41:57.208Z",
   "total": 8,
   "jobs": [
     {
@@ -88,52 +88,6 @@
           "label": "Individual Application Last Date",
           "date": "2026-12-31",
           "dateText": "31 December 2026 (submission to the concerned District Superintendent of Police)"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-8d8c136538575d50",
-      "type": "job",
-      "title": "DMU Recruitment 2026 – Apply Offline for 29 Professor, Assistant Professor Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Teaching",
-      "state": "See linked notice",
-      "link": "https://www.dmu.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/dmu-recruitment-2026-professor-assistant-professor-3089531",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-10",
-      "publishedDate": "2026-12-10",
-      "organization": "Dhanamanjuri University, Manipur (DMU), Imphal",
-      "eligibility": "Appointment in accordance with the UGC Regulations, 2018 as amended from time to time; detailed terms and conditions are with the application form on www.dmu.ac.in",
-      "notificationLink": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
-      "officialLinks": [
-        {
-          "url": "https://dmu.ac.in/storage/pdfs/mnoZHTRiG3u8wWQrRCP5SaymHeICvM9X5To35ls4.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.dmu.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.dmu.ac.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2027-01-09",
-          "dateText": "9 January 2027"
-        },
-        {
-          "label": "Date of Advertisement",
-          "date": "2026-12-10",
-          "dateText": "10 December 2026"
-        },
-        {
-          "label": "Last date for receipt of applications (4:30 pm)",
-          "date": "2027-01-09",
-          "dateText": "9 January 2027"
         }
       ]
     },
@@ -286,6 +240,52 @@
           "label": "Last date for receipt of application (4:30 pm)",
           "date": "2027-01-11",
           "dateText": "11 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-184f5460aaf2ab6d",
+      "type": "job",
+      "title": "MTU Faculty Recruitment 2026 – Apply Offline for 15 Professor, Associate Professor Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.mtu.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mtu-recruitment-2026-professor-associate-professor-3094168",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "Manipur Technical University, Imphal (MTU)",
+      "eligibility": "Essential qualifications and eligibility as per UGC Regulations, 2018 read with AICTE norms as amended from time to time, and other relevant rules of the University",
+      "notificationLink": "http://mtu.ac.in/wp-content/uploads/2026/12/Dt-14-12-2026-Notification-for-recruitment-of-Professors-and-Associate-Professors.pdf",
+      "officialLinks": [
+        {
+          "url": "http://mtu.ac.in/wp-content/uploads/2026/12/Dt-14-12-2026-Notification-for-recruitment-of-Professors-and-Associate-Professors.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.mtu.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.mtu.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-14",
+          "dateText": "14 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application (5:00 pm)",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
         }
       ]
     }

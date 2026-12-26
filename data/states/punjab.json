@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:03:21.260Z",
-  "total": 39,
+  "generatedAt": "2026-12-26T08:41:57.208Z",
+  "total": 41,
   "jobs": [
     {
       "id": "competitor-freejobalert-b3334dd2fd9a2b70",
@@ -183,6 +183,51 @@
           "label": "Last date to apply online",
           "date": "2027-01-09",
           "dateText": "09.01.2027 (up to 05:00 PM)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e560d860f9393853",
+      "type": "job",
+      "title": "PAU Field Assistant Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://pau.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pau-field-assistant-recruitment-2026-3094116",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "Punjab Agricultural University (PAU), Ludhiana",
+      "lastDate": "2027-01-12",
+      "vacancies": "1",
+      "ageLimit": "Not less than 18 years and not more than 50 years",
+      "eligibility": "B.Sc./3 years diploma in Engg. & Technology minimum 50% marks",
+      "applicationFee": "DD of Rs.100/- in favour of Comptroller, PAU, Ludhiana",
+      "notificationLink": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7731",
+      "officialLinks": [
+        {
+          "url": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7731",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://pau.edu",
+          "label": "PAU Official Website"
+        }
+      ],
+      "officialLink": "https://pau.edu",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-12",
+          "dateText": "Before 12.01.2027"
+        },
+        {
+          "label": "Last date to send application",
+          "date": "2027-01-12",
+          "dateText": "Before 12.01.2027"
         }
       ]
     },
@@ -839,6 +884,48 @@
           "label": "Walk-in Interview",
           "date": "2027-01-06",
           "dateText": "6 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-319484edf490ef45",
+      "type": "job",
+      "title": "PAU Chowkidar Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://pau.edu",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/pau-chowkidar-by-appointing-junior-field-lab-helper-recruitment-2026-3094100",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "Punjab Agricultural University (PAU), Department of Renewable Energy Engineering, Ludhiana",
+      "vacancies": "1",
+      "eligibility": "Middle with Punjabi",
+      "officialLinks": [
+        {
+          "url": "https://pau.edu",
+          "label": "PAU Official Website"
+        }
+      ],
+      "officialLink": "https://pau.edu",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-05",
+          "dateText": "05.01.2027 (applications received after this date are not considered)"
+        },
+        {
+          "label": "Date of notice (Endst No. 1871-1930)",
+          "date": "2026-12-22",
+          "dateText": "22.12.2026"
+        },
+        {
+          "label": "Last date for applications to reach the office",
+          "date": "2027-01-05",
+          "dateText": "05.01.2027"
         }
       ]
     }

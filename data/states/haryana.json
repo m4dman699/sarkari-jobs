@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:03:21.260Z",
-  "total": 22,
+  "generatedAt": "2026-12-26T08:41:57.208Z",
+  "total": 23,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9oc3NjLmdvdi5pbi9maWxlL2FjMWYyM2NkLWExZTItMWU2Ni04MWEyLTdhMDUwMjI1MDAzMC9yZXN1bHQ",
@@ -636,6 +636,59 @@
           "label": "Last Date",
           "date": "2027-01-11",
           "dateText": "11.01.2027 up to 05:00 PM (must reach; late receipt not considered)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-e4c0b6e467bf6373",
+      "type": "job",
+      "title": "CCS HAU Research Assistant (Social Science) Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.hau.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ccs-hau-research-assistant-social-science-recruitment-2026-3094170",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-25",
+      "publishedDate": "2026-12-24",
+      "organization": "CCS Haryana Agricultural University, College of Agriculture, Bawal (CCS HAU)",
+      "ageLimit": "Maximum 35 years (45 years for in-service candidates of agricultural universities) (on the last date of submission of application)",
+      "eligibility": "Post graduate in any social science discipline with minimum 55% marks with NET /M.Phil. / Ph.D.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ccshau.blob.core.windows.net/ccshaucontainer/news/d50a911c-d016-4e20-aaa4-b1b6ef4ee8d2/RA_Recruitment_notification_COAB.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ccshau.blob.core.windows.net/ccshaucontainer/news/d50a911c-d016-4e20-aaa4-b1b6ef4ee8d2/RA_Recruitment_notification_COAB.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.hau.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.hau.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application (4.30 P.M.)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Interview (10:00 A.M.)",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
         }
       ]
     }
