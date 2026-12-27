@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:41:57.208Z",
+  "generatedAt": "2026-12-27T08:52:22.704Z",
   "total": 18,
   "jobs": [
     {
@@ -40,55 +40,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-b84a902f08fbaa2f",
-      "type": "job",
-      "title": "OAV Lakadipala Recruitment 2026 – Apply Offline for 5 Assistant Cook, Warden and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://nabarangpur.odisha.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/oav-lakadipala-recruitment-2026-assistant-cook-warden-3088128",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-06",
-      "publishedDate": "2026-12-05",
-      "organization": "Odisha Adarsha Vidyalaya, Lakadipala (Boys' Hostel), Tentulikhunti, Nabarangpur District",
-      "lastDate": "2026-12-25",
-      "vacancies": "5",
-      "ageLimit": "Varies by post",
-      "eligibility": "Varies by post: B.A./B.Sc. (Warden), Trained in Cookery (Head Cook), Experience in Cooking (Assistant Cook), HSC Pass (Chowkidar-cum-Sweeper)",
-      "notificationLink": "https://nabarangpur.odisha.gov.in/sites/default/files/2026-12/Hostel%20Recruitment%20OAV%20Tentulikhunti.pdf",
-      "officialLinks": [
-        {
-          "url": "https://nabarangpur.odisha.gov.in/sites/default/files/2026-12/Hostel%20Recruitment%20OAV%20Tentulikhunti.pdf",
-          "label": "OAV Lakadipala Recruitment 2026 Notification PDF"
-        },
-        {
-          "url": "https://nabarangpur.odisha.gov.in",
-          "label": "Nabarangpur District Official Website"
-        }
-      ],
-      "officialLink": "https://nabarangpur.odisha.gov.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-25",
-          "dateText": "Must reach on or before 25.12.2026"
-        },
-        {
-          "label": "Date of Advertisement (Letter No. 330/2026)",
-          "date": "2026-12-05",
-          "dateText": "05.12.2026"
-        },
-        {
-          "label": "Last Date to Apply (application must reach)",
-          "date": "2026-12-25",
-          "dateText": "25.12.2026"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-b2daeab5fb39c3e4",
@@ -770,6 +721,65 @@
           "label": "Last Date for Fee Payment",
           "date": "2027-02-07",
           "dateText": "7 February 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-99d2fd6482b5fda1",
+      "type": "job",
+      "title": "OSSC CTSRE Recruitment 2027 Notification Out – Apply Online for 294 Junior Engineer, Architectural Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Odisha",
+      "link": "https://www.ossc.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ossc-je-architectural-assistant-recruitment-2027-3094254",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-26",
+      "organization": "OSSC CTSRE",
+      "vacancies": "294",
+      "ageLimit": "21 to 42 years as on 01.01.2026",
+      "eligibility": "Diploma in Civil Engineering (JE Civil) or Diploma in Architectural Assistantship (Architectural Assistant)",
+      "applicationFee": "Rs. 500 (SC, ST and PwD candidates do not pay)",
+      "officialLinks": [
+        {
+          "url": "https://www.ossc.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.ossc.gov.in",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-24",
+          "dateText": "24.12.2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-02",
+          "dateText": "02.01.2027 to 01.02.2027"
+        },
+        {
+          "label": "Date of advertisement",
+          "date": "2026-12-24",
+          "dateText": "24.12.2026"
+        },
+        {
+          "label": "Online registration and payment of examination fee starts",
+          "date": "2027-01-02",
+          "dateText": "02.01.2027"
+        },
+        {
+          "label": "Online registration and payment of examination fee ends",
+          "date": "2027-02-01",
+          "dateText": "01.02.2027"
+        },
+        {
+          "label": "Last date to submit the online application",
+          "date": "2027-02-01",
+          "dateText": "01.02.2027"
         }
       ]
     }

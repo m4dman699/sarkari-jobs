@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:41:57.208Z",
+  "generatedAt": "2026-12-27T08:52:22.704Z",
   "total": 9,
   "jobs": [
     {
@@ -245,32 +245,6 @@
       "publishedDate": null
     },
     {
-      "id": "competitor-freejobalert-81ca367128845b01",
-      "type": "job",
-      "title": "Ordnance Factory Khamari Tenure Based DBW Recruitment 2026 – Apply Offline for 54 Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://munitionsindia.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ordnance-factory-khamari-tenure-based-dbw-danger-recruitment-2026-3089813",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "organization": "Ordnance Factory Khamari, Jabalpur, Madhya Pradesh",
-      "ageLimit": "Between 18 to 40 years (as on last date of receipt of application)",
-      "eligibility": "Candidates having National Apprenticeship Certificate (NAC) from NCVT under AOCP Trade.",
-      "applicationFee": "is mentioned in the notification",
-      "officialLinks": [
-        {
-          "url": "https://munitionsindia.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://munitionsindia.in"
-    },
-    {
       "id": "competitor-freejobalert-bb9ec46f4b117219",
       "type": "job",
       "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
@@ -354,6 +328,49 @@
           "label": "Last date to submit application (12.00 Noon - 3.00 P.M.)",
           "date": "2026-12-30",
           "dateText": "30 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-74595ac4cc969cb7",
+      "type": "job",
+      "title": "NDVSU Consultant/Expert Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.ndvsu.org",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ndvsu-consultant-expert-retired-executive-engineer-recruitment-2026-3094238",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-25",
+      "organization": "Nanaji Deshmukh Veterinary Science University, Jabalpur (NDVSU), Madhya Pradesh",
+      "ageLimit": "Maximum 66 years (on the last date of application)",
+      "eligibility": "Master Degree or Bachelor Degree in Civil Engineering, and retired as Executive Engineer (Level 13 or above as per 7th pay / PB-3 Rs. 15,600-39,100 + Grade Pay Rs. 6,600 or above as per 6th pay) from State Govt.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ndvsu.org/assets/images/recruitment/4523_EE.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ndvsu.org/assets/images/recruitment/4523_EE.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.ndvsu.org",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.ndvsu.org",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
         }
       ]
     }

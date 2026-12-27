@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:41:57.208Z",
-  "total": 24,
+  "generatedAt": "2026-12-27T08:52:22.704Z",
+  "total": 25,
   "jobs": [
     {
       "id": "competitor-freejobalert-c481dbd3aa1c3c9e",
@@ -446,6 +446,50 @@
           "label": "Last date to submit the online application",
           "date": "2027-01-07",
           "dateText": "07.01.2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-9e3cdf50bcef788d",
+      "type": "job",
+      "title": "SI-MET Confidential Assistant to Principal Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Police",
+      "state": "See linked notice",
+      "link": "https://www.simet.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/si-met-recruitment-2026-confidential-assistant-to-principal-3094251",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-26",
+      "organization": "State Institute of Medical Education and Technology (SI-MET), a Government of Kerala Undertaking",
+      "lastDate": "2027-01-08",
+      "vacancies": "3",
+      "ageLimit": "Up to 40 years (relaxation for SC/ST/OBC candidates as per rules)",
+      "applicationFee": "Rs. 500 for General; Rs. 250 for SC/ST",
+      "notificationLink": "https://simet.in/storage/2026/12/IKERPSU0000548236_1798112030121-1.pdf",
+      "officialLinks": [
+        {
+          "url": "https://simet.in/storage/2026/12/IKERPSU0000548236_1798112030121-1.pdf",
+          "label": "SI-MET Official Notification PDF"
+        },
+        {
+          "url": "https://www.simet.in",
+          "label": "SI-MET Official Website"
+        }
+      ],
+      "officialLink": "https://www.simet.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027, before 5.00 PM"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-24",
+          "dateText": "24.12.2026"
         }
       ]
     },

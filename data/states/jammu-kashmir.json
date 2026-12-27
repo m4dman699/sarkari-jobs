@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:41:57.208Z",
-  "total": 53,
+  "generatedAt": "2026-12-27T08:52:22.704Z",
+  "total": 54,
   "jobs": [
     {
       "id": "competitor-sarkariresult-a58bfc1badc0557f",
@@ -1195,6 +1195,45 @@
           "label": "Date for counting age",
           "date": "2026-01-01",
           "dateText": "01.01.2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-a2715aa9cadaa840",
+      "type": "job",
+      "title": "JKSSB Exam Calendar 2027 Out - Download Annual OMR, PET/PST and Skill Test Schedule PDF",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Defence",
+      "state": "See linked notice",
+      "link": "https://jkssb.nic.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jkssb-exam-calendar-2027-3094287",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-26",
+      "organization": "Jammu and Kashmir Services Selection Board (JKSSB)",
+      "officialLinks": [
+        {
+          "url": "https://jkssb.nic.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf",
+          "label": "JKSSB Annual Examination Calendar 2027 PDF"
+        }
+      ],
+      "officialLink": "https://jkssb.nic.in",
+      "milestones": [
+        {
+          "label": "Notice Date",
+          "date": "2026-12-24",
+          "dateText": "24-12-2026"
+        },
+        {
+          "label": "Annual Examination Calendar 2027 Issued",
+          "date": "2026-12-24",
+          "dateText": "24-12-2026"
         }
       ]
     }

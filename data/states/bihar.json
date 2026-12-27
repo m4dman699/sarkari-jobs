@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:41:57.208Z",
-  "total": 23,
+  "generatedAt": "2026-12-27T08:52:22.704Z",
+  "total": 24,
   "jobs": [
     {
       "id": "competitor-freejobalert-ec1cb42635baa828",
@@ -690,52 +690,6 @@
       ]
     },
     {
-      "id": "competitor-freejobalert-58b474a8c1cd9fd3",
-      "type": "job",
-      "title": "NIT Patna Temporary Faculty Recruitment 2026 – Walkin",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "http://www.nitp.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-patna-temporary-faculty-recruitment-2026-3089799",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-11",
-      "publishedDate": "2026-12-11",
-      "organization": "National Institute of Technology Patna (NIT Patna), Bihar",
-      "eligibility": "Ph.D degree in relevant/equivalent discipline with first class in preceding degree (if not specifically mentioned by the Institution/university, then 60% marks or 6.5 CGPA); candidates who have submitted Ph.D thesis may also apply",
-      "notificationLink": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1796979371042-af9dbd97c08622f2.pdf",
-      "officialLinks": [
-        {
-          "url": "https://nitp-database-s3.s3.ap-south-1.amazonaws.com/notices/default/1796979371042-af9dbd97c08622f2.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "http://www.nitp.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "http://www.nitp.ac.in",
-      "milestones": [
-        {
-          "label": "Walk-in Date",
-          "date": "2026-12-29",
-          "dateText": "29 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-12-11",
-          "dateText": "11 December 2026"
-        },
-        {
-          "label": "Walk-in Interview (Reporting 10.00AM)",
-          "date": "2026-12-29",
-          "dateText": "29 December 2026"
-        }
-      ]
-    },
-    {
       "id": "competitor-freejobalert-4a4003d9f717fa86",
       "type": "job",
       "title": "ABVIMS & Dr RML Hospital Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts",
@@ -1178,6 +1132,95 @@
           "label": "Last Date for Receipt of Application",
           "date": "2027-01-15",
           "dateText": "15 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7e8a548b85e627f0",
+      "type": "job",
+      "title": "ABVIMS Recruitment 2026 – Walkin for 33 Assistant Professor Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://rmlh.mohfw.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/abvims-recruitment-2026-assistant-professor-3094273",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-26",
+      "organization": "Atal Bihari Vajpayee Institute of Medical Sciences & Dr. RML Hospital, New Delhi (ABVIMS)",
+      "ageLimit": "As prescribed under the applicable Central Health Service Rules and Government of India instructions; age counted on the date of interview (as on the date of interview)",
+      "eligibility": "Recognised MBBS degree included in the Indian Medical Council Act, 1956 schedules, plus a postgraduate degree in the concerned Specialty/Super-Specialty under Schedule VI of the Central Health Service Rules, 2014, and at least three years of teaching experience as Senior Resident/Tutor/Demonstrator/Registrar after the first PG degree.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/dfdfd_removed634262b7-b95f-455e-89ad-968ab9b1fbb8.pdf",
+      "officialLinks": [
+        {
+          "url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/dfdfd_removed634262b7-b95f-455e-89ad-968ab9b1fbb8.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://rmlh.mohfw.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://rmlh.mohfw.gov.in/",
+      "milestones": [
+        {
+          "label": "Walk-in Dates",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027, 12 January 2027, 13 January 2027, 14 January 2027"
+        },
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-495312be42a10688",
+      "type": "job",
+      "title": "Dr. RML Hospital Recruitment 2026 – Apply Offline for 4 Guest Faculty, Guest Lecture Faculty and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://rmlh.mohfw.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/dr-rml-hospital-recruitment-2026-guest-faculty-3094240",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-26",
+      "publishedDate": "2026-12-25",
+      "organization": "Atal Bihari Vajpayee Institute of Medical Sciences & Dr. Ram Manohar Lohia Hospital, New Delhi (Dr. RML Hospital)",
+      "eligibility": "Master in the subject concerned (English, Sociology, Computer or Statistics) with minimum 2-3 years teaching experience in the related subject",
+      "notificationLink": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/rtt-pages-deleted31ef0388-7560-4227-a7cb-11b0e9d8bf80.pdf",
+      "officialLinks": [
+        {
+          "url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/rtt-pages-deleted31ef0388-7560-4227-a7cb-11b0e9d8bf80.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://rmlh.mohfw.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://rmlh.mohfw.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-25",
+          "dateText": "25 December 2026"
+        },
+        {
+          "label": "Last date for resume submission",
+          "date": "2026-12-25",
+          "dateText": "25 December 2026"
         }
       ]
     }
