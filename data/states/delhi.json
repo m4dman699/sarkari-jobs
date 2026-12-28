@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:52:22.704Z",
-  "total": 59,
+  "generatedAt": "2026-12-28T09:52:40.660Z",
+  "total": 60,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -866,8 +866,21 @@
         {
           "url": "https://owncloud.iitd.ac.in/s/SKJcbReXBiPPf7b",
           "label": "Examination Scheme and Syllabus"
+        },
+        {
+          "url": "https://dunt.uod.ac.in/index.php/site/login",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19321&cntnt01returnid=219",
+          "label": "Download Notification"
+        },
+        {
+          "url": "https://www.du.ac.in/",
+          "label": "Official Website"
         }
-      ]
+      ],
+      "applicationFee": "General: 1000/- OBC-NCL / EWS /Female: 800/- SC/ ST/ PH : 600/-"
     },
     {
       "id": "competitor-freejobalert-98d6b3992b1c21d4",
@@ -2669,6 +2682,59 @@
           "label": "Date of Notice",
           "date": "2026-12-23",
           "dateText": "23 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ade44f4d666ef964",
+      "type": "job",
+      "title": "ICSIL Private Secretary Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.icsil.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/icsil-private-secretary-recruitment-2026-3094384",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "organization": "Intelligent Communication Systems India Ltd. (ICSIL), New Delhi, Delhi",
+      "ageLimit": "21 years and above but not more than 55 years",
+      "eligibility": "Graduate and above with 3 years experience in a Government Organization (Desirable).",
+      "applicationFee": "for this recruitment? All Candidates: Rs. 590. Q5. What is the",
+      "notificationLink": "https://icsil.in/sites/default/files/2026-12/NDC%20(PS-Walk-In).pdf",
+      "officialLinks": [
+        {
+          "url": "https://icsil.in/sites/default/files/2026-12/NDC%20(PS-Walk-In).pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.icsil.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.icsil.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        },
+        {
+          "label": "Last Date for Online Registration and Fee Payment",
+          "date": "2027-01-03",
+          "dateText": "3 January 2027"
+        },
+        {
+          "label": "Walk-In-Interview",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
         }
       ]
     }

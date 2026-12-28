@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:52:22.704Z",
-  "total": 9,
+  "generatedAt": "2026-12-28T09:52:40.660Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-81654260d6301eff",
@@ -202,6 +202,148 @@
           "label": "Preliminary Exam",
           "date": "2027-02-07",
           "dateText": "7 February 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-sarkariresult-31e787b053c8da22",
+      "type": "job",
+      "title": "MPPSC Pre 2027 Online Form",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "sourceListingUrl": "https://www.sarkariresult.com/2027/mppsc-pre-15-2026/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "lastDate": "2027-01-08",
+      "organization": "Madhya Pradesh Public Service Commission (MPPSC)",
+      "publishedDate": "2026-12-26",
+      "openDate": "2026-12-26",
+      "examDate": "2027-02-07",
+      "vacancies": "361",
+      "ageLimit": "Minimum 21 years",
+      "eligibility": "Gender Height Chest Chest Expansion Male 168 84 89 Female 155 Not Expected Not Expected",
+      "applicationFee": "General / Other State : 500/- OBC / EWS / SC / ST / for MP Domicile : 250/- PH Candidates for MP Domicile: Rs. 250/- Late Fees : 3000/-",
+      "notificationLink": "https://doc.sarkariresults.org.in/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://doc.sarkariresults.org.in/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+          "label": "Download Notification"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026 | 10:54 AM"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "date": "2027-01-08",
+          "dateText": "08/01/2027"
+        },
+        {
+          "label": "Last Date Pay Exam Fee",
+          "date": "2027-01-08",
+          "dateText": "08/01/2027"
+        },
+        {
+          "label": "Correction Last Date",
+          "date": "2027-01-13",
+          "dateText": "13/01/2027"
+        },
+        {
+          "label": "Jan 2027 Exam Date Available",
+          "date": "2027-02-07",
+          "dateText": "07/02/2027"
+        },
+        {
+          "label": "Admit Card Available",
+          "date": "2027-01-28",
+          "dateText": "28/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-sarkariresult-6dbb9227faab72eb",
+      "type": "job",
+      "title": "MPPSC State Forest Service SFS Online Form 2027",
+      "source": "SarkariResult.com listing (recruiting authority named in notice)",
+      "publisher": "SarkariResult.com",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "sourceListingUrl": "https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/",
+      "discoveredVia": "https://www.sarkariresult.com/latestjob/",
+      "factSource": "SarkariResult.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "lastDate": "2027-01-08",
+      "organization": "Madhya Pradesh Public Service Commission (MPPSC)",
+      "publishedDate": "2026-12-26",
+      "openDate": "2026-12-26",
+      "examDate": "2027-02-07",
+      "vacancies": "36",
+      "ageLimit": "Minimum 21 years",
+      "eligibility": "Bachelor Degree in Science / Mechanics / Agriculture / Forestry OR Physics / Chemistry / Zoology / Botany / Geo Chemistry / Mathematics Statistics / Forestry / Agriculture / Computer / Chemical. More Details Read the Notification.",
+      "applicationFee": "General / Other State : 500/- OBC / EWS / SC / ST / for MP Domicile : 250/- PH Candidates for MP Domicile: Rs. 250/- Late Fees : 3000/-",
+      "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+          "label": "Download Notification"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "milestones": [
+        {
+          "label": "Post Date / Update",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026 | 12:05 PM"
+        },
+        {
+          "label": "Last Date for Apply Online",
+          "date": "2027-01-08",
+          "dateText": "08/01/2027"
+        },
+        {
+          "label": "Last Date Pay Exam Fee",
+          "date": "2027-01-08",
+          "dateText": "08/01/2027"
+        },
+        {
+          "label": "Jan 2027 Correction Last Date",
+          "date": "2026-12-18",
+          "dateText": "18 Dec 2026"
+        },
+        {
+          "label": "to 13 Jan 2027 Exam Date Available",
+          "date": "2027-02-07",
+          "dateText": "07/02/2027"
+        },
+        {
+          "label": "Admit Card Available",
+          "date": "2027-01-28",
+          "dateText": "28/01/2027"
         }
       ]
     },

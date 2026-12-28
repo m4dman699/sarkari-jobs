@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:52:22.704Z",
+  "generatedAt": "2026-12-28T09:52:40.660Z",
   "total": 10,
   "jobs": [
     {
@@ -80,54 +80,6 @@
       ],
       "lastDate": "2026-12-31",
       "vacancies": "30"
-    },
-    {
-      "id": "competitor-freejobalert-69e40e318e0dc9c9",
-      "type": "job",
-      "title": "NIMS System Administrator Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.nims.edu.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/nims-system-administrator-gpu-computing-recruitment-2026-3090052",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-12",
-      "publishedDate": "2026-12-12",
-      "organization": "Nizam's Institute of Medical Sciences (NIMS), Hyderabad, Telangana",
-      "ageLimit": "Maximum 35 years (as on closing date)",
-      "eligibility": "B.E./B.Tech. in Computer Science, IT, Electronics or a related discipline (or MCA/M.Sc. in Computer Science), with at least 3 years of experience administering Linux (Ubuntu/RHEL) servers or workstations, hands-on NVIDIA GPU experience, networking, storage and backup knowledge, Bash and Python scripting, and experience with HPC schedulers or container tools.",
-      "applicationFee": "is Rs.500. Selection is by shortlisting, skills test (may be held) and interview before a committee nominated by the Director. Eligibility, dates and the steps to apply are given below. Key Points Last date: 27 December 2026 Vacancies: 1 How to apply: Offline, by post or in person as the notification says Fee: All cand",
-      "notificationLink": "https://nims.edu.in/NIMSWP/upload/recruitment_uploads/2026-12-12/NotificationforpostofSystemAdministrator.pdf",
-      "officialLinks": [
-        {
-          "url": "https://nims.edu.in/NIMSWP/upload/recruitment_uploads/2026-12-12/NotificationforpostofSystemAdministrator.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.nims.edu.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.nims.edu.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-27",
-          "dateText": "27 December 2026"
-        },
-        {
-          "label": "Date of Employment Notification",
-          "date": "2026-12-10",
-          "dateText": "10 December 2026"
-        },
-        {
-          "label": "Last date for receipt of hard copy of application (5:00 PM)",
-          "date": "2026-12-27",
-          "dateText": "27 December 2026"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-2ff1c12518a5a0de",
@@ -431,6 +383,70 @@
           "label": "Last Date for Submission of Applications (by 5:00 PM)",
           "date": "2026-12-28",
           "dateText": "28 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-72d1c645c6359bf0",
+      "type": "job",
+      "title": "GMC Nalgonda Recruitment 2026 – Apply Offline for 43 Associate Professor & Other Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.gmcnalgonda.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gmc-nalgonda-recruitment-2026-associate-professor-3094303",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "organization": "Government Medical College, Nalgonda (GMC Nalgonda), Telangana",
+      "resultDate": "2027-01-07",
+      "ageLimit": "Below 69 years (as on 31 March 2026)",
+      "eligibility": "MD/MS/DNB in concerned subject",
+      "applicationFee": "for this recruitment? All Candidates: Rs. 500. Q5. What is the",
+      "notificationLink": "https://api.mularemote.in/files/files/notifications/GMC-NLG-%20Contract%20Faculty%20Notification%2028.12.2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://api.mularemote.in/files/files/notifications/GMC-NLG-%20Contract%20Faculty%20Notification%2028.12.2026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.gmcnalgonda.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.gmcnalgonda.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Date of issue of Notification",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Date of receiving of Applications",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Last date of receiving application",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Publication of Provisional Final Merit List",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date & Place for original certificate verification",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
         }
       ]
     }

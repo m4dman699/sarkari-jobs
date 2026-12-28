@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:52:22.704Z",
+  "generatedAt": "2026-12-28T09:52:40.660Z",
   "total": 23,
   "jobs": [
     {
@@ -215,6 +215,44 @@
           "label": "Age Calculation Date",
           "date": "2026-01-01",
           "dateText": "01 January 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-b45e01050636bd51",
+      "type": "job",
+      "title": "IPGME&R-SSKM Recruitment 2026 – Apply Offline for 14 House Staff Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://ipgmer.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ipgme-r-sskm-recruitment-2026-house-staff-3094305",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "organization": "IPGME&R-SSKM Hospital, Kolkata, Government of West Bengal",
+      "lastDate": "2026-12-30",
+      "vacancies": "14",
+      "eligibility": "Completed 12-month compulsory rotating internship (eligible candidates as per notice)",
+      "notificationLink": "https://ipgmer.gov.in/pdf/notice/notice-24122026-12417.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ipgmer.gov.in/pdf/notice/notice-24122026-12417.pdf",
+          "label": "IPGME&R-SSKM House Staff Notification PDF"
+        },
+        {
+          "url": "https://ipgmer.gov.in/",
+          "label": "IPGMER Official Website"
+        }
+      ],
+      "officialLink": "https://ipgmer.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2026-12-30",
+          "dateText": "30/12/2026 (receipt till 4.00 P.M)"
         }
       ]
     },
@@ -542,54 +580,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-6e36b1ba67c65541",
-      "type": "job",
-      "title": "AnSI Junior Administrative Officer Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.ansi.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ansi-junior-administrative-officer-recruitment-2026-3090021",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-12",
-      "publishedDate": "2026-12-12",
-      "organization": "Anthropological Survey of India (AnSI), Kolkata, West Bengal",
-      "ageLimit": "Maximum 56 years (as on the closing date of receipt of applications)",
-      "eligibility": "Permanent Assistants of the Central Secretariat Service with at least 8 years' service in the grade and having experience in Establishment and Accounts works",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://culture.gov.in/files/vacancies_documents/JAO.pdf",
-      "officialLinks": [
-        {
-          "url": "https://culture.gov.in/files/vacancies_documents/JAO.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.ansi.gov.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.ansi.gov.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2027-01-26",
-          "dateText": "26 January 2027"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-11-27",
-          "dateText": "27 November 2026"
-        },
-        {
-          "label": "Last Date (approx: 60 days from publication)",
-          "date": "2027-01-26",
-          "dateText": "26 January 2027"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-c4329796193bea11",

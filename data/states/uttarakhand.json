@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:52:22.704Z",
-  "total": 15,
+  "generatedAt": "2026-12-28T09:52:40.660Z",
+  "total": 17,
   "jobs": [
     {
       "id": "competitor-freejobalert-4e59d8d12a917e5f",
@@ -810,6 +810,107 @@
           "label": "Last Date for Online Application",
           "date": "2027-01-08",
           "dateText": "8 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-862efce99b4982bf",
+      "type": "job",
+      "title": "IIT Roorkee Junior Research Fellow (Civil Engineering) Recruitment 2027 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://forms.gle/ET6eASYPhyAb9Yir7",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/iit-roorkee-junior-research-fellow-civil-engineering-recruitment-2027-3094358",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "organization": "Indian Institute of Technology, Roorkee (IIT Roorkee), Uttarakhand",
+      "eligibility": "B.Tech./B.E. in Civil Engineering and M.Tech./M.E. in Structural Engineering or allied fields, 1st class in UG and PG, GATE qualified (B.Tech from CFTI with CGPA > 8 exempted from GATE)",
+      "notificationLink": "https://iitr.ac.in/Careers/static/Project_Jobs/CE/2026/adv26122026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://iitr.ac.in/Careers/static/Project_Jobs/CE/2026/adv26122026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://forms.gle/ET6eASYPhyAb9Yir7",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.iitr.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://forms.gle/ET6eASYPhyAb9Yir7",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-18",
+          "dateText": "18 December 2026"
+        },
+        {
+          "label": "Last Date for Application (by 5 PM)",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-1d295bf542d16011",
+      "type": "job",
+      "title": "GBPUAT Project Assistant (Agronomy) Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://gbpuat.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/gbpuat-project-assistant-agronomy-recruitment-2026-3094348",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "organization": "G. B. Pant University of Agriculture & Technology, Pantnagar (GBPUAT), Uttarakhand",
+      "eligibility": "B.Sc. (Agriculture). Preference for experience in conducting field experiments in Agronomy and exposure to chemical analysis of soil and plant samples.",
+      "notificationLink": "https://www.gbpuat.ac.in/employments/adv-24-12-26.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.gbpuat.ac.in/employments/adv-24-12-26.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://gbpuat.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://gbpuat.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-24",
+          "dateText": "24 December 2026"
+        },
+        {
+          "label": "Last Date of Receiving Application (05.00 pm)",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Interview (11.00 am)",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
         }
       ]
     }
