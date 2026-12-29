@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-28T09:52:40.660Z",
+  "generatedAt": "2026-12-29T09:40:24.798Z",
   "total": 18,
   "jobs": [
+    {
+      "id": "aHR0cHM6Ly93d3cub3BzYy5nb3YuaW4vbm90aWZpY2F0aW9ucw",
+      "type": "job",
+      "title": "notifications_active Notifications NEW View Notifications chevron_right",
+      "source": "OPSC",
+      "category": "State PSC",
+      "state": "Odisha",
+      "link": "https://www.opsc.gov.in/notifications",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
     {
       "id": "aHR0cHM6Ly93d3cub3BzYy5nb3YuaW4vYWR2ZXJ0aXNlbWVudA",
       "type": "job",
@@ -23,19 +36,6 @@
       "category": "State PSC",
       "state": "Odisha",
       "link": "https://www.opsc.gov.in/recruitment_calendar",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cub3BzYy5nb3YuaW4vbm90aWZpY2F0aW9ucw",
-      "type": "job",
-      "title": "notifications_active Notifications",
-      "source": "OPSC",
-      "category": "State PSC",
-      "state": "Odisha",
-      "link": "https://www.opsc.gov.in/notifications",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -182,6 +182,10 @@
         {
           "url": "https://www.esic.gov.in/recruitments",
           "label": "Application Form"
+        },
+        {
+          "url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Faculty_and_Senior_Residents_on_Contractual_Basis_Advt_No_03_2026_dated_23_12_2026_1798442535.pdf",
+          "label": "Corrigendum (28 Dec 2026)"
         }
       ],
       "officialLink": "https://fmuniversity.nic.in",

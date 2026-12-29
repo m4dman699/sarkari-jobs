@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:52:40.660Z",
+  "generatedAt": "2026-12-29T09:40:24.798Z",
   "total": 12,
   "jobs": [
     {
@@ -96,49 +96,6 @@
           "label": "Last Date to Apply (Registered Post/Speed Post)",
           "date": "2027-01-09",
           "dateText": "9 January 2027"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-ffbb7a8c7a9257de",
-      "type": "job",
-      "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.agriportal.cg.nic.in/samb",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/mandi-samiti-sakti-assistant-grade-03-recruitment-2026-3090087",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-13",
-      "publishedDate": "2026-12-13",
-      "organization": "Krishi Upaj Mandi Samiti Sakti, District Sakti (Chhattisgarh)",
-      "ageLimit": "18 to 40 years (as on the date of issue of the advertisement)",
-      "eligibility": "Graduate with a one-year computer diploma, OR 10+2 with a Modern Office Management (MOM) diploma from a recognised polytechnic of Chhattisgarh. A typing certificate of 5000 key depressions per hour in Hindi or English is also required.",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "http://agriportal.cg.nic.in/MANDI/%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BELatestUpcomming%20Events/202612/docHi20261211111820.pdf",
-      "officialLinks": [
-        {
-          "url": "http://agriportal.cg.nic.in/MANDI/%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BELatestUpcomming%20Events/202612/docHi20261211111820.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.agriportal.cg.nic.in/samb",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.agriportal.cg.nic.in/samb",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2027-01-15",
-          "dateText": "15 January 2027"
-        },
-        {
-          "label": "Last date for receipt of application (by 5:30 PM)",
-          "date": "2027-01-15",
-          "dateText": "15 January 2027"
         }
       ]
     },
@@ -590,6 +547,55 @@
           "label": "Last Date for Receipt of Applications",
           "date": "2027-01-11",
           "dateText": "11 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-ddb97aaaa14fd09f",
+      "type": "job",
+      "title": "Korea Gram Panchayat Sachiv Computer Skill Test 2026 Postponed - Check Official Notice PDF",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://korea.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/korea-gram-panchayat-sachiv-computer-skill-test-2026-postponed-3094461",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-28",
+      "publishedDate": "2026-12-28",
+      "organization": "Zila Panchayat Korea (ZP Korea), Baikunthpur (Chhattisgarh)",
+      "officialLinks": [
+        {
+          "url": "https://korea.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s37750ca3559e5b8e1f44210283368fc16/uploads/2026/12/17983583996786.pdf",
+          "label": "Skill Test Postponement Notice PDF"
+        }
+      ],
+      "officialLink": "https://korea.gov.in",
+      "milestones": [
+        {
+          "label": "Notice Date",
+          "date": "2026-12-27",
+          "dateText": "27-12-2026"
+        },
+        {
+          "label": "Earlier Test Date",
+          "date": "2026-12-28",
+          "dateText": "28.12.2026 (Postponed)"
+        },
+        {
+          "label": "Computer Skill Test (Original Date)",
+          "date": "2026-12-28",
+          "dateText": "28.12.2026 - Postponed"
+        },
+        {
+          "label": "Date",
+          "date": "2026-12-28",
+          "dateText": "28.12.2026"
         }
       ]
     }

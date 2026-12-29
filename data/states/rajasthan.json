@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:52:40.660Z",
-  "total": 10,
+  "generatedAt": "2026-12-29T09:40:24.798Z",
+  "total": 11,
   "jobs": [
     {
       "id": "competitor-freejobalert-f7e9513827938174",
@@ -461,6 +461,47 @@
         }
       ],
       "officialLink": "https://www.uniraj.ac.in"
+    },
+    {
+      "id": "competitor-freejobalert-065bff0cc5ba567f",
+      "type": "job",
+      "title": "RCA Young Professional I Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "http://mpuat.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/rca-young-professional-i-yp-i-recruitment-2026-3094545",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-28",
+      "publishedDate": "2026-12-28",
+      "organization": "Rajasthan College of Agriculture (Maharana Pratap University of Agriculture and Technology, Udaipur)",
+      "vacancies": "02",
+      "ageLimit": "Minimum 21 years, maximum 45 years",
+      "notificationLink": "https://www.mpuat.ac.in/images/recruitment/advertisement%20YP%201%20RCA%20Udaipur.pdf",
+      "officialLinks": [
+        {
+          "url": "http://mpuat.ac.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.mpuat.ac.in/images/recruitment/advertisement%20YP%201%20RCA%20Udaipur.pdf",
+          "label": "MPUAT RCA Young Professional-I Notification PDF"
+        },
+        {
+          "url": "https://www.mpuat.ac.in",
+          "label": "MPUAT Official Website"
+        }
+      ],
+      "officialLink": "http://mpuat.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ]
     }
   ]
 }

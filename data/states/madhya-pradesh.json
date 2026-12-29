@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:52:40.660Z",
-  "total": 11,
+  "generatedAt": "2026-12-29T09:40:24.798Z",
+  "total": 12,
   "jobs": [
     {
       "id": "competitor-freejobalert-81654260d6301eff",
@@ -515,6 +515,34 @@
           "dateText": "12 January 2027"
         }
       ]
+    },
+    {
+      "id": "competitor-freejobalert-dbceff6c9057d937",
+      "type": "job",
+      "title": "MPRDC Recruitment 2026 – Apply Online for 30 Computer Technician, Manager and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Railways",
+      "state": "See linked notice",
+      "link": "https://www.mponline.gov.in/portal/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mprdc-recruitment-2026-apply-online-for-30-computer-technician-manager-and-more-posts-3084437",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-28",
+      "publishedDate": "2026-12-28",
+      "organization": "Madhya Pradesh Road Development Corporation Ltd. (MPRDC), Bhopal",
+      "eligibility": "Degree in Engineering / Diploma / Degree as per post requirements",
+      "officialLinks": [
+        {
+          "url": "https://www.mponline.gov.in/portal/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://mprdc.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.mponline.gov.in/portal/"
     }
   ]
 }
