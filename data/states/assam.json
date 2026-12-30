@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:40:24.798Z",
-  "total": 18,
+  "generatedAt": "2026-12-30T09:23:15.921Z",
+  "total": 19,
   "jobs": [
     {
       "id": "competitor-sarkariresult-7199e6c843a3476c",
@@ -593,6 +593,42 @@
           "label": "Last Date for Applications to Reach by Email",
           "date": "2026-12-22",
           "dateText": "22 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-10e057b1c6ecaa57",
+      "type": "job",
+      "title": "AAU Scientific Helper Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.aau.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/aau-scientific-helper-research-functionary-recruitment-2026-3094803",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "Department of Entomology, Assam Agricultural University, Jorhat-785013",
+      "vacancies": "1",
+      "notificationLink": "https://cdms.aau.ac.in/data/recruitment/Walk-in-interview-Scientific-Helper-Entomology.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdms.aau.ac.in/data/recruitment/Walk-in-interview-Scientific-Helper-Entomology.pdf",
+          "label": "AAU Scientific Helper Official Notification PDF"
+        },
+        {
+          "url": "https://www.aau.ac.in",
+          "label": "AAU Official Website (www.aau.ac.in)"
+        }
+      ],
+      "officialLink": "https://www.aau.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-04",
+          "dateText": "04.01.2027"
         }
       ]
     }

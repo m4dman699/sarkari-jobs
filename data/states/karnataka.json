@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:40:24.798Z",
-  "total": 15,
+  "generatedAt": "2026-12-30T09:23:15.921Z",
+  "total": 17,
   "jobs": [
     {
       "id": "competitor-freejobalert-940fa333eecbd76d",
@@ -78,6 +78,123 @@
           "label": "Last Date for Application Fee Payment",
           "date": "2026-12-31",
           "dateText": "31 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-c9e1bd25c163e386",
+      "type": "job",
+      "title": "JNCASR Research Associate (RA-I) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.jncasr.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jncasr-research-associate-ra-i-recruitment-2026-3094820",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "Jawaharlal Nehru Centre For Advanced Scientific Research (JNCASR), Bengaluru, Karnataka",
+      "lastDate": "2027-01-13",
+      "ageLimit": "Maximum 35 years",
+      "eligibility": "PhD in Chemical or Mechanical Engineering, Theoretical Physics, Applied Mathematics, or allied disciplines",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.jncasr.ac.in/sites/default/files/2026-12/Advt%20EMU%20026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.jncasr.ac.in/sites/default/files/2026-12/Advt%20EMU%20026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.jncasr.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.jncasr.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Last Date to Apply by Email",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-a28373106ccd703e",
+      "type": "job",
+      "title": "KPSC Gazetted Probationer Group-A and Group-B Recruitment 2026 – Apply Online for 319 Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Karnataka",
+      "link": "http://kpsc.karnataka.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kpsc-gazetted-probationer-group-a-and-group-b-recruitment-2026-3094700",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "Karnataka Public Service Commission (KPSC), Bengaluru",
+      "openDate": "2026-12-30",
+      "lastDate": "2027-01-13",
+      "eligibility": "Candidates qualified for the Main Examination of Gazetted Probationers Group A and Group B.",
+      "applicationFee": "Rs. 300 for SC, ST, Category-1, Ex-Servicemen and PwD candidates; Rs. 500 for other candidates",
+      "notificationLink": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_TimeTable_1798473092.pdf",
+      "officialLinks": [
+        {
+          "url": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_TimeTable_1798473092.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_Notification_1798473727.pdf",
+          "label": "Detailed Notification PDF"
+        },
+        {
+          "url": "http://kpsc.karnataka.gov.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "http://kpsc.karnataka.gov.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Main Examination Notification Published",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Online Application Start Date",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Online Application Last Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Last Date for Fee Payment",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027"
         }
       ]
     },

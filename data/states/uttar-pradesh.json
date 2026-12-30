@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:40:24.798Z",
-  "total": 39,
+  "generatedAt": "2026-12-30T09:23:15.921Z",
+  "total": 40,
   "jobs": [
     {
       "id": "aHR0cHM6Ly91cHBzYy51cC5uaWMuaW4vQ2FuZGlkYXRlUGFnZXMvTm90aWZpY2F0aW9ucy5hc3B4",
@@ -10,6 +10,19 @@
       "category": "Judiciary",
       "state": "Uttar Pradesh",
       "link": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "publishedDate": null
+    },
+    {
+      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
+      "type": "job",
+      "title": "Recruitment Comp. Operator",
+      "source": "UP Police",
+      "category": "Police",
+      "state": "Uttar Pradesh",
+      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -413,6 +426,94 @@
           "label": "Closing date (30 days from the date of notification of vacancy)",
           "date": "2027-01-05",
           "dateText": "05/01/2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-6ff60c06813a215c",
+      "type": "job",
+      "title": "SGPGIMS Project Research Scientist II (Nephrology) Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://sgpgims.org.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sgpgims-project-research-scientist-ii-non-medical-recruitment-2026-3094735",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "SGPGIMS, Lucknow, Uttar Pradesh",
+      "lastDate": "2027-01-05",
+      "ageLimit": "Maximum 40 years",
+      "eligibility": "PhD in Biotechnology/Life sciences. Candidates with work experience in kidney disease will be preferred.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PRS_DrAtul_291226.pdf",
+      "officialLinks": [
+        {
+          "url": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PRS_DrAtul_291226.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://sgpgims.org.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://sgpgims.org.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Last Date of Application",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-0b96fced5ec89571",
+      "type": "job",
+      "title": "SGPGIMS Project Technical Support III Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://sgpgims.org.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/sgpgims-project-technical-support-iii-recruitment-2026-3094733",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "Sanjay Gandhi Postgraduate Institute of Medical Sciences (SGPGIMS), Lucknow, Uttar Pradesh",
+      "lastDate": "2027-01-05",
+      "ageLimit": "Maximum 40 years",
+      "eligibility": "MSc in Biotechnology/Life Sciences or Computer Science with 2 years of lab experience",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PTS_DrAtul_291226.pdf",
+      "officialLinks": [
+        {
+          "url": "https://sgpgims.org.in/Home/recruit/Project/2026/Proj_Nephro_PTS_DrAtul_291226.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://sgpgims.org.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://sgpgims.org.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Last Date of Application",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
         }
       ]
     },
@@ -1012,77 +1113,6 @@
           "label": "Fee Payment Last Date",
           "date": "2027-03-15",
           "dateText": "15/03/2027"
-        }
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly91cHBvbGljZS5nb3YuaW4vZnJtY2lyY3VsYXIuYXNweD9zbHVnTmFtZT10cyZjZD1OQUEwQURNQU9RQSUzRA",
-      "type": "job",
-      "title": "Recruitment Comp. Operator",
-      "source": "UP Police",
-      "category": "Police",
-      "state": "Uttar Pradesh",
-      "link": "https://uppolice.gov.in/frmcircular.aspx?slugName=ts&cd=NAA0ADMAOQA%3D",
-      "openDate": null,
-      "lastDate": null,
-      "examDate": null,
-      "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-7499077c6840691c",
-      "type": "job",
-      "title": "Dr. RMLIMS Junior Research Assistant (Forensic Medicine & Toxicology) Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.drrmlims.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/dr-rmlims-junior-research-assistant-jra-recruitment-2026-3090405",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-14",
-      "publishedDate": "2026-12-14",
-      "organization": "Dr. Ram Manohar Lohia Institute of Medical Sciences (Dr. RMLIMS), Lucknow, Uttar Pradesh",
-      "ageLimit": "Maximum 28 years (as on 1 April 2026)",
-      "eligibility": "M.Sc. in Biotechnology / Biochemistry / Genetics / Molecular Biology / Life Sciences / Forensic Science/Toxicology, or M.Pharm., or equivalent degree, with high academic achievement and 1st class in graduate and post graduate examination (mandatory)",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://www.drrmlims.ac.in/Assets/pages/recruitment/Dr_RMLIMS_Advertisement_for_Junior_Research_Assistant_UPCST_Project_Dept_of_Forensic_Medicine_Toxicology_14122026.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.drrmlims.ac.in/Assets/pages/recruitment/Dr_RMLIMS_Advertisement_for_Junior_Research_Assistant_UPCST_Project_Dept_of_Forensic_Medicine_Toxicology_14122026.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.drrmlims.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.drrmlims.ac.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-20",
-          "dateText": "20 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-12-08",
-          "dateText": "8 December 2026"
-        },
-        {
-          "label": "Last date for application (5:00 PM)",
-          "date": "2026-12-20",
-          "dateText": "20 December 2026"
-        },
-        {
-          "label": "List of shortlisted candidates on institute website",
-          "date": "2026-12-22",
-          "dateText": "22 December 2026"
-        },
-        {
-          "label": "Interview (02:00 PM)",
-          "date": "2027-01-11",
-          "dateText": "11 January 2027"
         }
       ]
     },

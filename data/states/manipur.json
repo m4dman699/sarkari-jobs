@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:40:24.798Z",
-  "total": 6,
+  "generatedAt": "2026-12-30T09:23:15.921Z",
+  "total": 7,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9tcHNjbWFuaXB1ci5nb3YuaW4vZmlsZXMvUmVzY2hlZHVsZSUyMG9mJTIwQUVfJTIwRXhhbWluYXRpb24ucGRm",
@@ -190,6 +190,54 @@
           "label": "Last date for receipt of application (4:30 pm)",
           "date": "2027-01-11",
           "dateText": "11 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-b742d62fe992f625",
+      "type": "job",
+      "title": "BRIC-IBSD Field Assistant Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.ibsd.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/bric-ibsd-field-assistant-recruitment-2026-3094792",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-29",
+      "publishedDate": "2026-12-29",
+      "organization": "BRIC-Institute of Bioresources and Sustainable Development (BRIC-IBSD), Imphal, Manipur",
+      "ageLimit": "Maximum 35 years",
+      "eligibility": "B.Sc./3 years Diploma in Engineering & Technology",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://ibsd.gov.in/uploads/documents/2026/12/29122026-287-adv.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ibsd.gov.in/uploads/documents/2026/12/29122026-287-adv.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.ibsd.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.ibsd.gov.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-29",
+          "dateText": "29 December 2026"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
         }
       ]
     }
