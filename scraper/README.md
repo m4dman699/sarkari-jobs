@@ -13,13 +13,18 @@ The daily GitHub Actions workflow `.github/workflows/scrape.yml` runs at 02:17 U
    (jobs, admit cards, results). One record is kept per listing URL; its type is refined from the newest exam-stage milestone on the linked
    page, and the `.sarkariresult.com.cm` copycat is only used as merge-upgrade input. Stale or undated competitor jobs are removed, and
    `competitor-gap-report.json` records what changed and which gaps remain.
-3. `npm run build:details` generates individual listing pages and updates the sitemap. Each page carries an original SarkariJobs+ explainer ("How to use this page",
-   a payment-safe caution) plus fact-based FAQs with FAQPage schema, all written from the record's own facts — never republished notice text. Pages use the
-   shared site theme (header, footer, tricolor tokens from `css/style.css`) through `css/detail.css`, with fact tiles, a status banner (open / closing soon /
-   closed, result out, hall ticket out) and a timeline when a record has milestones. Sitemap `<lastmod>`
-   dates are change-aware: `scraper/page-hashes.json` stores the content hash and the date each page last actually changed, so an identical rebuild keeps its date
-   and only pages whose content moved get a new date. Client-rendered shell pages (home, category, state, results, admit cards, landing pages) carry the feed's
-   `generatedAt` date. The deploy workflow therefore no longer rewrites `lastmod` at upload time, and the deployed sitemap stays byte-identical to the committed one.
+3. `npm run build:details` generates individual listing pages and updates the sitemap. Job-notification pages carry the "How to use this page" explainer and
+   payment-safe caution; result and admit-card pages are built only from the record's own fields (fact tiles, timeline, status banner where present, and
+   fact-driven FAQs whose FAQPage schema is emitted only when at least two questions exist), so no shared checklist or generic guide is repeated across
+   them. A result/admit-card record with fewer than two dated or vacancy facts is marked `noindex, follow` and kept out of the sitemaps until the feed
+   supplies more. Sitemap `<lastmod>` dates are change-aware: `scraper/page-hashes.json` stores the content hash (the related-listings block excluded, since
+   it rotates every day) and the date each page last actually changed, so an identical rebuild keeps its date and only pages whose content moved get a new
+   date. Client-rendered shell pages (home, category, state, results, admit cards, landing pages) carry the feed's `generatedAt` date. The deploy workflow
+   therefore no longer rewrites `lastmod` at upload time, and the deployed sitemap stays byte-identical to the committed one.
+   Retired URLs: `scraper/retired-slugs.json` entries become noindex stubs after three builds of absence (`retired-state.json`); `scraper/gone-slugs.json`
+   (slugs committed in the past but no longer in the feed) become noindex "retired" stubs immediately, and `scraper/moved-slugs.json` maps an old slug whose
+   record id is still live to a "moved" stub pointing at the current URL. The deploy uploads these stubs in the normal detail-page pass, overwriting the
+   stale remote HTML that Hostinger otherwise keeps serving (the uploader never deletes remote files).
 4. GitHub Actions commits changed feed/page files to `main`. That push starts the Hostinger deployment workflow.
 
 ## Running locally

@@ -85,7 +85,14 @@ function listingType(item) {
 // they ask not to be indexed and stay out of sitemap.xml until the feed gives
 // them a fact worth indexing (a date or a vacancy count).
 function isThin(item) {
-  return !item?.vacancies && !item?.openDate && !item?.lastDate && !item?.examDate && !item?.resultDate;
+  if (typeOf(item) === 'job') {
+    return !item?.vacancies && !item?.openDate && !item?.lastDate && !item?.examDate && !item?.resultDate;
+  }
+  // Result and admit-card records carrying only one dated/vacancy fact are a
+  // headline, one date and an outbound link — the exact shape Google refused
+  // across the Oct–Dec crawl wave. They stay online with the official link,
+  // but ask not to be indexed until the feed supplies a second fact.
+  return [item?.vacancies, item?.openDate, item?.lastDate, item?.examDate, item?.resultDate].filter(Boolean).length < 2;
 }
 
 function isNonRecruitmentPage(item) {
@@ -118,11 +125,26 @@ function orgNames(item) {
   const raw = String(item.organization || (item.publisher ? '' : item.source) || '').trim();
   let base = raw;
   let short = '';
-  const matched = raw.match(/^(.*?)\s*\(([^()]{1,12})\)\s*$/);
+  const matched = raw.match(/^(.*?)\s*\(([^()]{1,16})\)\s*$/);
   if (matched) { base = matched[1].trim(); short = matched[2].trim(); }
-  else if (raw.length > 16 && raw.split(/\s+/).length >= 2) { short = raw.split(/\s+/).pop(); }
   if (!base) { base = 'the exam authority'; short = 'the authority'; }
-  else if (!short) { short = 'the authority'; }
+  else if (!short) {
+    // The old rule took the last word of the name, which turned
+    // "Indian Bank SO Final" into "Final" ("reported to Final", "Final's
+    // portal"). Prefer an acronym already in the name, then the full name when
+    // it is short enough to read, then initials for long institutional names.
+    const acronym = base.split(/\s+/)
+      .map(word => word.replace(/[^A-Za-z]/g, ''))
+      .find(word => /^[A-Z]{3,8}$/.test(word) && word.length < base.length);
+    if (acronym) short = acronym;
+    else if (base.length <= 28) short = base;
+    else {
+      const initials = base.split(/\s+/)
+        .filter(word => word.length > 2 && !/^(?:of|the|and|for|in|to|on|at|by|with)$/i.test(word))
+        .map(word => word[0].toUpperCase()).join('');
+      short = initials.length >= 2 && initials.length <= 8 ? initials : base;
+    }
+  }
   return { base, short };
 }
 
@@ -161,7 +183,14 @@ function guideFor(item, kind, names, slug) {
   return { lead: leads[pick], caution: `Results are free public documents. Treat messages or calls that "confirm your result" for a payment as fraud and verify solely on the authority's portal.` };
 }
 
-function faqFor(item, kind, names) {
+function windowSentence(item) {
+  if (item.openDate && item.lastDate && item.openDate !== item.lastDate) return `Applications opened on ${date(item.openDate)} and the last date to apply was ${date(item.lastDate)}`;
+  if (item.lastDate) return `The listing records the last date to apply as ${date(item.lastDate)}`;
+  if (item.openDate) return `The listing records the application opening date as ${date(item.openDate)}`;
+  return '';
+}
+
+function faqFor(item, kind, names, trustedLinks = []) {
   const { base, short } = names;
   const list = [];
   if (kind === 'Job notification') {
@@ -175,16 +204,47 @@ function faqFor(item, kind, names) {
     // FAQPage block is both thin content and invalid as a rich result.
     list.push({ q: 'How do I confirm the eligibility criteria?', a: `Eligibility is stated in ${short}'s own notification, not in this summary. Open the source link above and read the qualification, age and experience clauses for the post you want before paying any application fee.` });
     list.push({ q: 'Where is the official notification?', a: `The source links section above points to ${short}'s own page or document. This page mirrors the listing headline only, so the official notification remains the authority for post names, pay level, reservation and selection stages.` });
-  } else if (kind === 'Admit card') {
-    list.push({ q: 'How do I download the admit card?', a: `Open ${short}'s official portal from the links section above and sign in with your registration or roll number and date of birth, exactly as used during the application.` });
-    list.push({ q: 'What should I check on it?', a: `Confirm the printed name, photograph, exam date and shift, centre address and category. Report any mismatch to ${short} through its official contact channels before the exam day.` });
-    if (item.examDate) list.push({ q: 'When is the examination?', a: `The listing records the exam date as ${date(item.examDate)}. Reach the centre per the shift stated on the admit card, not on any third-party website.` });
-  } else {
-    list.push({ q: 'How do I check this result?', a: `Use the official result link in the links section above — it opens either ${short}'s result page or the published PDF — and search for your roll or registration number.` });
-    if (item.resultDate) list.push({ q: 'When was the result declared?', a: `The listing records the result date as ${date(item.resultDate)}. If the link stops working, check the authority's results section, where documents are sometimes rearranged.` });
-    list.push({ q: 'What happens for shortlisted candidates?', a: `The next stage, whether document verification or the following round, is notified by ${short} on its portal. Rely on that notice for dates rather than forwarded screenshots.` });
+    return list;
   }
-  return list;
+  // Result and admit-card pages used to carry the same two or three generic
+  // questions on every URL ("How do I check this result?", "What should I
+  // check on it?"). Those are now generated only from facts the record
+  // actually holds, so no two pages share a boilerplate answer. Fewer than two
+  // real questions means no FAQ section and no FAQPage markup.
+  const firstLink = trustedLinks.find(entry => /^https:\/\//i.test(entry.url || '') && entry.label && !/^(click here|here)$/i.test(entry.label))
+    || trustedLinks.find(entry => /^https:\/\//i.test(entry.url || ''));
+  const host = firstLink ? hostOf(firstLink.url) : '';
+  const doc = firstLink && firstLink.label && !/^(click here|here)$/i.test(firstLink.label) ? ` (${cleanField(firstLink.label, 80)})` : '';
+  const win = windowSentence(item);
+  if (kind === 'Admit card') {
+    if (firstLink) list.push({ q: 'Where can I download the admit card?', a: `Use the official link on this page${doc}${host ? `, on ${host},` : ''} with your registration or roll number and date of birth as entered on the application form.` });
+    if (item.examDate) list.push({ q: 'When is the examination?', a: `The listing records the exam date as ${date(item.examDate)}. The admit card carries your reporting time, shift and centre address; follow the instructions issued by ${short}.` });
+    if (item.vacancies) list.push({ q: 'How many vacancies are in this recruitment?', a: `The notice covered ${item.vacancies} vacancies. Post-wise distribution and reservation are set out in the official notification linked above.` });
+    if (win) list.push({ q: 'What was the application window?', a: `${win}, as recorded in this listing. The admit card is issued for applications received within that window.` });
+    if (item.eligibility) list.push({ q: 'What eligibility did the notice require?', a: `${cleanField(item.eligibility, 280)} — as recorded from the notice summary. Confirm post-wise conditions in the official notification before relying on it.` });
+    if (item.ageLimit) list.push({ q: 'What is the age limit?', a: `The listing records the age limit as ${cleanField(item.ageLimit, 130)}. Age relaxation and the cut-off date are governed by the official notification.` });
+    return list.slice(0, 5);
+  }
+  if (firstLink) list.push({ q: 'Where can I check this result?', a: `Open the official result link on this page${doc}${host ? ` on ${host}` : ''} and search the published list or scorecard for your roll number or registration number.` });
+  if (item.resultDate) list.push({ q: 'When was the result declared?', a: `The listing records the result date as ${date(item.resultDate)}. If the document has moved since, look for it in the results section of ${short}'s official portal.` });
+  if (item.examDate) list.push({ q: 'When was the examination held?', a: `The exam date recorded in this listing is ${date(item.examDate)}. Any revised schedule or next stage is published by ${short} on its official portal.` });
+  if (item.vacancies) list.push({ q: 'How many vacancies were advertised?', a: `The recruitment notice covered ${item.vacancies} vacancies. The result document linked above lists the candidates selected against those posts.` });
+  if (win) list.push({ q: 'What was the application window?', a: `${win}, as recorded in this listing.` });
+  if (item.eligibility) list.push({ q: 'What eligibility did the notice require?', a: `${cleanField(item.eligibility, 280)} — as recorded from the notice summary. Confirm post-wise conditions in the official notification before relying on it.` });
+  if (item.ageLimit) list.push({ q: 'What was the age limit?', a: `The listing records the age limit as ${cleanField(item.ageLimit, 130)}. Age relaxation and the cut-off date are governed by the official notification.` });
+  return list.slice(0, 5);
+}
+
+// Competitor feeds paste their FAQ prose into fact fields ("Details? Candidates
+// can pay the application fee up to ... 7. How can I apply ..."). Cut that at
+// the first FAQ marker so the fact table and answers carry only the fact.
+function cleanField(value, max = 200) {
+  let text = String(value || '').replace(/\s+/g, ' ').trim();
+  text = text.split(/\s*(?:Details\?|Kindly\s+(?:Read|Refer)|Candidates can|How can I\b|For more details|Read (?:the )?(?:full |official )?notification)\b/i)[0]
+    .replace(/\s+\d+\.\s*$/, '')
+    .replace(/[\s,;:.\-–—]+$/, '')
+    .trim();
+  return clampText(text, max);
 }
 
 function summaryFor(item, kind) {
@@ -205,11 +265,21 @@ function summaryFor(item, kind) {
     }
     return `${lead}${namedOrganization ? ':' : ' records that'} ${facts}. Check the authority notice for the complete post-wise requirements and application instructions.`;
   }
+  const title = escapeHTML(displayTitleFor(item));
+  const who = namedOrganization ? organization : 'the recruiting authority';
   if (type === 'admit') {
-    return `${escapeHTML(item.title)} is an examination update from ${organization}. Confirm the exam schedule and candidate instructions on the authority portal before downloading.`;
+    const first = `${title} is an admit card or exam-schedule update from ${who}${item.examDate ? ` for the examination on ${date(item.examDate)}` : ''}.`;
+    const context = [];
+    if (item.openDate && item.lastDate) context.push(`The linked recruitment invited applications from ${date(item.openDate)} to ${date(item.lastDate)}${item.vacancies ? ` for ${escapeHTML(item.vacancies)} vacancies` : ''}.`);
+    else if (item.vacancies) context.push(`The recruitment covers ${escapeHTML(item.vacancies)} vacancies.`);
+    return [first, ...context, `Download the hall ticket from the official link above and confirm the reporting time, shift and centre on the authority's own notice.`].join(' ');
   }
-  const updateDate = item.resultDate || item.publishedDate;
-  return `${escapeHTML(item.title)} is a result or examination update from ${organization}${updateDate ? `, listed ${date(updateDate)}` : ''}. Use the authority link to confirm the latest notice and access the result or answer key.`;
+  const first = `${title} is a result update from ${who}${item.resultDate ? `; the listing records ${date(item.resultDate)} as the result date` : item.publishedDate ? `, listed ${date(item.publishedDate)}` : ''}.`;
+  const context = [];
+  if (item.openDate && item.lastDate) context.push(`The recruitment invited applications from ${date(item.openDate)} to ${date(item.lastDate)}${item.vacancies ? ` for ${escapeHTML(item.vacancies)} vacancies` : ''}.`);
+  else if (item.vacancies) context.push(`The recruitment was advertised for ${escapeHTML(item.vacancies)} vacancies.`);
+  if (item.examDate) context.push(`The examination was scheduled for ${date(item.examDate)}.`);
+  return [first, ...context, `Open the official result document linked above to check your roll number or marks; this page records the listing facts and does not invent a rank or date.`].join(' ');
 }
 
 function urgency(item) {
@@ -339,6 +409,13 @@ for (const list of duplicateGroups.values()) {
   for (const duplicate of ranked.slice(1)) canonicalOf.set(duplicate.slug, ranked[0].slug);
 }
 const primaryEntries = entries.filter(entry => !canonicalOf.has(entry.slug));
+// The pages that are meant to be indexed: not a duplicate, not thin, and (for
+// job notifications) not past its last date. Hubs, related-listing blocks and
+// the all-jobs index link only to these, so crawlers are not pushed towards
+// pages that carry <meta name="robots" content="noindex">.
+const isLinkable = entry => !isThin(entry.item)
+  && !(entry.type === 'job' && entry.item.lastDate && entry.item.lastDate < today);
+const linkableEntries = primaryEntries.filter(isLinkable);
 
 // ---- Titles ----
 // Some feeds expose only a page heading ("Final Results") with the subject
@@ -379,7 +456,7 @@ const descriptionFor = (item, kind) => {
 
 const relatedFor = (entry, limit = 6) => {
   const { item, slug, type } = entry;
-  const scored = primaryEntries
+  const scored = linkableEntries
     .filter(other => other.slug !== slug)
     .map(other => {
       let score = 0;
@@ -458,7 +535,18 @@ for (const item of payload.jobs || []) {
   const verifiedSummary = `<p class="d-lead">${summaryFor(item, kind)}</p>`;
   const names = orgNames(item);
   const guide = guideFor(item, kind, names, slug);
-  const faq = faqFor(item, kind, names);
+  // Official links are gathered before the FAQ because the answers name the
+  // document and host the reader is being sent to. Copy the array so the
+  // payload record is never mutated.
+  const trustedLinks = Array.isArray(item.officialLinks) ? item.officialLinks.slice() : [];
+  const officialLink = item.officialLink || (item.publisher ? '' : item.link);
+  if (officialLink && !trustedLinks.some(entry => entry.url === officialLink)) {
+    trustedLinks.unshift({ url: officialLink, label: 'Official recruitment portal' });
+  }
+  if (item.notificationLink && !trustedLinks.some(entry => entry.url === item.notificationLink)) {
+    trustedLinks.push({ url: item.notificationLink, label: 'Official notification' });
+  }
+  const faq = faqFor(item, kind, names, trustedLinks);
   const faqHtml = faq.map((entry, index) => `<div class="faqs3-item" style="--i:${index}"><div class="accordion-item"><h3 class="accordion-header"><button type="button" class="accordion-trigger" data-accordion-target="#faq-panel-${index}" data-state="${index === 0 ? 'open' : 'closed'}" aria-expanded="${index === 0}" aria-controls="faq-panel-${index}" id="faq-btn-${index}"><span>${escapeHTML(entry.q)}</span><svg class="accordion-chevron" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/></svg></button></h3><div id="faq-panel-${index}" class="accordion-content" role="region" aria-labelledby="faq-btn-${index}"${index === 0 ? '' : ' hidden'}><p>${escapeHTML(entry.a)}</p></div></div></div>`).join('');
   const faqLd = faq.length >= 2
     ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(entry => ({ '@type': 'Question', name: entry.q, acceptedAnswer: { '@type': 'Answer', text: entry.a } })) }).replace(/</g, '\\u003c')}</script>`
@@ -466,15 +554,18 @@ for (const item of payload.jobs || []) {
   const urgencyState = urgency(item);
   const banner = bannerFor(item, kind, urgencyState);
   const bannerHtml = banner ? `<div class="d-banner ${banner.cls}"><span class="d-banner-ic">${icon(banner.icon, 'd-ic')}</span><p>${banner.text}</p></div>` : '';
+  const cleanAge = item.ageLimit ? cleanField(item.ageLimit, 130) : '';
+  const cleanEligibility = item.eligibility ? cleanField(item.eligibility, 320) : '';
+  const cleanFee = item.applicationFee ? cleanField(item.applicationFee.split(/payment mode/i)[0], 180) : '';
   const keyFacts = [
     item.openDate ? factTile('Applications open', date(item.openDate)) : '',
     item.lastDate ? factTile('Apply before', date(item.lastDate) + ' ' + deadlinePill(urgencyState), urgencyState === 'passed' ? 'd-fact--deadline d-fact--closed' : 'd-fact--deadline') : '',
     item.examDate ? factTile('Exam date', date(item.examDate), 'd-fact--exam') : '',
     item.resultDate ? factTile('Result date', date(item.resultDate), 'd-fact--result') : '',
     item.vacancies ? factTile('Vacancies', escapeHTML(item.vacancies), 'd-fact--vac') : '',
-    item.ageLimit ? factTile('Age limit', escapeHTML(item.ageLimit)) : '',
-    item.eligibility ? factTile('Eligibility', escapeHTML(item.eligibility)) : '',
-    item.applicationFee ? factTile('Application fee', escapeHTML(item.applicationFee.split(/payment mode/i)[0].trim())) : ''
+    cleanAge ? factTile('Age limit', escapeHTML(cleanAge)) : '',
+    cleanEligibility ? factTile('Eligibility', escapeHTML(cleanEligibility)) : '',
+    cleanFee ? factTile('Application fee', escapeHTML(cleanFee)) : ''
   ].filter(Boolean).join('\n');
   const listedDateFact = type === 'job'
     ? ''
@@ -510,14 +601,6 @@ for (const item of payload.jobs || []) {
   const milestones = declaredMilestones || derivedMilestones;
   const milestoneSection = milestones
     ? `<h2 class="d-section-title">Timeline of dates</h2><div class="d-timeline">${milestones}</div>` : '';
-  const trustedLinks = Array.isArray(item.officialLinks) ? item.officialLinks : [];
-  const officialLink = item.officialLink || (item.publisher ? '' : item.link);
-  if (officialLink && !trustedLinks.some(entry => entry.url === officialLink)) {
-    trustedLinks.unshift({ url: officialLink, label: 'Official recruitment portal' });
-  }
-  if (item.notificationLink && !trustedLinks.some(entry => entry.url === item.notificationLink)) {
-    trustedLinks.push({ url: item.notificationLink, label: 'Official notification' });
-  }
   const links = trustedLinks.slice(0, 5).map((entry, index) => {
     if (!/^https:\/\//i.test(entry.url || '')) return '';
     const generic = /^(click here|here|official recruitment portal)$/i.test(entry.label || '');
@@ -575,36 +658,31 @@ for (const item of payload.jobs || []) {
   // Results and admit cards keep their reference value and stay indexable.
   const expired = type === 'job' && item.lastDate && item.lastDate < today;
   const keepOutOfIndex = thin || expired;
-  // Type-specific illustrated checklists. These are action guides, not decoration:
-  // admit-card pages get an exam-day checklist and result pages get a merit-list
-  // reading guide. Both are paired with real HTML labels and a source caveat.
-  const stackIcons = { admit: ["<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9V3h12v6\"/><path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><circle cx=\"8\" cy=\"11\" r=\"2\"/><path d=\"M5.5 17c.7-1.4 1.5-2 2.5-2s1.8.6 2.5 2\"/><path d=\"M13 10h6M13 14h6\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.5 2\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/><path d=\"m9 15 2 2 4-4\"/></svg>"], merit: ["<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/><path d=\"M9 13h6M9 17h6\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-4.3-4.3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 5 2 2 4-4\"/><path d=\"M11 5h10\"/><path d=\"m3 12 2 2 4-4\"/><path d=\"M11 12h10\"/><path d=\"m3 19 2 2 4-4\"/><path d=\"M11 19h10\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8\"/><path d=\"M10.3 21a1.9 1.9 0 0 0 3.4 0\"/></svg>"] };
-  const stackHtml = (texts, icons) => { const n = texts.length, parts = ['<div class="scroll-stack" data-scroll-stack><div class="scroll-stack__inner">']; texts.forEach((t, i) => { if (i > 0) { const gap = 100 - (n - i) * 24; parts.push(`<div aria-hidden="true" style="height:${Math.max(0, gap)}px;margin-top:${Math.min(0, gap)}px"></div>`); } parts.push(`<div data-stack-slot="" class="scroll-stack__slot" style="top:calc(15% + ${i * 24}px);margin-bottom:${(n - 1 - i) * 24}px;z-index:${i + 1}"><article class="scroll-stack-card" style="height:9.5rem"><span class="ssi-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><p class="ssi-text">${t}</p><span class="ssi-art" aria-hidden="true">${icons[i]}</span><span class="scroll-stack-card__shade" aria-hidden="true"></span></article></div>`); }); parts.push('<div class="scroll-stack__end" aria-hidden="true" style="height:200px"></div></div></div>'); return parts.join(''); };
-  const typeDiagram = type === 'admit'
-    ? `<section class="diagram-band steps-band" aria-labelledby="type-diagram-heading">
-  <div class="container">
-    <div class="diagram-copy">
-      <p class="diagram-eyebrow">Before you travel</p>
-      <h2 id="type-diagram-heading" class="diagram-heading">Exam-day checklist</h2>
-      <p class="diagram-caption"><b>Check your own admit card for the exact documents, reporting time and centre.</b> This is a general reminder, not a substitute for the recruiting authority's instructions.</p>
-    </div>
-    ${stackHtml(["Download the hall ticket from the official portal", "Keep a printed copy and a phone copy", "Carry the photo ID named in the notice", "Reach the exam centre before the reporting time", "Follow only the instructions on your admit card"], stackIcons.admit)}
-  </div>
+  // Why the result/admit template has no shared checklists or generic guide:
+  // every result page carried the same 5-card "How to read a merit list"
+  // stack, the same "How to use this page" copy and the same FAQ answers, so
+  // 500 words of shared prose surrounded two dates. Google crawled 280+ of
+  // those pages and indexed none ("Crawled - currently not indexed"). The
+  // shared blocks are gone; what remains is built from this record's own
+  // fields — facts table, its milestone timeline and answers that only exist
+  // when the matching fact exists. Job notifications keep their usage guide.
+  const guideSection = type === 'job'
+    ? `<section class="d-guide">
+<h2>How to use this page</h2>
+<p class="d-glead">${escapeHTML(guide.lead)}</p>
+<div class="d-caution">${icon('alert', 'd-ic d-caution-ic')}<p>${escapeHTML(guide.caution)}</p></div>
 </section>`
-    : type === 'result'
-      ? `<section class="diagram-band steps-band merit-stack" aria-labelledby="type-diagram-heading">
-  <div class="container">
-    <div class="diagram-copy">
-      <p class="diagram-eyebrow">Reading the list</p>
-      <h2 id="type-diagram-heading" class="diagram-heading">How to read a result or merit list</h2>
-      <p class="diagram-caption">A merit list is not an appointment letter. <b>Only the official result PDF and later verification notice confirm your status</b> — this page never invents a rank or date.</p>
-    </div>
-    ${stackHtml(["Open the result PDF on the authority's own portal", "Find your roll or registration number", "Check the rank, category and qualifying status", "Download the scorecard if one is issued", "Watch for the document-verification notice"], stackIcons.merit)}
-  </div>
+    : '';
+  const faqSection = faq.length >= 2
+    ? `<section class="d-faq faqs3" aria-labelledby="faq-heading">
+<div class="faqs3-header"><h2 id="faq-heading" class="faqs3-title">Frequently asked questions</h2></div>
+<div class="faqs3-list" data-faqs3>
+${faqHtml}
+</div>
 </section>`
-      : '';
+    : '';
   const html = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="sj-build" content="detail-20261231">
 <title>${title} | SarkariJobs+</title><meta name="description" content="${escapeHTML(descriptionFor(item, kind))}">
 <meta name="theme-color" content="#0a1128">
 <meta property="og:title" content="${title} | SarkariJobs+"><meta property="og:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta property="og:url" content="${canonical}"><meta property="og:type" content="article"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="${ogImage}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title} | SarkariJobs+"><meta name="twitter:description" content="${escapeHTML(descriptionFor(item, kind))}"><meta name="twitter:image" content="${ogImage}">
@@ -637,7 +715,6 @@ ${ctaRow}
 </section>
 ${bannerHtml}
 ${verifiedSummary}
-${typeDiagram}
 <article>
 <h2 class="d-section-title">Key details</h2>
 <dl class="d-facts">
@@ -645,23 +722,14 @@ ${keyFacts}
 </dl>
 ${milestoneSection}
 </article>
-<section class="d-guide">
-<h2>How to use this page</h2>
-<p class="d-glead">${escapeHTML(guide.lead)}</p>
-<div class="d-caution">${icon('alert', 'd-ic d-caution-ic')}<p>${escapeHTML(guide.caution)}</p></div>
-</section>
-<section class="d-faq faqs3" aria-labelledby="faq-heading">
-<div class="faqs3-header"><h2 id="faq-heading" class="faqs3-title">Frequently asked questions</h2></div>
-<div class="faqs3-list" data-faqs3>
-${faqHtml}
-</div>
-</section>
+${guideSection}
+${faqSection}
 <section class="d-attrib bp-attrib" aria-labelledby="attrib-heading">
 <div class="bp-card">
 <div class="bp-head"><h2 id="attrib-heading" class="bp-title">Source attribution</h2><span class="bp-seal" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span></div>
 <dl class="bp-facts">${attrFacts}</dl>
 <div class="bp-tear" aria-hidden="true"><span class="bp-tear-line"></span><span class="bp-tear-dot"></span><span class="bp-tear-line"></span></div>
-<div class="bp-stub"><p class="bp-note">This page uses original SarkariJobs+ wording and layout to summarize public listing facts. Confirm dates, eligibility, vacancies, fees, and instructions in the recruiting authority’s latest notice. Details not stated in the source are left unfilled.</p></div>
+<div class="bp-stub"><p class="bp-note">Original SarkariJobs+ summary of the public listing facts. Confirm dates, fees and eligibility in the recruiting authority’s latest notice; fields the source does not state are left empty.</p></div>
 </div>
 </section>
 ${guideLinks}
@@ -702,7 +770,12 @@ ${relatedHtml}
   // Change-aware lastmod: an identical rebuild keeps the page's previous date;
   // a page whose content moved (new milestone, refreshed detail) is stamped
   // with this feed's date. New pages use the listing date on first build.
-  const pageHash = crypto.createHash('sha1').update(html).digest('hex');
+  // The related-listings block rotates whenever the feed gains or loses a
+  // record, which changed the full-page hash on ~2,470 of 2,545 pages every
+  // single day and pushed every <lastmod> to "today". Hash the page without
+  // that block so the sitemap date reflects changes to the page's own facts.
+  const hashHtml = html.replace(/<section class="d-related">[\s\S]*?<\/section>/, '');
+  const pageHash = crypto.createHash('sha1').update(hashHtml).digest('hex');
   const prevState = lastmodState[slug];
   let lastmod;
   if (prevState && prevState.hash === pageHash) lastmod = prevState.lastmod || null;
@@ -798,6 +871,33 @@ for (const record of retiredRecords) {
   else pending.push(record.slug);
 }
 
+// Slugs that were committed in an earlier build and later dropped from the feed
+// (scraper/gone-slugs.json). They predate the absence counter, so their remote
+// HTML has been sitting at HTTP 200 for months — Google kept crawling those
+// orphans and refusing them ("Crawled - currently not indexed"). Treat them as
+// already confirmed retired: emit a noindex "gone" stub to overwrite the remote
+// copy, and skip any slug that is live again in this build.
+const goneSlugsPath = path.join(__dirname, 'gone-slugs.json');
+let goneSlugs = [];
+try { goneSlugs = JSON.parse(fs.readFileSync(goneSlugsPath, 'utf8')); } catch { }
+const movedSlugsPath = path.join(__dirname, 'moved-slugs.json');
+let movedSlugs = {};
+try { movedSlugs = JSON.parse(fs.readFileSync(movedSlugsPath, 'utf8')); } catch { }
+const stubbed = new Set(stubs.map(stub => stub.slug));
+// An old slug whose record id still appears under a newer title is a moved
+// copy of a live page, not a dead one: point the stub at the live URL so the
+// 116 re-titled records consolidate instead of dumping readers on the index.
+for (const [slug, target] of Object.entries(movedSlugs)) {
+  if (!slug || builtSlugs.has(slug) || stubbed.has(slug)) continue;
+  stubs.push(builtSlugs.has(target) ? { slug, kind: 'duplicate', target } : { slug, kind: 'gone' });
+  stubbed.add(slug);
+}
+for (const slug of goneSlugs) {
+  if (!slug || builtSlugs.has(slug) || stubbed.has(slug)) continue;
+  stubs.push({ slug, kind: 'gone' });
+  stubbed.add(slug);
+}
+
 const stubSlugs = stubs.map(stub => stub.slug);
 // A truncated feed must never be able to blank the site, so refuse to act on a
 // suspiciously large set. Confirmed retirements are exempt from the ratio cap:
@@ -827,7 +927,7 @@ const stubPage = ({ kind, target }) => {
     ? 'The current page opens automatically, or use the link below.'
     : 'The current official listings are all on the index page. Use the link below; this page also redirects there automatically.';
   return `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="sj-build" content="detail-20261231">
 <title>${duplicate ? 'This listing has moved' : junk ? 'Listing no longer tracked' : 'This listing has been retired'} | SarkariJobs+</title>
 <meta name="robots" content="noindex, follow">
 <meta name="description" content="This URL has been retired. Open the current SarkariJobs+ page for this notice, or browse every live listing.">
@@ -864,7 +964,7 @@ const groups = [
   { type: 'admit', title: 'Admit cards', anchor: 'admit-cards' },
   { type: 'result', title: 'Results', anchor: 'results' }
 ];
-const byType = type => primaryEntries
+const byType = type => linkableEntries
   .filter(entry => entry.type === type)
   .sort((a, b) => String(a.item.title || '').localeCompare(String(b.item.title || '')));
 const jumpLinks = groups
@@ -888,9 +988,9 @@ const indexLd = `<script type="application/ld+json">${JSON.stringify({
 }).replace(/</g, '\\u003c')}</script>`;
 const indexHtml = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All government job listings, admit cards and results | SarkariJobs+</title><meta name="description" content="Complete index of every live government job notification, admit card and result tracked by SarkariJobs+ — ${entries.length} listings, each with key dates and the official source link.">
+<title>All government job listings, admit cards and results | SarkariJobs+</title><meta name="description" content="Complete index of every live government job notification, admit card and result tracked by SarkariJobs+ — ${linkableEntries.length} listings, each with key dates and the official source link.">
 <meta name="theme-color" content="#0a1128">
-<meta property="og:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta property="og:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta property="og:url" content="${indexCanonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta name="twitter:description" content="Complete index of ${entries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta name="twitter:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp">
+<meta property="og:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta property="og:description" content="Complete index of ${linkableEntries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta property="og:url" content="${indexCanonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="SarkariJobs+"><meta property="og:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="All government job listings, admit cards and results | SarkariJobs+"><meta name="twitter:description" content="Complete index of ${linkableEntries.length} live listings — jobs, admit cards and results — with key dates and official source links."><meta name="twitter:image" content="https://sarkarijobsplus.com/assets/realistic/hero-aspirants.webp">
 <link rel="canonical" href="${indexCanonical}">${indexLd}<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin><script src="js/analytics-config.js?v=20261022"></script><script src="js/analytics.js?v=20261119" defer></script><link rel="stylesheet" href="css/style.css?v=20261213-compact1"><link rel="stylesheet" href="css/detail.css?v=20261213-attrib1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='7' fill='%23FF9933'/%3E%3Crect y='7' width='30' height='6' fill='%23fff'/%3E%3Crect y='13' width='30' height='7' fill='%23138808'/%3E%3Ccircle cx='15' cy='10' r='2.4' fill='none' stroke='%2306038D' stroke-width='1'/%3E%3C/svg%3E">
   <!-- Google AdSense: publisher ca-pub-5336289769284602 -->
@@ -915,7 +1015,7 @@ ${iconSprite()}
 <nav class="d-crumbs" aria-label="Breadcrumb"><a href="./">Home</a><span class="d-sep" aria-hidden="true"></span><span>All listings</span></nav>
 <span class="d-ribbon">Index</span>
 <h1>Every listing on SarkariJobs+</h1>
-<div class="d-chiprow"><span class="d-chip">${icon('bell', 'd-ic d-chip-ic')}${entries.length} live listings</span><span class="d-chip">${icon('folder', 'd-ic d-chip-ic')}Jobs, admit cards, results</span><span class="d-chip">${icon('open', 'd-ic d-chip-ic')}Official source on every page</span></div>
+<div class="d-chiprow"><span class="d-chip">${icon('bell', 'd-ic d-chip-ic')}${linkableEntries.length} live listings</span><span class="d-chip">${icon('folder', 'd-ic d-chip-ic')}Jobs, admit cards, results</span><span class="d-chip">${icon('open', 'd-ic d-chip-ic')}Official source on every page</span></div>
 <p class="d-lead" style="margin-top:14px">Plain-HTML index of everything the tracker currently follows. Use it to jump straight to a listing instead of scrolling the filterable hubs. Dates, fees and vacancy counts are summarised from the recruiting authority's own notice — always confirm on the official page before applying.</p>
 </section>
 <section class="diagram-band steps-band fb-steps-section" aria-labelledby="journey-heading">
@@ -1005,7 +1105,7 @@ const hubCard = (entry, hub) => {
 for (const hub of hubPages) {
   const hubPath = path.join(ROOT, hub.file);
   if (!fs.existsSync(hubPath)) continue;
-  const list = primaryEntries
+  const list = linkableEntries
     .filter(entry => entry.type === hub.type)
     .sort((a, b) => String(b.item.resultDate || b.item.publishedDate || '').localeCompare(String(a.item.resultDate || a.item.publishedDate || ''))
       || String(a.item.title || '').localeCompare(String(b.item.title || '')));
@@ -1231,7 +1331,7 @@ const writeGroupedPage = ({ file, markers, groups, name, description, introFor, 
   fs.writeFileSync(pagePath, html);
 };
 
-const jobEntries = primaryEntries.filter(entry => entry.type === 'job');
+const jobEntries = linkableEntries.filter(entry => entry.type === 'job');
 
 const categoryGroups = [...jobEntries.reduce((map, entry) => {
   const name = String(entry.item.category || '').replace(/\s+/g, ' ').trim() || 'Other notifications';
@@ -1297,7 +1397,7 @@ const writeHomeGrid = (marker, cards) => {
 writeHomeGrid('home-jobs', byDeadline(jobEntries).slice(0, 9)
   .map(entry => indexCard(entry, entry.item.state)).join('\n'));
 
-const newestOfType = type => primaryEntries
+const newestOfType = type => linkableEntries
   .filter(entry => entry.item.type === type)
   .sort((a, b) => String(b.item.publishedDate || '').localeCompare(String(a.item.publishedDate || '')))
   .slice(0, 12);

@@ -41,7 +41,10 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/jobs.json data/states job-details sitemap.xml sitemap-core.xml sitemap-jobs.xml sitemap-results.xml sitemap-admit-cards.xml guides scraper/competitor-detail-cache.json scraper/competitor-gap-report.json scraper/page-hashes.json
+          # Every artifact build:details rewrites must be staged here, or the
+          # committed hubs (index/results/admit-cards/category/state/all-jobs)
+          # go stale and retired-state.json never accumulates absence counts.
+          git add data/jobs.json data/states job-details index.html category.html state.html results.html admit-cards.html all-jobs.html sitemap.xml sitemap-core.xml sitemap-jobs.xml sitemap-results.xml sitemap-admit-cards.xml guides scraper/competitor-detail-cache.json scraper/competitor-gap-report.json scraper/page-hashes.json scraper/retired-state.json
           if git diff --cached --quiet; then
             echo 'The scraped feed has no changes.'
           else

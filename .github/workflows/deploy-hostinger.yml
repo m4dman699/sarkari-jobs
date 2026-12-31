@@ -84,12 +84,13 @@ jobs:
           delete: 'false'
 
   # ---------------------------------------------------------------------
-  # Listing pages, sharded four ways and uploaded in parallel.
+  # Listing pages, sharded six ways and uploaded in parallel.
   #
-  # SFTP is latency-bound: one directory costs about 3.4 s, so the full set
+  # SFTP is latency-bound: one directory costs about 2.5-3.4 s, so the full set
   # of listing pages takes far longer than a single upload step can hold.
-  # Only directories whose content changed since the last successful deploy
-  # cross the wire, which keeps each shard small and the whole run reliable.
+  # Six shards keep each upload under the 50-minute step timeout now that the
+  # retired-URL stubs (scraper/gone-slugs.json + moved-slugs.json) ride along
+  # in the same pass.
   # ---------------------------------------------------------------------
   deploy-detail-shards:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
@@ -102,7 +103,7 @@ jobs:
       # ~40s in. Two at a time keeps the upload reliable.
       max-parallel: 2
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5]
     env:
       SHARD: ${{ matrix.shard }}
     steps:
@@ -120,14 +121,14 @@ jobs:
           # tried and is unsafe here: the live revision marker advances before
           # the shards finish, so a diff against it comes back empty while
           # pages are still missing from the server. A full pass is the only
-          # self-healing option, and four parallel shards keep each upload at a
-          # quarter of the work.
+          # self-healing option, and six shards keep each upload at a sixth of
+          # the work.
           mkdir -p .deploy-shard
           index=0
           selected=0
           while read -r dir; do
             [ -n "$dir" ] || continue
-            if [ "$((index % 4))" = "$SHARD" ]; then
+            if [ "$((index % 6))" = "$SHARD" ]; then
               cp -R "$dir" .deploy-shard/
               selected=$((selected + 1))
             fi
@@ -185,7 +186,7 @@ jobs:
           for page in $(ls -d job-details/*/ | sort | grep -v 'privacy-policy-1f1c4eba' | sed -n '1p;$p'); do
             page=${page%/}
             body=$(curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "https://sarkarijobsplus.com/$page/index.html?verify=$DEPLOY_SHA")
-            if ! echo "$body" | grep -q 'How to use this page'; then echo "Stale or missing detail page: $page"; exit 1; fi
+            if ! echo "$body" | grep -q 'name="sj-build" content="detail-20261231"'; then echo "Stale or missing detail page: $page"; exit 1; fi
           done
           for page in results.html admit-cards.html; do
             body=$(curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "https://sarkarijobsplus.com/$page?verify=$DEPLOY_SHA")
