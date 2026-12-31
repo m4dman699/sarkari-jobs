@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:23:15.921Z",
-  "total": 11,
+  "generatedAt": "2026-12-31T09:30:03.009Z",
+  "total": 12,
   "jobs": [
     {
       "id": "competitor-freejobalert-71e8a960418a90e4",
@@ -508,6 +508,40 @@
           "dateText": "11 January 2027"
         }
       ]
+    },
+    {
+      "id": "competitor-freejobalert-081ef40b205d8777",
+      "type": "job",
+      "title": "YISU Manager Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://yisu.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/yisu-manager-finance-and-accounts-recruitment-2026-3088933",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-30",
+      "publishedDate": "2026-12-30",
+      "organization": "Young India Skills University, Telangana",
+      "vacancies": "01",
+      "ageLimit": "Not exceeding 45 years as on the last date of application",
+      "notificationLink": "https://yisu.in/pdfs/manager-finance-accounts.pdf",
+      "officialLinks": [
+        {
+          "url": "https://yisu.in/careers",
+          "label": "YISU online application"
+        },
+        {
+          "url": "https://yisu.in/pdfs/manager-finance-accounts.pdf",
+          "label": "YISU official notification PDF"
+        },
+        {
+          "url": "https://yisu.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://yisu.in"
     }
   ]
 }

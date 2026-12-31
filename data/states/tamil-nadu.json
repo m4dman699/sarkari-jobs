@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:23:15.921Z",
-  "total": 24,
+  "generatedAt": "2026-12-31T09:30:03.009Z",
+  "total": 25,
   "jobs": [
     {
       "id": "competitor-freejobalert-579b7103ddf26662",
@@ -627,6 +627,49 @@
           "label": "Last date for receipt of applications (5.00 PM)",
           "date": "2027-01-07",
           "dateText": "7 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-b2900c8daaefc44b",
+      "type": "job",
+      "title": "District Health Society, Tiruchirappalli Occupational Therapist Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://tiruchirappalli.nic.in/notice_category/announcements/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/district-health-society-tiruchirappalli-occupational-recruitment-2026-3095163",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-30",
+      "publishedDate": "2026-12-30",
+      "organization": "Department of Public Health and Preventive Medicine, District Health Society - Tiruchirappalli District (District Health Society, Tiruchirappalli), Tamil Nadu",
+      "ageLimit": "Maximum 40 years",
+      "eligibility": "Bachelors / Masters Degree in Occupational Therapy from a recognized University",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3f73b76ce8949fe29bf2a537cfa420e8f/uploads/2026/12/17986084451094.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3f73b76ce8949fe29bf2a537cfa420e8f/uploads/2026/12/17986084451094.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://tiruchirappalli.nic.in/notice_category/announcements/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://tiruchirappalli.nic.in/notice_category/announcements/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
+        },
+        {
+          "label": "Last date for receipt of application (by 5.00 PM)",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:23:15.921Z",
-  "total": 16,
+  "generatedAt": "2026-12-31T09:30:03.009Z",
+  "total": 17,
   "jobs": [
     {
       "id": "aHR0cHM6Ly93d3cub3BzYy5nb3YuaW4vbm90aWZpY2F0aW9ucw",
@@ -130,6 +130,57 @@
           "label": "Interview (reporting 08:30 AM)",
           "date": "2027-01-11",
           "dateText": "11 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-5671dfbfb4666f50",
+      "type": "job",
+      "title": "CIPET Recruitment 2026 – Apply Online for 10 Project Associate, Technical Assistant and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.cipet.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cipet-recruitment-2026-project-associate-technical-assistant-3087706",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-30",
+      "publishedDate": "2026-12-30",
+      "organization": "Central Institute of Petrochemicals Engineering & Technology (CIPET) School for Advanced Research in Petrochemicals (SARP)-LARPM, Bhubaneswar, Odisha",
+      "lastDate": "2027-01-09",
+      "eligibility": "Essential qualification for each post is given in the details downloadable from www.cipet.gov.in; not printed in this notice",
+      "notificationLink": "https://www.cipet.gov.in/job-opportunities/downloads/04-12-2026-001/Advertisement.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.cipet.gov.in/job-opportunities/downloads/04-12-2026-001/Advertisement.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.cipet.gov.in/job-opportunities/downloads/04-12-2026-001/Corrigendum.pdf",
+          "label": "Last Date Extension Notice PDF (09 Jan 2027)"
+        },
+        {
+          "url": "https://www.cipet.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.cipet.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-02",
+          "dateText": "2 December 2026"
+        },
+        {
+          "label": "Last Date to Apply by Email (till 12.00 midnight)",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
         }
       ]
     },
