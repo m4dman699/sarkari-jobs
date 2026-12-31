@@ -604,9 +604,13 @@ for (const item of payload.jobs || []) {
   const links = trustedLinks.slice(0, 5).map((entry, index) => {
     if (!/^https:\/\//i.test(entry.url || '')) return '';
     const generic = /^(click here|here|official recruitment portal)$/i.test(entry.label || '');
+    // Feed labels already often begin with "Official" ("Official Website",
+    // "Official Notification PDF"); prefixing unconditionally produced
+    // "Official Official Website" on 1,833 buttons.
+    const rawLabel = String(entry.label || '').replace(/\s+/g, ' ').trim();
     const label = generic
       ? (index === 0 && type === 'result' ? 'Open official result page' : index === 0 && type === 'admit' ? 'Download official admit card' : index === 0 ? 'Open official recruitment portal' : 'Official notice or update')
-      : `Official ${escapeHTML(entry.label)}`;
+      : /^official\b/i.test(rawLabel) ? escapeHTML(rawLabel) : `Official ${escapeHTML(rawLabel)}`;
     return `<a class="btn${index ? ' btn-outline' : ' btn-primary'}" href="${escapeHTML(entry.url)}" rel="noopener noreferrer" target="_blank">${label} ↗</a>`;
   }).filter(Boolean).join('\n');
   const ctaRow = links
