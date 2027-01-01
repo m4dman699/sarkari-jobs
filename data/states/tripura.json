@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 8,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 9,
   "jobs": [
     {
       "id": "competitor-freejobalert-970646f99b0c6abd",
@@ -141,6 +141,56 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
+    },
+    {
+      "id": "competitor-freejobalert-998d874185117a24",
+      "type": "job",
+      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Tripura",
+      "link": "https://dge.gov.in%20%E0%A6%8F%E0%A6%AC%E0%A6%82%20www.ncs.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/tripura-ica-young-professional-recruitment-2026-3095428",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "organization": "Government of Tripura, Information and Cultural Affairs Department (Tripura ICA), Agartala",
+      "eligibility": "Professional degree in relevant field as per NCS guidelines.",
+      "notificationLink": "https://ica.tripura.gov.in/sites/default/files/4406_26.pdf",
+      "officialLinks": [
+        {
+          "url": "https://ica.tripura.gov.in/sites/default/files/4406_26.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://dge.gov.in%20%E0%A6%8F%E0%A6%AC%E0%A6%82%20www.ncs.gov.in",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://ica.tripura.gov.in/",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://dge.gov.in%20%E0%A6%8F%E0%A6%AC%E0%A6%82%20www.ncs.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-29",
+          "dateText": "29 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Last Date (approx: 30 days from publication)",
+          "date": "2027-01-29",
+          "dateText": "29 January 2027"
+        }
+      ]
     }
   ]
 }

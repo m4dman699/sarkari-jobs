@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 6,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 7,
   "jobs": [
     {
       "id": "competitor-freejobalert-52820912dfb09ec1",
@@ -48,6 +48,103 @@
           "label": "Last Date of Application",
           "date": "2027-01-02",
           "dateText": "2 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-8724810220747c8f",
+      "type": "job",
+      "title": "APPSC DIET Lecturer Recruitment 2026 Notification Out – Apply Online for 160 Senior Lecturer and Lecturer Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Andhra Pradesh",
+      "link": "https://psc.ap.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/appsc-recruitment-2026-apply-online-for-160-senior-lecturer-and-lecturer-posts-3073321",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-10-13",
+      "organization": "APPSC DIET Lecturer",
+      "openDate": "2026-12-07",
+      "lastDate": "2027-01-08",
+      "vacancies": "160",
+      "eligibility": "Date of Detailed Notification (07 December 2026)",
+      "applicationFee": "Rs. 250 (processing fee) + Rs. 120 (examination fee)",
+      "notificationLink": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://psc.ap.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://psc.ap.gov.in",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_Webnote_07122026.pdf",
+          "label": "Detailed Notification PDF"
+        },
+        {
+          "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_DetailedNotification_07122026.pdf",
+          "label": "Detailed Notification PDF"
+        }
+      ],
+      "officialLink": "https://psc.ap.gov.in",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-10-13",
+          "dateText": "13 October 2026"
+        },
+        {
+          "label": "Detailed Notification Date",
+          "date": "2026-12-07",
+          "dateText": "07 December 2026"
+        },
+        {
+          "label": "Educational Qualification Cut-off",
+          "date": "2026-12-07",
+          "dateText": "Date of Detailed Notification (07 December 2026)"
+        },
+        {
+          "label": "Age Calculation Date",
+          "date": "2026-07-01",
+          "dateText": "01 July 2026"
+        },
+        {
+          "label": "Application Start Date",
+          "date": "2026-12-07",
+          "dateText": "07 December 2026"
+        },
+        {
+          "label": "Application Last Date",
+          "date": "2027-01-08",
+          "dateText": "08 January 2027"
+        },
+        {
+          "label": "Brief Notification Release Date",
+          "date": "2026-10-13",
+          "dateText": "13 October 2026"
+        },
+        {
+          "label": "Online Application Start Date",
+          "date": "2026-12-07",
+          "dateText": "07 December 2026"
+        },
+        {
+          "label": "Online Application Last Date",
+          "date": "2027-01-08",
+          "dateText": "08 January 2027"
+        },
+        {
+          "label": "Last Date Extension Notice PDF (30 Dec 2026)",
+          "date": "2026-12-30",
+          "dateText": "Web Note dated 30/12/2026 - last date extended to 08/01/2027"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 12,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 13,
   "jobs": [
     {
       "id": "competitor-freejobalert-71e8a960418a90e4",
@@ -177,6 +177,54 @@
           "label": "Last Date to Apply",
           "date": "2027-01-11",
           "dateText": "11-01-2027 (5 PM)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-d7973e5071a076f8",
+      "type": "job",
+      "title": "Nagarkurnool District Recruitment 2026 – Apply Offline for 21 Typist, Sweeper and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://nagarkurnool.telangana.gov.in/recruitements/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nagarkurnool-district-recruitment-2026-typist-sweeper-cook-3094985",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "organization": "Government of Telangana, Department for Empowerment of Persons with Disabilities, Senior Citizens & Transgender Persons, Nagarkurnool District",
+      "lastDate": "2027-01-16",
+      "vacancies": "21",
+      "ageLimit": "Completed 18 years and not completed 54 years as on 01.07.2026",
+      "eligibility": "Varies by post: from reading and writing Telugu or Urdu up to a Bachelor's Degree",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3084b6fbb10729ed4da8c3d3f5a3ae7c9/uploads/2026/12/17985386951760.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3084b6fbb10729ed4da8c3d3f5a3ae7c9/uploads/2026/12/17985386951760.pdf",
+          "label": "Official notification PDF (No.514/DWO/NGKL/SRD)"
+        },
+        {
+          "url": "https://nagarkurnool.telangana.gov.in/recruitements/",
+          "label": "Nagarkurnool district official website"
+        },
+        {
+          "url": "https://nagarkurnool.telangana.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://nagarkurnool.telangana.gov.in/recruitements/",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-16",
+          "dateText": "16.01.2027 at 5.00 PM (receipt at the office)"
+        },
+        {
+          "label": "Notification date",
+          "date": "2026-12-29",
+          "dateText": "29.12.2026"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 13,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 16,
   "jobs": [
     {
       "id": "competitor-freejobalert-2ee121c79650de91",
@@ -406,6 +406,222 @@
           "label": "Correction Last Date",
           "date": "2027-01-11",
           "dateText": "11 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-0de1cee1a0e6ac74",
+      "type": "job",
+      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://www.mppsc.mp.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-engineer-3095414",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-30",
+      "organization": "MPPSC",
+      "openDate": "2027-01-08",
+      "lastDate": "2027-02-07",
+      "examDate": "2027-03-07",
+      "vacancies": "16",
+      "ageLimit": "Completed 21 years, not completed 40 years, as on 01.01.2027",
+      "eligibility": "Degree in Engineering in the relevant subject from a recognised institution",
+      "applicationFee": "₹500 (Unreserved and outside MP); ₹250 (MP domicile reserved categories and PwD)",
+      "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Engineering_Service_Exam_2027_Dated_30_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.mppsc.mp.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Engineering_Service_Exam_2027_Dated_30_12_2026.pdf",
+          "label": "MPPSC Advertisement 18/2026 Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.mppsc.mp.gov.in",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-08",
+          "dateText": "08.01.2027 to 07.02.2027 (12:00 midnight); with late fee up to 14.02.2027"
+        },
+        {
+          "label": "Advertisement date",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        },
+        {
+          "label": "Last date to apply online",
+          "date": "2027-02-07",
+          "dateText": "07.02.2027 (12:00 midnight)"
+        },
+        {
+          "label": "Admit card availability",
+          "date": "2027-03-01",
+          "dateText": "01.03.2027"
+        },
+        {
+          "label": "Written examination",
+          "date": "2027-03-07",
+          "dateText": "07.03.2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-36d196f1c59b55bc",
+      "type": "job",
+      "title": "MPPSC Taxation Assistant Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://mppsc.mp.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mppsc-taxation-assistant-recruitment-2026-3095474",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "organization": "Madhya Pradesh Public Service Commission (MPPSC), Indore",
+      "openDate": "2027-03-18",
+      "lastDate": "2027-04-17",
+      "vacancies": "6",
+      "ageLimit": "Completed 21 years but not completed 40 years, as on 01.01.2027",
+      "applicationFee": "₹250/- (MP domicile SC/ST/OBC non-creamy layer/EWS/PwD); ₹500/- (all others and candidates from outside MP)",
+      "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Taxation_Assistant_2027_Dated_30_12_2026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mppsc.mp.gov.in",
+          "label": "MPPSC Taxation Assistant Apply Online"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Taxation_Assistant_2027_Dated_30_12_2026.pdf",
+          "label": "MPPSC Taxation Assistant Notification PDF (Advt. No. 17/2026)"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/",
+          "label": "MPPSC Official Website"
+        }
+      ],
+      "officialLink": "https://mppsc.mp.gov.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-04-17",
+          "dateText": "17.04.2027 (with late fee up to 01.09.2027)"
+        },
+        {
+          "label": "Advertisement date",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        },
+        {
+          "label": "Last date for online application",
+          "date": "2027-04-17",
+          "dateText": "17.04.2027"
+        },
+        {
+          "label": "Last date for online correction",
+          "date": "2027-04-19",
+          "dateText": "19.04.2027"
+        },
+        {
+          "label": "Last date with late fee ₹3000",
+          "date": "2027-04-24",
+          "dateText": "24.04.2027"
+        },
+        {
+          "label": "Last date with late fee ₹25000",
+          "date": "2027-09-01",
+          "dateText": "01.09.2027"
+        },
+        {
+          "label": "Admit card availability",
+          "date": "2027-09-16",
+          "dateText": "16.09.2027"
+        },
+        {
+          "label": "Examination date",
+          "date": "2027-09-26",
+          "dateText": "26.09.2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-88fbf0116bf39bc8",
+      "type": "job",
+      "title": "MPPSC Assistant Director Gramodyog Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Madhya Pradesh",
+      "link": "https://mppsc.mp.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "organization": "Madhya Pradesh Public Service Commission (MPPSC), Indore",
+      "openDate": "2027-04-09",
+      "lastDate": "2027-05-08",
+      "ageLimit": "Completed 21 years but not completed 40 years (as on 1 January 2027)",
+      "eligibility": "Graduate degree in Arts/Science or Commerce from a recognised university; preference for two years' experience in work related to handloom and other small industries and cooperatives.",
+      "applicationFee": "for this recruitment? Unreserved and candidates from outside Madhya Pradesh: Rs. 500. MP domicile SC/ST/OBC (non-creamy layer)/EWS/PwD: Rs. 250. Late fee (09.05.2027 to 15.05.2027): Rs. 3000. Error correction (per session): Rs. 50. Q5. What is the",
+      "notificationLink": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Director_Gramodhyog(Handloom)_2027_Dated_30_12_2026_.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Director_Gramodhyog(Handloom)_2027_Dated_30_12_2026_.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://mppsc.mp.gov.in/",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://mppsc.mp.gov.in/",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2027-04-09",
+          "dateText": "9 April 2027"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-05-08",
+          "dateText": "8 May 2027"
+        },
+        {
+          "label": "Advertisement Date",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Online Application Last Date",
+          "date": "2027-05-08",
+          "dateText": "8 May 2027"
+        },
+        {
+          "label": "Correction Window Last Date",
+          "date": "2027-05-08",
+          "dateText": "8 May 2027"
+        },
+        {
+          "label": "Last Date with Late Fee Rs. 3000",
+          "date": "2027-05-08",
+          "dateText": "8 May 2027"
+        },
+        {
+          "label": "Correction Last Date for Late-Fee Applications",
+          "date": "2027-05-08",
+          "dateText": "8 May 2027"
         }
       ]
     },

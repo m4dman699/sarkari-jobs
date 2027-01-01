@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 56,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 53,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9kZWxoaWhpZ2hjb3VydC5uaWMuaW4vd2ViL25vdGlmaWNhdGlvbnMtcHJhY3RpY2UtZGlyZWN0aW9ucw",
@@ -79,56 +79,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-2bda86c48733075e",
-      "type": "job",
-      "title": "CGPDTM Upper Division Clerk Recruitment 2026 – Apply Offline",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Banking",
-      "state": "See linked notice",
-      "link": "https://www.ipindia.gov.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/cgpdtm-upper-division-clerk-recruitment-2026-3085828",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-11-30",
-      "publishedDate": "2026-11-30",
-      "organization": "Office of the Controller General of Patents, Designs & Trade Marks (CGPDTM), Delhi",
-      "lastDate": "2026-12-30",
-      "vacancies": "27",
-      "ageLimit": "Maximum 56 years (as on the closing date of the receipt of applications)",
-      "eligibility": "Officials of the Central Government holding analogous post on regular basis, or with eight years regular service in the grade of Lower Division Clerk or equivalent. Qualification printed as N/A.",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://ipindia.gov.in/storage/uploads/others/2VQU1QIFO2Rk2fdTHOJsWdSoOlf8o6rdFXFpxA1H.pdf",
-      "officialLinks": [
-        {
-          "url": "https://ipindia.gov.in/storage/uploads/others/2VQU1QIFO2Rk2fdTHOJsWdSoOlf8o6rdFXFpxA1H.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.ipindia.gov.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.ipindia.gov.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-30",
-          "dateText": "30 December 2026"
-        },
-        {
-          "label": "Date of Vacancy Circular",
-          "date": "2026-11-27",
-          "dateText": "27 November 2026"
-        },
-        {
-          "label": "Last Date to Apply",
-          "date": "2026-12-30",
-          "dateText": "30 December 2026"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-548c99a2495f5e02",
@@ -551,6 +501,63 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-72a6c9b08dfdfc5d",
+      "type": "job",
+      "title": "ICHR Junior Research Fellow Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://ichr.ac.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/ichr-junior-research-fellow-recruitment-2026-3092938",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-22",
+      "publishedDate": "2026-12-22",
+      "organization": "Indian Council of Historical Research (ICHR), New Delhi, Delhi",
+      "eligibility": "Junior Research Fellowship (JRF)",
+      "officialLinks": [
+        {
+          "url": "https://ichr.ac.in/",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://tiss.ac.in/uploads/files/Junior_Research_Fellow_TISS_HC_NMHS.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.tiss.ac.in",
+          "label": "TISS Official Website"
+        }
+      ],
+      "officialLink": "https://ichr.ac.in/",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-21",
+          "dateText": "21 January 2027"
+        },
+        {
+          "label": "Application Commencement Date",
+          "date": "2026-12-22",
+          "dateText": "22 December 2026"
+        },
+        {
+          "label": "Last date for submission",
+          "date": "2027-01-21",
+          "dateText": "21 January 2027"
+        }
+      ],
+      "lastDate": "2027-01-08",
+      "vacancies": "1",
+      "notificationLink": "https://tiss.ac.in/uploads/files/Junior_Research_Fellow_TISS_HC_NMHS.pdf"
+    },
+    {
       "id": "competitor-freejobalert-6b1003ed026a2431",
       "type": "job",
       "title": "Delhi High Court Retired Officer/Official Recruitment 2026 – Apply Offline",
@@ -839,143 +846,6 @@
           "label": "Last Date for Physical Submission of Application",
           "date": "2027-01-30",
           "dateText": "30.01.2027 (04:30 PM)"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-346cb673e6bbdc63",
-      "type": "job",
-      "title": "AIIMS Delhi Data Entry Operator Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "Delhi",
-      "link": "https://aiims.edu/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/aiims-delhi-data-entry-operator-deo-recruitment-2026-3091172",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "organization": "All India Institute of Medical Sciences, Delhi (AIIMS Delhi), New Delhi",
-      "ageLimit": "Maximum 25 years",
-      "eligibility": "Intermediate or 12th Pass from recognised board. Any diploma/course of computer. Experience: Nil.",
-      "applicationFee": "is mentioned in the notification",
-      "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/radiodiagno-16-12-26.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/radiodiagno-16-12-26.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://aiims.edu/",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://aiims.edu/",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2026-12-29",
-          "dateText": "29 December 2026"
-        },
-        {
-          "label": "Date of Notice",
-          "date": "2026-12-14",
-          "dateText": "14 December 2026"
-        },
-        {
-          "label": "Last Date for Receiving Applications by Email (till 05:00 PM)",
-          "date": "2026-12-29",
-          "dateText": "29 December 2026"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-2b3ae05345c19317",
-      "type": "job",
-      "title": "Hansraj College Research Associate Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://www.hansrajcollege.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/hansraj-college-research-associate-ra-recruitment-2026-3091081",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "organization": "Hansraj College, University of Delhi",
-      "ageLimit": "Age limit not printed; relaxation in qualification and age for SC/ST/OBC/Women/PwBD as per Government of India rules",
-      "eligibility": "Ph.D. in Organic Chemistry",
-      "applicationFee": "is mentioned in the notification",
-      "officialLinks": [
-        {
-          "url": "https://www.hansrajcollege.ac.in",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://www.hansrajcollege.ac.in",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2027-01-01",
-          "dateText": "1 January 2027"
-        },
-        {
-          "label": "Date of Notice (signed)",
-          "date": "2026-12-11",
-          "dateText": "11 December 2026"
-        },
-        {
-          "label": "Last Date (approx: 3 weeks from publication)",
-          "date": "2027-01-01",
-          "dateText": "1 January 2027"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-ea81ef117389b16c",
-      "type": "job",
-      "title": "DPIIT Recruitment 2026 – Apply Online for 39 Technical Assistants, Junior Consultants and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://eaindustry.nic.in/recruitment",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/dpiit-recruitment-2026-technical-assistants-junior-consultants-3091052",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-16",
-      "publishedDate": "2026-12-16",
-      "organization": "Department for Promotion of Industry and Internal Trade (DPIIT), Office of the Economic Adviser, Ministry of Commerce & Industry, New Delhi, Delhi",
-      "eligibility": "Essential and desirable qualifications and work experience are given in the detailed Advertisement No. A-12024/2/2026-ADMIN-I on the OEA/DPIIT websites",
-      "notificationLink": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-      "officialLinks": [
-        {
-          "url": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://eaindustry.nic.in/recruitment",
-          "label": "Apply Online"
-        }
-      ],
-      "officialLink": "https://eaindustry.nic.in/recruitment",
-      "milestones": [
-        {
-          "label": "Last Date",
-          "date": "2027-01-14",
-          "dateText": "14 January 2027"
-        },
-        {
-          "label": "Date of Short Advertisement",
-          "date": "2026-12-15",
-          "dateText": "15 December 2026"
-        },
-        {
-          "label": "Last Date (approx: 30 days from publication)",
-          "date": "2027-01-14",
-          "dateText": "14 January 2027"
         }
       ]
     },
@@ -1483,52 +1353,6 @@
           "label": "Closing Date for Receipt of Applications",
           "date": "2027-01-01",
           "dateText": "1 January 2027"
-        }
-      ]
-    },
-    {
-      "id": "competitor-freejobalert-72a6c9b08dfdfc5d",
-      "type": "job",
-      "title": "ICHR Junior Research Fellow Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://ichr.ac.in/",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/ichr-junior-research-fellow-recruitment-2026-3092938",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-22",
-      "publishedDate": "2026-12-22",
-      "organization": "Indian Council of Historical Research (ICHR), New Delhi, Delhi",
-      "eligibility": "Junior Research Fellowship (JRF)",
-      "officialLinks": [
-        {
-          "url": "https://ichr.ac.in/",
-          "label": "Apply Online"
-        }
-      ],
-      "officialLink": "https://ichr.ac.in/",
-      "milestones": [
-        {
-          "label": "Start Date",
-          "date": "2026-12-22",
-          "dateText": "22 December 2026"
-        },
-        {
-          "label": "Last Date",
-          "date": "2027-01-21",
-          "dateText": "21 January 2027"
-        },
-        {
-          "label": "Application Commencement Date",
-          "date": "2026-12-22",
-          "dateText": "22 December 2026"
-        },
-        {
-          "label": "Last date for submission",
-          "date": "2027-01-21",
-          "dateText": "21 January 2027"
         }
       ]
     },
@@ -2449,6 +2273,63 @@
           "label": "Date of Advertisement",
           "date": "2026-12-29",
           "dateText": "29 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-726b38e28756cff8",
+      "type": "job",
+      "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.nhidcl.com/application/login",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nhidcl-recruitment-2026-senior-expert-and-expert-3095422",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-30",
+      "organization": "National Highways & Infrastructure Development Corporation Limited (NHIDCL), New Delhi, Delhi",
+      "ageLimit": "Maximum 64 years (as on the closing date of advertisement)",
+      "eligibility": "Retired officers of Central/State Government, CPSE, State PSU or Autonomous Body. Senior Expert (Finance): retired Group 'A' or Group 'B' Finance & Accounts Service officer (or equivalent cadre) who served at Deputy Secretary/Director level or equivalent. Expert posts: retired officer who served at Section Officer/Under Secretary level or equivalent in Revenue/Land Acquisition or Establishment/Secretarial/HR/Personnel/Administration functions.",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.nhidcl.com/sites/default/files/2026-12/nhidcl-eps_advt._09_of_2026_0.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.nhidcl.com/sites/default/files/2026-12/nhidcl-eps_advt._09_of_2026_0.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.nhidcl.com/application/login",
+          "label": "Apply Online"
+        },
+        {
+          "url": "https://www.nhidcl.com",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.nhidcl.com/application/login",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Date of Hiring Notice",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Last date for submission of applications (5:00 PM)",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
         }
       ]
     }

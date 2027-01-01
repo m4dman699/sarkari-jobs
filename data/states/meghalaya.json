@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:30:03.009Z",
-  "total": 3,
+  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "total": 4,
   "jobs": [
     {
       "id": "competitor-freejobalert-0b1496c0b73a0e69",
@@ -73,6 +73,55 @@
           "label": "Last Date to Apply",
           "date": "2027-01-10",
           "dateText": "10 January 2027 (by 11 pm)"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-fea8d8cbc984d265",
+      "type": "job",
+      "title": "NIT Meghalaya Research Project Intern Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Meghalaya",
+      "link": "http://www.nitm.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/nit-meghalaya-research-project-intern-recruitment-2026-3095532",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "organization": "National Institute of Technology Meghalaya (NIT Meghalaya), Sohra",
+      "lastDate": "2027-01-17",
+      "ageLimit": "Maximum 24 years (as on 17 January 2027)",
+      "eligibility": "Present third- or fourth-year B.Tech./B.E. or present M.E./M.Tech. students in branches related to Mechanical Engineering",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://nitm.ac.in/news_details.php?p=1861",
+      "officialLinks": [
+        {
+          "url": "https://nitm.ac.in/news_details.php?p=1861",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://www.nitm.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "http://www.nitm.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-17",
+          "dateText": "17 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-29",
+          "dateText": "29 December 2026"
+        },
+        {
+          "label": "Last Date to Apply (also age cut-off date)",
+          "date": "2027-01-17",
+          "dateText": "17 January 2027"
         }
       ]
     },
