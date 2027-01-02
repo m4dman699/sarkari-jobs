@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
-  "total": 28,
+  "generatedAt": "2027-01-02T09:12:52.249Z",
+  "total": 33,
   "jobs": [
     {
       "id": "competitor-freejobalert-6b2c511f1b699c15",
@@ -635,6 +635,54 @@
       ]
     },
     {
+      "id": "competitor-freejobalert-7fdc9c44d1281cc7",
+      "type": "job",
+      "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://socialsecuritymission.gov.in/",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kssm-recruitment-2026-confidential-assistant-state-programme-manager-3095697",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2026-12-31",
+      "organization": "Kerala Social Security Mission (KSSM)",
+      "lastDate": "2027-01-31",
+      "vacancies": "2",
+      "eligibility": "Varies by post and by deputation or contract route",
+      "notificationLink": "http://socialsecuritymission.gov.in//wp-content/uploads/2026/12/notification_KSSM.pdf",
+      "officialLinks": [
+        {
+          "url": "http://socialsecuritymission.gov.in//wp-content/uploads/2026/12/notification_KSSM.pdf",
+          "label": "KSSM Recruitment 2026 Official Notification PDF"
+        },
+        {
+          "url": "https://socialsecuritymission.gov.in/",
+          "label": "Kerala Social Security Mission Official Website"
+        }
+      ],
+      "officialLink": "https://socialsecuritymission.gov.in/",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-31",
+          "dateText": "31.01.2027 (last date for receiving applications)"
+        },
+        {
+          "label": "Date of notification",
+          "date": "2026-12-22",
+          "dateText": "22-12-2026"
+        },
+        {
+          "label": "Last date to apply (receipt of applications)",
+          "date": "2027-01-31",
+          "dateText": "31.01.2027"
+        }
+      ]
+    },
+    {
       "id": "competitor-freejobalert-7a8470343f1d6880",
       "type": "job",
       "title": "KSSM Accounting Assistant Recruitment 2026 – Apply Offline",
@@ -955,6 +1003,14 @@
         {
           "url": "https://keralauniversity.ac.in/pdfs/jobNoti/enginoti1798122425.pdf",
           "label": "Kerala University Walk-in Notification PDF"
+        },
+        {
+          "url": "https://www.iiitbh.ac.in/Advertisement%20for%20Engagement%20of%20retired%20Government%20Officials%20on%20contract%20basis%20in%20IIIT%20Bhagalpur.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://iiitbh.ac.in/",
+          "label": "IIIT Bhagalpur Official Website"
         }
       ],
       "officialLink": "https://www.keralauniversity.ac.in",
@@ -969,7 +1025,8 @@
           "date": "2027-01-06",
           "dateText": "06.01.2027 – Assistant Executive Engineer (Civil) and Overseer (Electrical); 11.01.2027 – "
         }
-      ]
+      ],
+      "eligibility": "Retired from an analogous or higher post: Level-11 or higher (Executive Engineer); Level-10 or higher (Assistant Engineer, Account Officer), 7th CPC"
     },
     {
       "id": "competitor-freejobalert-f8fc8b9e3c2cb17e",
@@ -1320,6 +1377,183 @@
           "label": "Walk-in Interview (10.30 am)",
           "date": "2027-01-04",
           "dateText": "4 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7c7eecaf1872495c",
+      "type": "job",
+      "title": "KVASU Recruitment 2026 – Walkin for 2 Laboratory Assistant, Clinical Assistant Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.kvasu.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kvasu-recruitment-2026-laboratory-assistant-clinical-assistant-3095799",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "Kerala Veterinary & Animal Sciences University, University Veterinary Hospital & TVCC, Mannuthy",
+      "vacancies": "2",
+      "notificationLink": "https://www.kvasu.ac.in/files/1798788259_Notification-Lab+Asst+and+Clinical+Asst.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kvasu.ac.in/files/1798788259_Notification-Lab+Asst+and+Clinical+Asst.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.kvasu.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.kvasu.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-13",
+          "dateText": "13.01.2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-76d40868b5bc0d0c",
+      "type": "job",
+      "title": "ESIC MCH Asramam Recruitment 2026 – Walkin for 95 Professor, Assistant Professor and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Teaching",
+      "state": "See linked notice",
+      "link": "https://www.esic.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/esic-mch-asramam-recruitment-2026-professor-assistant-professor-3095757",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "ESIC Medical College & Hospital, Asramam, Kollam (Employees' State Insurance Corporation, Ministry of Labour & Employment, Government of India) (ESIC MCH Asramam), Kerala",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "Teaching faculty: as per Medical Institutions (Qualifications of Faculty) Regulations, 2025 of National Medical Commission dated 30.06.2025. Senior Residents: recognized post graduate degree is essential. Updated medical registration (NMC/State Medical Council) required.",
+      "applicationFee": "for this recruitment? SC/ST/Defence Ex-servicemen/Woman Candidates & PwD (Divyangjan) Candidate: Nil. All Other categories: Rs.500. Q6. What is the",
+      "notificationLink": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACT_BASIS_1798781320.pdf",
+      "officialLinks": [
+        {
+          "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACT_BASIS_1798781320.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.esic.gov.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.esic.gov.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-30",
+          "dateText": "30 December 2026"
+        },
+        {
+          "label": "Date for eligibility of qualifying degree/experience",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Walk-in interview begins (every Thursday till further notice)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-59dc3a55f9a6a003",
+      "type": "job",
+      "title": "Kannur University Lady Hostel Matron Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.kannuruniversity.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kannur-university-lady-hostel-matron-recruitment-2026-3095598",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2026-12-31",
+      "organization": "Kannur University, Kerala",
+      "ageLimit": "18 to 40 years (as on 1 January 2026)",
+      "eligibility": "SSLC or equivalent qualification",
+      "applicationFee": "is mentioned in the notification",
+      "notificationLink": "https://www.kannuruniversity.ac.in/media/documents/Notification_9_wGW68AI.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kannuruniversity.ac.in/media/documents/Notification_9_wGW68AI.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.kannuruniversity.ac.in/media/documents/Press_Release_20_Pql8BJn.pdf",
+          "label": "Press Release PDF"
+        },
+        {
+          "url": "https://www.kannuruniversity.ac.in",
+          "label": "Official Website"
+        }
+      ],
+      "officialLink": "https://www.kannuruniversity.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Walk-in Interview (11:00 AM; reporting 09:30 AM)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-05e42e53f5a9bdeb",
+      "type": "job",
+      "title": "KVASU Registrar Recruitment 2026 – Apply Offline",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.kvasu.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/kvasu-registrar-recruitment-2026-3095653",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2026-12-31",
+      "organization": "Kerala Veterinary and Animal Sciences University",
+      "vacancies": "1",
+      "notificationLink": "https://www.kvasu.ac.in/files/1798715794_KVASU+GA+A6+546+2026+4.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kvasu.ac.in/files/1798715794_KVASU+GA+A6+546+2026+4.pdf",
+          "label": "KVASU Registrar Official Notification PDF"
+        },
+        {
+          "url": "https://www.kvasu.ac.in",
+          "label": "KVASU Official Website"
+        }
+      ],
+      "officialLink": "https://www.kvasu.ac.in",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-02-10",
+          "dateText": "10 February 2027, 4 PM (must reach the office)"
         }
       ]
     }

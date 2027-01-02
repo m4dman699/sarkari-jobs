@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
-  "total": 3,
+  "generatedAt": "2027-01-02T09:12:52.249Z",
+  "total": 4,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9weS5nb3YuaW4vc2l0ZXMvZGVmYXVsdC9maWxlcy9wYmN3d2IyNDEyMjAyNnJlY3QucGRm",
@@ -121,6 +121,59 @@
           "label": "Last date for submission of application (by post and by email)",
           "date": "2027-01-15",
           "dateText": "15/01/2027 before 5 pm"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-017f052f94c02c36",
+      "type": "job",
+      "title": "JIPMER Project Technical Support III (Obstetrics and Gynecology) Recruitment 2026 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://jipmer.edu.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/jipmer-project-technical-support-iii-recruitment-2026-3095771",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry",
+      "lastDate": "2027-01-20",
+      "vacancies": "1",
+      "ageLimit": "Maximum 30 years (as on last date of receipt of applications)",
+      "notificationLink": "https://jipmer.edu.in/sites/default/files/2027-01/REC%20Forms%20-%20Mitra%20Sleeve%20PTS-III%20Advertisement.pdf",
+      "officialLinks": [
+        {
+          "url": "https://jipmer.edu.in/sites/default/files/2027-01/REC%20Forms%20-%20Mitra%20Sleeve%20PTS-III%20Advertisement.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://jipmer.edu.in",
+          "label": "JIPMER Official Website"
+        }
+      ],
+      "officialLink": "https://jipmer.edu.in",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-20",
+          "dateText": "5 pm, 20/01/2027"
+        },
+        {
+          "label": "Advertisement date",
+          "date": "2026-12-16",
+          "dateText": "16-12-2026"
+        },
+        {
+          "label": "Last date to email complete application",
+          "date": "2027-01-20",
+          "dateText": "up to 5 pm, 20-01-2027"
+        },
+        {
+          "label": "Written test and interview",
+          "date": "2027-01-28",
+          "dateText": "28-01-2027 at JIPMER, Puducherry (time and venue to be intimated to shortlisted candidates"
         }
       ]
     }

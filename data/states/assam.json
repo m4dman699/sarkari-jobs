@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "generatedAt": "2027-01-02T09:12:52.249Z",
   "total": 19,
   "jobs": [
     {
@@ -347,31 +347,6 @@
       "publishedDate": null
     },
     {
-      "id": "competitor-freejobalert-30ba5b9bdab28da1",
-      "type": "job",
-      "title": "Rabindranath Thakur Vishwavidyalaya Recruitment 2026 – Apply Offline for 16 Professor, Assistant Professor and More Posts",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Teaching",
-      "state": "See linked notice",
-      "link": "https://rtuassam.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/rabindranath-thakur-vishwavidyalaya-recruitment-2026-apply-offline-for-16-professor-assistant-professor-and-more-posts-3091377",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-17",
-      "publishedDate": "2026-12-17",
-      "organization": "Rabindranath Thakur Vishwavidyalaya, Hojai, Assam",
-      "vacancies": "16",
-      "ageLimit": "Varies by post",
-      "officialLinks": [
-        {
-          "url": "https://rtuassam.ac.in",
-          "label": "Rabindranath Thakur Vishwavidyalaya official website"
-        }
-      ],
-      "officialLink": "https://rtuassam.ac.in"
-    },
-    {
       "id": "competitor-freejobalert-f726530c7281a373",
       "type": "job",
       "title": "District Commissioner, Kokrajhar Recruitment 2026 – Apply Offline for 25 Accountant, Nurse and More Posts",
@@ -626,6 +601,42 @@
           "label": "Walk-in Interview",
           "date": "2027-01-27",
           "dateText": "27 January 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-fee705f428bd72dc",
+      "type": "job",
+      "title": "ICAR-IARI Assam Young Professional I Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Assam",
+      "link": "https://www.iaria.org.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/icar-iari-assam-young-professional-i-recruitment-2026-3095751",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "ICAR – Indian Agricultural Research Institute Assam",
+      "vacancies": "1",
+      "notificationLink": "https://iari.res.in/files/jobs/YP_I_Dhemaji_Assam_01012027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.iaria.org.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://iari.res.in/files/jobs/YP_I_Dhemaji_Assam_01012027.pdf",
+          "label": "Official Notification PDF"
+        }
+      ],
+      "officialLink": "https://www.iaria.org.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-07",
+          "dateText": "07-01-2027 (Thursday)"
         }
       ]
     }

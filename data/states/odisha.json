@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
+  "generatedAt": "2027-01-02T09:12:52.249Z",
   "total": 19,
   "jobs": [
     {
@@ -40,44 +40,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-b2daeab5fb39c3e4",
-      "type": "job",
-      "title": "OUTR Vice-Chancellor Recruitment 2026 – Apply Online",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "http://www.outr.ac.in",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/outr-vice-chancellor-recruitment-2026-3086498",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-01",
-      "publishedDate": "2026-12-01",
-      "organization": "Odisha University of Technology and Research (OUTR), Bhubaneswar",
-      "lastDate": "2026-12-31",
-      "vacancies": "1",
-      "ageLimit": "61 years or less as on the closing date of the advertisement",
-      "notificationLink": "https://www.outr.ac.in/public/uploads/1796128630_8b5251d5a0371038f26d.pdf",
-      "officialLinks": [
-        {
-          "url": "https://www.outr.ac.in/public/uploads/1796128630_8b5251d5a0371038f26d.pdf",
-          "label": "OUTR Vice-Chancellor Notification PDF"
-        },
-        {
-          "url": "http://www.outr.ac.in",
-          "label": "OUTR Official Website"
-        }
-      ],
-      "officialLink": "http://www.outr.ac.in",
-      "milestones": [
-        {
-          "label": "Last Date to Apply",
-          "date": "2026-12-31",
-          "dateText": "31.12.2026 (e-mail and hard copy to reach by this date)"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-e259c17af8d4224d",
@@ -865,6 +827,65 @@
           "label": "Last Date for Editing of Online Application Form",
           "date": "2027-02-17",
           "dateText": "17 February 2027"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-1b3591272f58189b",
+      "type": "job",
+      "title": "OPSC Recruitment 2026 – Apply Online for 187 Odisha Administrative Service, Odisha Police Service and More Posts",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Police",
+      "state": "Odisha",
+      "link": "https://opsc.gov.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/opsc-recruitment-2026-odisha-administrative-service-3095725",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2026-12-31",
+      "organization": "Odisha Public Service Commission (OPSC), Kataka",
+      "openDate": "2027-01-18",
+      "ageLimit": "Must have attained the age of 21 years and must not be above the age of 42 years (as on 1 January 2026)",
+      "eligibility": "Bachelor's Degree from any University incorporated by an Act of the Central or a State Legislature in India, an institution established by an Act of Parliament, a deemed university under Section-3 of the UGC Act, 1956, or a Foreign University approved by the Central Government; ability to speak, read and write Odia",
+      "applicationFee": "for this recruitment? Candidates other than SC, ST and PwD: Rs. 700. SC, ST and PwD: Exempted. Q5. What is the",
+      "notificationLink": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
+      "officialLinks": [
+        {
+          "url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://opsc.gov.in",
+          "label": "Apply Online"
+        }
+      ],
+      "officialLink": "https://opsc.gov.in",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-02-10",
+          "dateText": "10 February 2027"
+        },
+        {
+          "label": "Notice date",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Last date for online application and fee (5.00 P.M.)",
+          "date": "2027-02-10",
+          "dateText": "10 February 2027"
+        },
+        {
+          "label": "Preliminary Examination (tentative)",
+          "date": "2027-06-06",
+          "dateText": "6 June 2027"
         }
       ]
     }

@@ -1,60 +1,58 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
-  "total": 39,
+  "generatedAt": "2027-01-02T09:12:52.249Z",
+  "total": 38,
   "jobs": [
     {
-      "id": "competitor-freejobalert-53e9a414888f7872",
+      "id": "competitor-freejobalert-3da3efc13624ed5d",
       "type": "job",
-      "title": "PAU Data Entry Operator Recruitment 2026 – Apply Offline",
+      "title": "CUPB Recruitment 2026 – Apply Online for 5 Faculty, Part-Time Faculty Posts",
       "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
       "publisher": "FreeJobAlert",
       "category": "Government jobs",
       "state": "See linked notice",
-      "link": "https://www.pau.edu",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/pau-data-entry-operator-recruitment-2026-3090721",
+      "link": "https://www.cup.edu.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cupb-recruitment-2026-contractual-faculty-and-part-time-faculty-3095813",
       "discoveredVia": "https://www.freejobalert.com/feed/",
       "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-15",
-      "publishedDate": "2026-12-15",
-      "organization": "Punjab Agricultural University (PAU), Ludhiana",
-      "lastDate": "2026-12-31",
-      "vacancies": "1",
-      "ageLimit": "From 18 years to 63",
-      "applicationFee": "Rs. 200 by demand draft",
-      "notificationLink": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7704",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "Central University of Punjab (CUPB), Bathinda",
+      "lastDate": "2027-01-08",
+      "vacancies": "5",
+      "notificationLink": "https://www.cup.edu.in/sites/default/files/Contractual%20Faculty_018_12_26.pdf",
       "officialLinks": [
         {
-          "url": "https://pau.edu/index.php?_act=manageVacancy&DO=viewVacancyDetail&intID=7704",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://www.pau.edu",
-          "label": "PAU Official Website"
-        },
-        {
-          "url": "https://cdn.s3waas.gov.in/s3df877f3865752637daa540ea9cbc474f/uploads/2026/12/17974181869400.pdf",
-          "label": "Official Notification PDF"
-        },
-        {
-          "url": "https://Pakur.nic.in",
+          "url": "https://www.cup.edu.in",
           "label": "Official Website"
+        },
+        {
+          "url": "https://www.cup.edu.in/sites/default/files/Contractual%20Faculty_018_12_26.pdf",
+          "label": "Official Notification PDF – Advt. No. CUPB/26-27/018"
         }
       ],
-      "officialLink": "https://www.pau.edu",
+      "officialLink": "https://www.cup.edu.in",
       "milestones": [
         {
           "label": "Last Date to Apply",
-          "date": "2026-12-31",
-          "dateText": "31-12-2026"
+          "date": "2027-01-08",
+          "dateText": "08.01.2027 (10:00 AM)"
         },
         {
-          "label": "Last date for submission of application",
+          "label": "Date of Advertisement",
           "date": "2026-12-31",
-          "dateText": "31-12-2026"
+          "dateText": "31.12.2026"
+        },
+        {
+          "label": "Last Date to Apply Online",
+          "date": "2027-01-08",
+          "dateText": "08.01.2027 (10:00 AM)"
+        },
+        {
+          "label": "Date of Interview",
+          "date": "2027-01-08",
+          "dateText": "08.01.2027"
         }
-      ],
-      "openDate": "2026-12-15",
-      "eligibility": "BCA degree from a recognised university, OR a graduate degree from a recognised university with a one-year Diploma Course in Computer Application. Also at least 1 year as Computer Operator in a District Rural Development Agency office, OR at least 2 years as Computer Operator in any government department."
+      ]
     },
     {
       "id": "competitor-freejobalert-d0b6f8eacff4eadb",
@@ -626,45 +624,6 @@
       "lastDate": null,
       "examDate": null,
       "publishedDate": null
-    },
-    {
-      "id": "competitor-freejobalert-fcd7dde87d135c2d",
-      "type": "job",
-      "title": "PAU Chowkidar Syllabus 2026 Out - Download Punjabi Qualifying Test Pattern PDF",
-      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
-      "publisher": "FreeJobAlert",
-      "category": "Government jobs",
-      "state": "See linked notice",
-      "link": "https://pau.edu",
-      "sourceListingUrl": "https://www.freejobalert.com/articles/pau-chowkidar-syllabus-3091373",
-      "discoveredVia": "https://www.freejobalert.com/feed/",
-      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
-      "factCheckedAt": "2026-12-17",
-      "publishedDate": "2026-12-17",
-      "organization": "Punjab Agricultural University (PAU), Ludhiana",
-      "officialLinks": [
-        {
-          "url": "https://pau.edu/content/banner/7707f.pdf",
-          "label": "PAU Chowkidar Test Structure and Syllabus PDF"
-        },
-        {
-          "url": "https://pau.edu",
-          "label": "Official Website"
-        }
-      ],
-      "officialLink": "https://pau.edu",
-      "milestones": [
-        {
-          "label": "Test Date",
-          "date": "2027-01-03",
-          "dateText": "03.01.2027"
-        },
-        {
-          "label": "Test Structure and Syllabus PDF (file date)",
-          "date": "2024-01-25",
-          "dateText": "25-01-2024"
-        }
-      ]
     },
     {
       "id": "competitor-freejobalert-9acc8ce84ef9975e",

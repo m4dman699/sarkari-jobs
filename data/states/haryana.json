@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T09:49:55.088Z",
-  "total": 23,
+  "generatedAt": "2027-01-02T09:12:52.249Z",
+  "total": 25,
   "jobs": [
     {
       "id": "aHR0cHM6Ly9oc3NjLmdvdi5pbi9maWxlL2FjMWYyM2NkLWExZTItMWU2Ni04MWEyLTdhMDUwMjI1MDAzMC9yZXN1bHQ",
@@ -627,6 +627,113 @@
           "label": "Notice Date",
           "date": "2026-12-30",
           "dateText": "30.12.2026"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-7c69a8126fd0bfd0",
+      "type": "job",
+      "title": "HSSC Group C Posts Recruitment 2027 – Apply Online",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "Haryana",
+      "link": "https://adv052027.hryssc.com",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2027-01-01",
+      "organization": "HSSC Group C Posts",
+      "eligibility": "Qualified in CET Advt. No. 01/2025 Group-C, plus the post's essential qualification",
+      "applicationFee": "No fee for any candidate",
+      "notificationLink": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+      "officialLinks": [
+        {
+          "url": "https://www.hssc.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://adv052027.hryssc.com",
+          "label": "HSSC Advt. No. 05/2027 Apply Online"
+        },
+        {
+          "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+          "label": "HSSC CET Phase-II Group C Notification PDF"
+        }
+      ],
+      "officialLink": "https://adv052027.hryssc.com",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-11",
+          "dateText": "11.01.2027 to 23.01.2027 (11:59 PM)"
+        },
+        {
+          "label": "Date of Publication",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Opening Date for online application",
+          "date": "2027-01-11",
+          "dateText": "11.01.2027"
+        },
+        {
+          "label": "Closing Date for online application",
+          "date": "2027-01-23",
+          "dateText": "23.01.2027 (11:59 PM)"
+        },
+        {
+          "label": "BCA/BCB/EWS certificate issue date",
+          "date": "2026-04-01",
+          "dateText": "On or after 01.04.2026 and on or before the closing date"
+        },
+        {
+          "label": "DSC/OSC certificate issue date",
+          "date": "2024-11-13",
+          "dateText": "After 13.11.2024 and on or before the closing date"
+        }
+      ]
+    },
+    {
+      "id": "competitor-freejobalert-683ed911b5cf7acb",
+      "type": "job",
+      "title": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin",
+      "source": "FreeJobAlert.com listing (recruiting authority named in notice)",
+      "publisher": "FreeJobAlert",
+      "category": "Government jobs",
+      "state": "See linked notice",
+      "link": "https://www.cuh.ac.in",
+      "sourceListingUrl": "https://www.freejobalert.com/articles/cuh-project-associate-recruitment-2026-3095713",
+      "discoveredVia": "https://www.freejobalert.com/feed/",
+      "factSource": "FreeJobAlert.com listing and linked notice; verify with the recruiting authority",
+      "factCheckedAt": "2027-01-01",
+      "publishedDate": "2026-12-31",
+      "organization": "Central University of Haryana, Mahendergarh",
+      "vacancies": "1",
+      "notificationLink": "https://file.cuh.ac.in/recruitment/advt_no_6b3633558d87e.pdf",
+      "officialLinks": [
+        {
+          "url": "https://file.cuh.ac.in/recruitment/advt_no_6b3633558d87e.pdf",
+          "label": "CUH Project Associate Official Notification PDF"
+        },
+        {
+          "url": "https://www.cuh.ac.in",
+          "label": "Central University of Haryana Official Website"
+        }
+      ],
+      "officialLink": "https://www.cuh.ac.in",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-29",
+          "dateText": "Friday, 29 January 2027"
         }
       ]
     }

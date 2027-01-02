@@ -31157,7 +31157,7 @@
     }
   },
   "https://www.freejobalert.com/articles/assam-riffles-technical-and-tradesman-recruitment-rally-notification-2026-3068597": {
-    "attemptedAt": "2027-01-01T09:49:58.993Z",
+    "attemptedAt": "2027-01-02T09:12:55.546Z",
     "parser": "v2",
     "details": {
       "organization": "Office of the Directorate General Assam Rifles",
@@ -31227,7 +31227,7 @@
     }
   },
   "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372": {
-    "attemptedAt": "2026-12-30T09:23:20.934Z",
+    "attemptedAt": "2027-01-02T09:12:57.118Z",
     "parser": "v2",
     "details": {
       "organization": "ICAR T3 and T4",
@@ -98161,7 +98161,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ssc-grade-c-stenographer-ldce-recruitment-2026-3081916": {
-    "attemptedAt": "2027-01-01T09:49:58.879Z",
+    "attemptedAt": "2027-01-02T09:12:55.131Z",
     "parser": "v2",
     "details": {
       "organization": "Staff Selection Commission (SSC)",
@@ -129123,11 +129123,11 @@
     }
   },
   "https://www.freejobalert.com/articles/ordnance-factory-khamari-tenure-based-dbw-danger-recruitment-2026-3089813": {
-    "attemptedAt": "2026-12-11T18:14:58.966Z",
+    "attemptedAt": "2027-01-02T09:12:55.589Z",
     "parser": "v2",
     "details": {
       "organization": "Ordnance Factory Khamari, Jabalpur, Madhya Pradesh",
-      "publishedDate": "2026-12-11",
+      "publishedDate": "2027-01-02",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -129140,7 +129140,12 @@
       "applicationFee": "is mentioned in the notification",
       "milestones": [],
       "officialLink": "https://munitionsindia.in",
+      "notificationLink": "https://ddpdoo.gov.in/storage/document/6b1bea29effbc.pdf",
       "officialLinks": [
+        {
+          "url": "https://ddpdoo.gov.in/storage/document/6b1bea29effbc.pdf",
+          "label": "Official Notification PDF"
+        },
         {
           "url": "https://munitionsindia.in",
           "label": "Official Website"
@@ -173189,7 +173194,7 @@
     }
   },
   "https://www.freejobalert.com/articles/oicl-ao-recruitment-2026-3093319": {
-    "attemptedAt": "2027-01-01T09:50:01.113Z",
+    "attemptedAt": "2027-01-02T09:12:57.094Z",
     "parser": "v2",
     "details": {
       "organization": "The Oriental Insurance Company Limited (OICL)",
@@ -177833,7 +177838,7 @@
     }
   },
   "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749": {
-    "attemptedAt": "2027-01-01T09:50:01.143Z",
+    "attemptedAt": "2027-01-02T09:12:57.188Z",
     "parser": "v2",
     "details": {
       "organization": "UIIC Assistant",
@@ -183818,17 +183823,17 @@
     }
   },
   "https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184": {
-    "attemptedAt": "2026-12-26T08:42:01.046Z",
+    "attemptedAt": "2027-01-02T09:12:55.409Z",
     "parser": "v2",
     "details": {
       "organization": "Veer Bahadur Singh Purvanchal University, Jaunpur, U.P.",
-      "publishedDate": "2026-12-24",
+      "publishedDate": "2027-01-02",
       "openDate": null,
       "lastDate": "2027-01-09",
       "examDate": null,
       "resultDate": null,
       "admitCardDate": null,
-      "interviewDate": null,
+      "interviewDate": "2027-01-12",
       "vacancies": "2",
       "ageLimit": "",
       "eligibility": "",
@@ -183838,6 +183843,16 @@
           "label": "Last Date to Apply",
           "date": "2027-01-09",
           "dateText": "09.01.2027 till 05.00 p.m."
+        },
+        {
+          "label": "Interview Date",
+          "date": "2027-01-12",
+          "dateText": "12.01.2027 (Computer Science Engineering 12:00 noon; Dattopant Thengadi Law Institute 02:0"
+        },
+        {
+          "label": "VBSPU Professor of Practice Interview Date Notice PDF",
+          "date": "2027-01-01",
+          "dateText": "Notice No. 12880 dated 01.01.2027: interview on 12.01.2027"
         }
       ],
       "officialLink": "https://www.vbspu.ac.in",
@@ -183846,6 +183861,10 @@
         {
           "url": "https://vbspu.ac.in/site/writereaddata/siteContent/202612241800552891Advertisement%20for%20Professor%20of%20Practice_VBSPU.pdf",
           "label": "VBSPU Advt. No. 10/2026 Notification PDF"
+        },
+        {
+          "url": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012200498006.pdf",
+          "label": "VBSPU Professor of Practice Interview Date Notice PDF"
         },
         {
           "url": "https://www.vbspu.ac.in",
@@ -185233,11 +185252,11 @@
     }
   },
   "https://www.freejobalert.com/articles/calicut-university-driver-cum-office-attendant-light-recruitment-2026-3094106": {
-    "attemptedAt": "2026-12-25T09:03:26.215Z",
+    "attemptedAt": "2027-01-02T09:12:55.210Z",
     "parser": "v2",
     "details": {
       "organization": "University of Calicut (Calicut University)",
-      "publishedDate": "2026-12-24",
+      "publishedDate": "2027-01-02",
       "openDate": null,
       "lastDate": "2027-01-08",
       "examDate": null,
@@ -187422,7 +187441,7 @@
     }
   },
   "https://www.freejobalert.com/articles/dge-ncs-young-professional-recruitment-2026-27-3094275": {
-    "attemptedAt": "2027-01-01T09:49:58.546Z",
+    "attemptedAt": "2027-01-02T09:12:55.190Z",
     "parser": "v2",
     "details": {
       "organization": "DGE NCS Young Professional",
@@ -194721,7 +194740,7 @@
     }
   },
   "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452": {
-    "attemptedAt": "2027-01-01T09:50:01.089Z",
+    "attemptedAt": "2027-01-02T09:12:57.071Z",
     "parser": "v2",
     "details": {
       "organization": "RRB Group D",
@@ -206069,7 +206088,7 @@
     }
   },
   "https://www.freejobalert.com/articles/wapcos-recruitment-2026-computer-operator-nontechnical-3095416": {
-    "attemptedAt": "2027-01-01T09:49:58.231Z",
+    "attemptedAt": "2027-01-02T09:12:54.844Z",
     "parser": "v2",
     "details": {
       "organization": "WAPCOS Consultants",
@@ -209366,7 +209385,7 @@
     }
   },
   "https://www.freejobalert.com/articles/ssc-wr-junior-chemist-eligible-list-2026-3095219": {
-    "attemptedAt": "2027-01-01T09:49:58.671Z",
+    "attemptedAt": "2027-01-02T09:12:55.232Z",
     "parser": "v2",
     "details": {
       "organization": "Staff Selection Commission (WR) Mumbai (SSC WR)",
@@ -212527,72 +212546,80 @@
     }
   },
   "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731": {
-    "attemptedAt": "2027-01-01T09:50:00.130Z",
+    "attemptedAt": "2027-01-02T09:12:54.899Z",
     "parser": "v2",
     "details": {
-      "organization": "HSSC Group C Posts",
-      "publishedDate": "2027-01-01",
-      "openDate": null,
-      "lastDate": null,
+      "organization": "Haryana HSSC CET Phase-II Group C and TGT",
+      "publishedDate": "2027-01-02",
+      "openDate": "2027-01-11",
+      "lastDate": "2027-01-23",
       "examDate": null,
       "resultDate": null,
       "admitCardDate": null,
       "interviewDate": null,
-      "vacancies": "",
+      "vacancies": "10,983",
       "ageLimit": "",
-      "eligibility": "Qualified in CET Advt. No. 01/2025 Group-C, plus the post's essential qualification",
-      "applicationFee": "No fee for any candidate",
+      "eligibility": "",
+      "applicationFee": "",
       "milestones": [
         {
           "label": "Notification Date",
           "date": "2027-01-01",
-          "dateText": "01.01.2027"
+          "dateText": "1 January 2027"
         },
         {
           "label": "Application Dates",
-          "date": "2027-01-11",
-          "dateText": "11.01.2027 to 23.01.2027 (11:59 PM)"
-        },
-        {
-          "label": "Date of Publication",
-          "date": "2027-01-01",
-          "dateText": "01.01.2027"
-        },
-        {
-          "label": "Opening Date for online application",
-          "date": "2027-01-11",
-          "dateText": "11.01.2027"
-        },
-        {
-          "label": "Closing Date for online application",
           "date": "2027-01-23",
-          "dateText": "23.01.2027 (11:59 PM)"
+          "dateText": "11 January to 23 January 2027"
         },
         {
-          "label": "BCA/BCB/EWS certificate issue date",
-          "date": "2026-04-01",
-          "dateText": "On or after 01.04.2026 and on or before the closing date"
-        },
-        {
-          "label": "DSC/OSC certificate issue date",
-          "date": "2024-11-13",
-          "dateText": "After 13.11.2024 and on or before the closing date"
+          "label": "Last Date to Apply",
+          "date": "2027-01-23",
+          "dateText": "23 January 2027 23 January 2027"
         }
       ],
-      "officialLink": "https://adv052027.hryssc.com",
-      "notificationLink": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+      "officialLink": "https://www.hssc.gov.in/",
+      "notificationLink": "https://www.hssc.gov.in/advertisement",
       "officialLinks": [
         {
-          "url": "https://www.hssc.gov.in",
+          "url": "https://www.hssc.gov.in/",
           "label": "Official Website"
         },
         {
-          "url": "https://adv052027.hryssc.com",
-          "label": "HSSC Advt. No. 05/2027 Apply Online"
+          "url": "https://adv012027.hryssc.com",
+          "label": "01/2027"
         },
         {
-          "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
-          "label": "HSSC CET Phase-II Group C Notification PDF"
+          "url": "https://adv022027.hryssc.com",
+          "label": "02/2027"
+        },
+        {
+          "url": "https://adv032027.hryssc.com",
+          "label": "03/2027"
+        },
+        {
+          "url": "https://adv042027.hryssc.com",
+          "label": "04/2027"
+        },
+        {
+          "url": "https://adv052027.hryssc.com",
+          "label": "05/2027"
+        },
+        {
+          "url": "https://adv062027.hryssc.com",
+          "label": "06/2027"
+        },
+        {
+          "url": "https://adv072027.hryssc.com",
+          "label": "07/2027"
+        },
+        {
+          "url": "https://adv082027.hryssc.com",
+          "label": "08/2027"
+        },
+        {
+          "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+          "label": "Advt. No. 01/2027"
         }
       ]
     }
@@ -212640,18 +212667,18 @@
     }
   },
   "https://www.freejobalert.com/articles/cmo-auraiya-recruitment-2026-mbbs-doctor-3095719": {
-    "attemptedAt": "2027-01-01T09:50:00.197Z",
+    "attemptedAt": "2027-01-02T09:12:55.003Z",
     "parser": "v2",
     "details": {
       "organization": "Office of the Chief Medical Officer, Auraiya (CMO Auraiya), Uttar Pradesh",
-      "publishedDate": "2026-12-31",
+      "publishedDate": "2027-01-02",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
       "resultDate": null,
       "admitCardDate": null,
       "interviewDate": "2027-01-08",
-      "vacancies": "",
+      "vacancies": "3,",
       "ageLimit": "Maximum 65 years (as on 31 January 2027)",
       "eligibility": "MBBS, Registration from Council of State/GOI",
       "applicationFee": "is mentioned in the notification",
@@ -212679,7 +212706,7 @@
         {
           "label": "Interview",
           "date": "2027-01-08",
-          "dateText": "8 January 2027"
+          "dateText": "8 January 2027 (from 10:00 AM)"
         }
       ],
       "officialLink": "https://auraiya.nic.in",
@@ -212690,6 +212717,10 @@
           "label": "Official Notification PDF"
         },
         {
+          "url": "https://cdn.s3waas.gov.in/s3f718499c1c8cef6730f9fd03c8125cab/uploads/2026/12/17988733707197.pdf",
+          "label": "Notification with Application Form PDF"
+        },
+        {
           "url": "https://auraiya.nic.in",
           "label": "Official Website"
         }
@@ -212697,11 +212728,11 @@
     }
   },
   "https://www.freejobalert.com/articles/opsc-recruitment-2026-odisha-administrative-service-3095725": {
-    "attemptedAt": "2027-01-01T09:50:00.224Z",
+    "attemptedAt": "2027-01-02T09:12:55.033Z",
     "parser": "v2",
     "details": {
       "organization": "Odisha Public Service Commission (OPSC), Kataka",
-      "publishedDate": "2026-12-31",
+      "publishedDate": "2027-01-02",
       "openDate": "2027-01-18",
       "lastDate": null,
       "examDate": null,
@@ -212791,11 +212822,11 @@
     }
   },
   "https://www.freejobalert.com/articles/wbpsc-sub-inspector-of-schools-recruitment-2026-3095723": {
-    "attemptedAt": "2027-01-01T09:50:00.273Z",
+    "attemptedAt": "2027-01-02T09:12:54.933Z",
     "parser": "v2",
     "details": {
       "organization": "WBPSC Sub-Inspector of Schools",
-      "publishedDate": "2026-12-31",
+      "publishedDate": "2027-01-02",
       "openDate": null,
       "lastDate": null,
       "examDate": null,
@@ -212880,11 +212911,11 @@
     }
   },
   "https://www.freejobalert.com/articles/uksssc-recruitment-2026-instructor-electrician-3095715": {
-    "attemptedAt": "2027-01-01T09:50:00.342Z",
+    "attemptedAt": "2027-01-02T09:12:55.441Z",
     "parser": "v2",
     "details": {
       "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC), Dehradun",
-      "publishedDate": "2026-12-31",
+      "publishedDate": "2027-01-02",
       "openDate": "2027-01-12",
       "lastDate": "2027-02-11",
       "examDate": null,
@@ -214158,6 +214189,3679 @@
         {
           "url": "https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/94/1558_1_1_MS_EXAM_PROGRAMME_NEW.pdf",
           "label": "Revised Examination Schedule"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/goa-university-project-assistant-recruitment-2027-3095883": {
+    "attemptedAt": "2027-01-02T09:12:54.956Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Goa University Project Assistant",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-06",
+          "dateText": "06-01-2027 (Wednesday)"
+        },
+        {
+          "label": "Date of Press Note",
+          "date": "2027-01-01",
+          "dateText": "01-01-2027"
+        }
+      ],
+      "officialLink": "https://www.unigoa.ac.in",
+      "officialLinks": [
+        {
+          "url": "https://www.unigoa.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/ayodhya-district-court-special-judicial-magistrate-recruitment-2027-3095895": {
+    "attemptedAt": "2027-01-02T09:12:54.978Z",
+    "parser": "v2",
+    "details": {
+      "organization": "District Court, Ayodhya",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "Holds or has held a Government post, with a degree in Law or adequate legal experience",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-02-25",
+          "dateText": "25.02.2027 (receipt)"
+        },
+        {
+          "label": "Date of District Court notice",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2027-02-25",
+          "dateText": "25.02.2027"
+        }
+      ],
+      "officialLink": "https://ayodhya.dcourts.gov.in",
+      "notificationLink": "https://cdnbbsr.s3waas.gov.in/s3ec0578d69f40906679a976dc4d45cebf/uploads/2027/01/2027010149.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ec0578d69f40906679a976dc4d45cebf/uploads/2027/01/2027010149.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ayodhya.dcourts.gov.in",
+          "label": "Ayodhya District Court Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/cdb-recruitment-2026-udc-deputy-director-3095961": {
+    "attemptedAt": "2027-01-02T09:12:55.067Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Coconut Development Board (Ministry of Agriculture & Farmers Welfare, Government of India)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-02-17",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "9",
+      "ageLimit": "Not exceeding 56 years as on the closing date of receipt of applications",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-17",
+          "dateText": "About 17 February 2027 (60 days from 19 December 2026)"
+        }
+      ],
+      "officialLink": "https://coconutboard.gov.in",
+      "officialLinks": [
+        {
+          "url": "https://coconutboard.gov.in",
+          "label": "Coconut Development Board Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/hll-recruitment-2027-pharmacist-assistant-pharmacist-3095869": {
+    "attemptedAt": "2027-01-02T09:12:55.094Z",
+    "parser": "v2",
+    "details": {
+      "organization": "HLL Lifecare Limited (HLL)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-06",
+          "dateText": "06/01/2027"
+        }
+      ],
+      "officialLink": "https://lifecarehll.com/",
+      "notificationLink": "http://www.lifecarehll.com/file/download/reference/24a1cf9a5d83d14078a9f41f0a702cb6hYWDf3w",
+      "officialLinks": [
+        {
+          "url": "http://www.lifecarehll.com/file/download/reference/24a1cf9a5d83d14078a9f41f0a702cb6hYWDf3w",
+          "label": "HLL Walk-in Selection Notification PDF"
+        },
+        {
+          "url": "https://lifecarehll.com/",
+          "label": "HLL Lifecare Limited Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/department-of-ayush-goa-recruitment-2027-accountant-3095865": {
+    "attemptedAt": "2027-01-02T09:12:55.160Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Government of Goa, Department of Ayush (Department of Ayush, Goa), Panaji",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-04",
+      "vacancies": "",
+      "ageLimit": "Maximum 45 years",
+      "eligibility": "Master's degree, Graduate, MD/MS, B.Sc, B.Com, BA, depending on the post",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Walk-in Dates",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027, 5 January 2027, 6 January 2027"
+        },
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Walk-in Interview - Medical Superintendent",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        }
+      ],
+      "officialLink": "https://ayush.goa.gov.in",
+      "notificationLink": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/SXxNGheZe0bf8P6gH9A8ilOMfJW8TGyUw51QnYy3.pdf",
+      "officialLinks": [
+        {
+          "url": "https://dhs.goa.gov.in/cms-gov-be/storage/app/public/uploads/newsNotices/SXxNGheZe0bf8P6gH9A8ilOMfJW8TGyUw51QnYy3.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://ayush.goa.gov.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/rrc-swr-sports-quota-recruitment-2027-3094624": {
+    "attemptedAt": "2027-01-02T09:12:55.298Z",
+    "parser": "v2",
+    "details": {
+      "organization": "South Western Railway, Railway Recruitment Cell, Hubballi",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-31",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "46",
+      "ageLimit": "18 to 25 years as on 01.07.2027; no age relaxation",
+      "eligibility": "",
+      "applicationFee": "Rs.500/- (Rs.250/- for SC/ST/Ex-Servicemen/Women/Minorities/EBCs)",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-31",
+          "dateText": "23.59 hours of 31.01.2027"
+        },
+        {
+          "label": "Date of issue of notice",
+          "date": "2027-01-02",
+          "dateText": "02.01.2027"
+        },
+        {
+          "label": "Closing date and time",
+          "date": "2027-01-31",
+          "dateText": "23.59 hours of 31.01.2027"
+        }
+      ],
+      "officialLink": "https://www.rrchubli.in/",
+      "notificationLink": "https://www.rrchubli.in/pdf/Sports%20Quota(OA)%20Notification%202026-27%20DRAFT%20CorrectedFINAL.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.rrchubli.in/",
+          "label": "Online Application Form"
+        },
+        {
+          "url": "https://www.rrchubli.in/pdf/Sports%20Quota(OA)%20Notification%202026-27%20DRAFT%20CorrectedFINAL.pdf",
+          "label": "Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/csauk-recruitment-2027-assistant-professor-3096006": {
+    "attemptedAt": "2027-01-02T09:12:55.372Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Chandra Shekhar Azad University of Agriculture & Technology, Kanpur (CSAUK), Uttar Pradesh",
+      "publishedDate": "2027-01-02",
+      "openDate": "2026-12-28",
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 40 years (as on closing date of application)",
+      "eligibility": "Master's degree with 55% marks in the concerned/relevant/allied subject plus NET (ICAR/UGC or CSIR) or SLET/SET, or a Ph.D. as per UGC Regulations 2009/2016 (exempted from NET/SLET/SET); OR a Ph.D. from a foreign university ranked among the top 500 (QS/THE/ARWU). Bachelor's degree with at least 55% marks.",
+      "applicationFee": "for this recruitment? UR/OBC/EWS: Rs. 1500. SC/ST/PWD: Rs. 750. Q5. What is the",
+      "milestones": [
+        {
+          "label": "Start Date",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Last Date",
+          "date": "2027-01-28",
+          "dateText": "28 January 2027"
+        },
+        {
+          "label": "Last date for online application",
+          "date": "2027-01-28",
+          "dateText": "28 January 2027"
+        }
+      ],
+      "officialLink": "https://www.csauk.ac.in",
+      "notificationLink": "https://www.csauk.ac.in/downloadmedia/siteContent/202612281752139682Advt%20no%2021%202026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.csauk.ac.in/downloadmedia/siteContent/202612281752139682Advt%20no%2021%202026.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.csauk.ac.in",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/si-met-confidential-assistant-ca-to-principal-recruitment-2027-3095947": {
+    "attemptedAt": "2027-01-02T09:12:55.461Z",
+    "parser": "v2",
+    "details": {
+      "organization": "State Institute of Medical Education and Technology (SI-MET), a Government of Kerala Undertaking",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-16",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "Up to 40 years (relaxation for SC/ST/OBC candidates as per rules)",
+      "eligibility": "",
+      "applicationFee": "Rs.500/- (General); Rs.250/- (SC/ST)",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-16",
+          "dateText": "16.01.2027, before 5.00 PM"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2027-01-16",
+          "dateText": "16.01.2027, before 5.00 PM"
+        }
+      ],
+      "officialLink": "https://www.simet.in",
+      "notificationLink": "https://simet.in/storage/2027/01/IKERPSU0000548638_1798797051569.pdf",
+      "officialLinks": [
+        {
+          "url": "https://simet.in/storage/2027/01/IKERPSU0000548638_1798797051569.pdf",
+          "label": "SI-MET Confidential Assistant Notification PDF"
+        },
+        {
+          "url": "https://www.simet.in",
+          "label": "SI-MET Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/du-junior-research-fellow-jrf-recruitment-2027-3095887": {
+    "attemptedAt": "2027-01-02T09:12:55.480Z",
+    "parser": "v2",
+    "details": {
+      "organization": "University of Delhi (DU)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 28 years (on the last date of advertisement)",
+      "eligibility": "MSc (Physics or Chemistry)/BE/B.Tech, or equivalent degree with minimum 55% marks, and NET (JRF or LS or PhD-only)/GATE with valid score card, as per the latest CSIR guidelines",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-22",
+          "dateText": "22 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Last Date (approx: 21 days from publication)",
+          "date": "2027-01-22",
+          "dateText": "22 January 2027"
+        }
+      ],
+      "officialLink": "https://www.csirhrdg.res.in",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/01012027-physics-JRF.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/01012027-physics-JRF.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.csirhrdg.res.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/rvskvv-recruitment-2026-apply-online-for-55-stenographer-peon-chaukidar-and-more-posts-3096024": {
+    "attemptedAt": "2027-01-02T09:12:55.515Z",
+    "parser": "v2",
+    "details": {
+      "organization": "RVSKVV",
+      "publishedDate": "2027-01-02",
+      "openDate": "2027-01-07",
+      "lastDate": "2027-01-22",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "55",
+      "ageLimit": "Maximum 40 years (as on the date of issuance of the advertisement)",
+      "eligibility": "Class 8 to Master's degree, depending on the post",
+      "applicationFee": "Rs 600 (General and OBC), Rs 300 (SC, ST, Divyang), plus Competence Evaluation Test fee Rs 600 + 18% GST for all",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-29",
+          "dateText": "29.12.2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-07",
+          "dateText": "07.01.2027 to 22.01.2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-29",
+          "dateText": "29.12.2026"
+        },
+        {
+          "label": "Last Date to Apply (with fee)",
+          "date": "2027-01-22",
+          "dateText": "22.01.2027"
+        }
+      ],
+      "officialLink": "https://rvskvv.net",
+      "notificationLink": "https://rvskvv.net/images/Vacancies/Advt%20No.%2043-%20AICRP%20Technical.pdf",
+      "officialLinks": [
+        {
+          "url": "https://rvskvv.net",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://rvskvv.net/images/Vacancies/Advt%20No.%2043-%20AICRP%20Technical.pdf",
+          "label": "RVSKVV Advt. No. 43/2026-27/344 Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dlsa-karwar-para-legal-volunteers-recruitment-2026-3096022": {
+    "attemptedAt": "2027-01-02T09:12:55.567Z",
+    "parser": "v2",
+    "details": {
+      "organization": "DLSA Karwar Para Legal Volunteers",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-12",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "50",
+      "ageLimit": "",
+      "eligibility": "Persons from the listed groups, including those who have studied at least up to Class 10",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Notification Date",
+          "date": "2026-12-23",
+          "dateText": "23.12.2026"
+        },
+        {
+          "label": "Application Dates",
+          "date": "2027-01-12",
+          "dateText": "Must reach before 5.00 PM on 12.01.2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-23",
+          "dateText": "23.12.2026"
+        },
+        {
+          "label": "Last Date to Apply (application must reach)",
+          "date": "2027-01-12",
+          "dateText": "12.01.2027, before 5.00 PM"
+        }
+      ],
+      "officialLink": "https://uttarakannada.dcourts.gov.in/",
+      "officialLinks": [
+        {
+          "url": "https://uttarakannada.dcourts.gov.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/gtdc-lower-division-clerk-ldc-recruitment-2027-3096020": {
+    "attemptedAt": "2027-01-02T09:12:55.616Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Goa Tourism Development Corporation Ltd. (A Government of Goa Undertaking)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-09",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "10",
+      "ageLimit": "Not exceeding 45 years",
+      "eligibility": "Higher secondary school certificate or AICTE approved diploma, with computer, typing, Konkani and one year's experience",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027, up to 5.00 p.m. (application must reach GTDC)"
+        },
+        {
+          "label": "Date of advertisement",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Last Date to Apply (receipt at GTDC)",
+          "date": "2027-01-09",
+          "dateText": "09.01.2027, up to 5.00 p.m."
+        }
+      ],
+      "officialLink": "https://www.goa-tourism.com",
+      "notificationLink": "https://www.goa.gov.in/wp-content/uploads/2027/01/Goa-Tourism-Development-Corporation-Ltd02012027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.goa.gov.in/wp-content/uploads/2027/01/Goa-Tourism-Development-Corporation-Ltd02012027.pdf",
+          "label": "GTDC LDC Official Notification PDF"
+        },
+        {
+          "url": "https://www.goa-tourism.com",
+          "label": "GTDC Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/uas-dharwad-project-assistant-biotechnology-recruitment-2026-3096016": {
+    "attemptedAt": "2027-01-02T09:12:55.640Z",
+    "parser": "v2",
+    "details": {
+      "organization": "UAS Dharwad Project Assistant (Biotechnology)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "or how the interview marks are decided. Posts and Eligibility The Project Assistant post requires any Bachelor degree in Sciences such as B.Sc. (Agri.), B.Sc. or B.E. Biotechnology, with an",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-07",
+          "dateText": "07 January 2027 (07.01.2027)"
+        }
+      ],
+      "officialLink": "https://www.uasd.edu",
+      "officialLinks": [
+        {
+          "url": "https://www.uasd.edu",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/upsssc-assistant-deputy-controller-recruitment-2027-3096018": {
+    "attemptedAt": "2027-01-02T09:12:55.661Z",
+    "parser": "v2",
+    "details": {
+      "organization": "UPSSSC Assistant Deputy Controller",
+      "publishedDate": "2027-01-02",
+      "openDate": "2027-01-15",
+      "lastDate": "2027-02-05",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "105",
+      "ageLimit": "21 to 40 years as on 1 July of the calendar year in which the vacancies are advertised",
+      "eligibility": "Prescribed qualification or a recognised equivalent qualification",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Application Dates",
+          "date": "2027-01-15",
+          "dateText": "15 January 2027 to 5 February 2027"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-05",
+          "dateText": "05-02-2027"
+        }
+      ],
+      "officialLink": "https://upsssc.gov.in",
+      "notificationLink": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
+      "officialLinks": [
+        {
+          "url": "https://upsssc.gov.in",
+          "label": "Apply Online for UPSSSC Assistant Deputy Controller"
+        },
+        {
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
+          "label": "UPSSSC Advt 01-परीक्षा/2027 Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/railtel-recruitment-2027-cloud-administrator-and-storage-backup-3096012": {
+    "attemptedAt": "2027-01-02T09:12:55.683Z",
+    "parser": "v2",
+    "details": {
+      "organization": "RailTel Cloud Administrator & Storage & Backup Administrator",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "3",
+      "ageLimit": "Varies by post",
+      "eligibility": "19.01.2027",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-19",
+          "dateText": "19.01.2027"
+        },
+        {
+          "label": "Cut-off Date for All Eligibility",
+          "date": "2027-01-19",
+          "dateText": "19.01.2027"
+        }
+      ],
+      "officialLink": "https://www.railtel.in",
+      "notificationLink": "https://www.railtel.in/images/careers/Final%20Vacancy%20Notice%202%20jan%2027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.railtel.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.railtel.in/images/careers/Final%20Vacancy%20Notice%202%20jan%2027.pdf",
+          "label": "RailTel Recruitment 2027 Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/tmc-senior-resident-interventional-radiology-radio-recruitment-2026-3095997": {
+    "attemptedAt": "2027-01-02T09:12:55.708Z",
+    "parser": "v2",
+    "details": {
+      "organization": "TMC Senior Resident (Radio-Diagnosis)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "40 years, with relaxation",
+      "eligibility": "",
+      "applicationFee": "or the selection process. Posts and Eligibility The post of Senior Resident requires an MD/DNB (Radio-diagnosis) or equivalent PG degree, with an",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-05",
+          "dateText": "05.01.2027 (interview at 10:30 A.M.)"
+        }
+      ],
+      "officialLink": "https://tmc.gov.in/",
+      "notificationLink": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2922",
+      "officialLinks": [
+        {
+          "url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2922",
+          "label": "TMC Senior Resident Notification PDF"
+        },
+        {
+          "url": "https://tmc.gov.in/",
+          "label": "Tata Memorial Centre Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/ssuhs-bams-md-ms-ayurveda-examination-calendar-2027-28-3095998": {
+    "attemptedAt": "2027-01-02T09:12:55.729Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Srimanta Sankaradeva University of Health Sciences BAMS, MD/MS (Ayurveda)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Notice date",
+          "date": "2026-12-31",
+          "dateText": "31-12-2026"
+        }
+      ],
+      "officialLink": "https://ssuhs.ac.in",
+      "officialLinks": [
+        {
+          "url": "https://ssuhs.ac.in",
+          "label": "Official website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dr-rmlims-junior-research-assistant-recruitment-2027-3095993": {
+    "attemptedAt": "2027-01-02T09:12:55.749Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Dr. Ram Manohar Lohia Institute of Medical Sciences (Dr. RMLIMS), Lucknow, Uttar Pradesh",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-07",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-09",
+      "vacancies": "",
+      "ageLimit": "Maximum 28 years (as on 1 April 2026)",
+      "eligibility": "M.Sc. (Ag.), M.Sc., M. Pharm., M.V.Sc. Bachelor of Engg./Technology (B.E/B. Tech.) or equivalent degree with high academic attainment with 1st class in graduate and post graduate examination.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Last Date of Application (till 05:00 PM)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Check the Eligibility on RMLIMS website",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Interview (11:00 AM, Department of Anaesthesia)",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        }
+      ],
+      "officialLink": "https://www.drrmlims.in",
+      "notificationLink": "https://www.drrmlims.ac.in/Assets/pages/news/Dr_RMLIMS_Notice_JRA_CSTUP_Project_Dept_of_Anaesthesia_01012027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.drrmlims.ac.in/Assets/pages/news/Dr_RMLIMS_Notice_JRA_CSTUP_Project_Dept_of_Anaesthesia_01012027.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.drrmlims.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/epi-recruitment-2027-senior-manager-and-manager-3096010": {
+    "attemptedAt": "2027-01-02T09:12:55.770Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Engineering Projects (India) Ltd. (A Govt. of India Enterprise)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-19",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "Varies by post",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-19",
+          "dateText": "19 January 2027, 5.30 PM"
+        },
+        {
+          "label": "Last date of application",
+          "date": "2027-01-19",
+          "dateText": "19.01.2027, 5.30 PM"
+        }
+      ],
+      "officialLink": "http://www.epi.gov.in",
+      "notificationLink": "https://epi.gov.in/admin/image/1798781657_Detailed_Advt.HRM-REC-02-2027_website.pdf",
+      "officialLinks": [
+        {
+          "url": "http://www.epi.gov.in",
+          "label": "EPI Online Application"
+        },
+        {
+          "url": "https://epi.gov.in/admin/image/1798781657_Detailed_Advt.HRM-REC-02-2027_website.pdf",
+          "label": "EPI Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/cbmr-project-research-scientist-i-prs-i-non-medical-recruitment-2027-3095995": {
+    "attemptedAt": "2027-01-02T09:12:55.788Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Centre of Biomedical Research (CBMR)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-07",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "Upper age limit 35 years",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-07",
+          "dateText": "07 January 2027"
+        }
+      ],
+      "officialLink": "https://cbmr.res.in",
+      "officialLinks": [
+        {
+          "url": "https://cbmr.res.in",
+          "label": "CBMR official website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nci-jhajjar-project-technical-support-iii-recruitment-2027-3095991": {
+    "attemptedAt": "2027-01-02T09:12:55.810Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Cancer Institute (NCI) Jhajjar, All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-10",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-21",
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027"
+        },
+        {
+          "label": "Physical interview (shortlisted candidates)",
+          "date": "2027-01-21",
+          "dateText": "21 January 2027"
+        }
+      ],
+      "officialLink": "https://www.aiims.edu",
+      "notificationLink": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-2-1-27.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/NCI-2-1-27.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.aiims.edu",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/swr-recruitment-2027-instrument-harmonium-player-and-light-vocal-3095987": {
+    "attemptedAt": "2027-01-02T09:12:55.835Z",
+    "parser": "v2",
+    "details": {
+      "organization": "South Western Railway (SWR), Hubballi, Karnataka",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Minimum 18 years; must not have attained 30 years (as on 1 July 2027)",
+      "eligibility": "12th pass with not less than 50% marks in the aggregate, or Matriculation plus a course completed Act Apprenticeship/ITI approved by NCVT/SCVT for Technical Categories; plus Degree/Diploma/Certificate in Music (Harmonium or Light Vocal) from a Government recognised institute",
+      "applicationFee": "for this recruitment? All candidates except those in the second row: Rs. 500 (Rs. 400 refunded to those who actually appear in the selection, after deducting bank charges). SC/ST/Ex-Servicemen/PwBD/Women/Minorities/EBC: Rs. 250 (refunded to those who actually appear in the selection, after deducting bank charges). Q5.",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-31",
+          "dateText": "31 January 2027"
+        },
+        {
+          "label": "Date of Issue of Notice",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        },
+        {
+          "label": "Closing Date and Time (23:59 hours)",
+          "date": "2027-01-31",
+          "dateText": "31 January 2027"
+        }
+      ],
+      "officialLink": "https://www.rrchubli.in",
+      "notificationLink": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.rrchubli.in",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/jkssb-health-educator-sanitary-inspector-syllabus-3095989": {
+    "attemptedAt": "2027-01-02T09:12:55.861Z",
+    "parser": "v2",
+    "details": {
+      "organization": "JKSSB Syllabus 2027 Out - Download Health Educator, Sanitary Inspector, Junior Staff Nurse & Other Posts PDF",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Syllabus Notice Date",
+          "date": "2027-01-01",
+          "dateText": "01-01-2027"
+        },
+        {
+          "label": "Syllabus Notice Released",
+          "date": "2027-01-01",
+          "dateText": "01-01-2027"
+        }
+      ],
+      "officialLink": "https://jkssb.nic.in",
+      "officialLinks": [
+        {
+          "url": "https://jkssb.nic.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+          "label": "JKSSB Syllabus PDF (Annexures A to I)"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/jipmer-norcet-11-nursing-officer-document-verification-2027-3095979": {
+    "attemptedAt": "2027-01-02T09:12:55.879Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Jawaharlal Institute of Post Graduate Medical Education & Research (JIPMER), Puducherry",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": "2026-12-02",
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "DV Date & Reporting Time",
+          "date": "2027-01-20",
+          "dateText": "20.01.2027 at 08:00 AM"
+        },
+        {
+          "label": "Provisional Seat Allocation Result (Notification No.317/2026)",
+          "date": "2026-12-02",
+          "dateText": "02.12.2026"
+        },
+        {
+          "label": "DV Notice Released",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        },
+        {
+          "label": "Document Verification",
+          "date": "2027-01-20",
+          "dateText": "20.01.2027 at 08:00 AM"
+        }
+      ],
+      "officialLink": "https://jipmer.edu.in/sites/default/files/2026-12/Notice%20for%20Provisional%20seat%20allocated%20candidates%20for%20NORCET%2011.pdf",
+      "officialLinks": [
+        {
+          "url": "https://jipmer.edu.in/sites/default/files/2026-12/Notice%20for%20Provisional%20seat%20allocated%20candidates%20for%20NORCET%2011.pdf",
+          "label": "JIPMER NORCET 11 Nursing Officer DV Notice PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/actrec-senior-resident-recruitment-2027-3095982": {
+    "attemptedAt": "2027-01-02T09:12:55.897Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Tata Memorial Centre, Advanced Centre for Treatment, Research and Education in Cancer (ACTREC)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-11",
+          "dateText": "Monday, 11 January 2027"
+        }
+      ],
+      "officialLink": "https://actrec.gov.in",
+      "notificationLink": "https://actrec.gov.in/sites/default/files/2027-01/Final%20%20Advt%20for%20Senior%20Resident%20in%20Anaesthesia%2011.01.2027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://actrec.gov.in/sites/default/files/2027-01/Final%20%20Advt%20for%20Senior%20Resident%20in%20Anaesthesia%2011.01.2027.pdf",
+          "label": "ACTREC Senior Resident Official Notification PDF"
+        },
+        {
+          "url": "https://actrec.gov.in",
+          "label": "ACTREC Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975": {
+    "attemptedAt": "2027-01-02T09:12:55.917Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Veer Bahadur Singh Purvanchal University, Jaunpur (U.P.) (VBSPU), Uttar Pradesh",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-09",
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "As per UP State Government orders / UGC / AICTE / PCI / BCI norms (as applicable). The qualification details are on the university website www.vbspu.ac.in. SC/ST and Differently Abled applicants may get a relaxation from 55% to 50% marks at the Master's / Graduate level.",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        },
+        {
+          "label": "Date of Notice / Advertisement",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-09",
+          "dateText": "9 January 2027"
+        }
+      ],
+      "officialLink": "https://www.vbspu.ac.in",
+      "notificationLink": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012202588820.pdf",
+      "officialLinks": [
+        {
+          "url": "https://vbspu.ac.in/site/writereaddata/UploadNews/pdf/C_202701012202588820.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.vbspu.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nit-goa-administrative-officer-training-placement-recruitment-2027-3095973": {
+    "attemptedAt": "2027-01-02T09:12:55.942Z",
+    "parser": "v2",
+    "details": {
+      "organization": "NIT Goa Administrative Officer",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-12",
+          "dateText": "12-01-2027"
+        }
+      ],
+      "officialLink": "https://nitgoa.ac.in",
+      "notificationLink": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitgoa.ac.in/uploads/Advt-AOP-TPO-1jan2027.pdf",
+          "label": "NIT Goa Official Notification PDF"
+        },
+        {
+          "url": "https://nitgoa.ac.in",
+          "label": "NIT Goa Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/okdiscd-field-investigator-recruitment-2027-3095971": {
+    "attemptedAt": "2027-01-02T09:12:55.962Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Omeo Kumar Das Institute of Social Change and Development (OKDISCD)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-05",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2026-01-06",
+      "vacancies": "4",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Advertisement dated",
+          "date": "2027-01-01",
+          "dateText": "01/01/2027"
+        },
+        {
+          "label": "Last date to send the application to the Principal Investigator",
+          "date": "2027-01-05",
+          "dateText": "5 January 2027"
+        },
+        {
+          "label": "Online interview",
+          "date": "2026-01-06",
+          "dateText": "06/01/2026, 10.00 AM onwards"
+        }
+      ],
+      "officialLink": "https://okd.in",
+      "notificationLink": "https://okd.in/assets/downloads/news/59_OKDISCD.pdf",
+      "officialLinks": [
+        {
+          "url": "https://okd.in/assets/downloads/news/59_OKDISCD.pdf",
+          "label": "OKDISCD Field Investigator official notification PDF"
+        },
+        {
+          "url": "https://okd.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-scientist-d-scientist-c-3095969": {
+    "attemptedAt": "2027-01-02T09:12:55.986Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Agri-Food and Biomanufacturing Institute (BRIC-NABI), Mohali",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-02-01",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "Varies by post: Scientist-D not exceeding 40 years; Scientist-C not exceeding 35 years",
+      "eligibility": "",
+      "applicationFee": "₹ 1500 for Unreserved and OBC candidates; Nil for SC/ST/Women/ESM/PwBD candidates",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-01",
+          "dateText": "01 February 2027 (1730 hrs IST)"
+        }
+      ],
+      "officialLink": "https://www.nabi.res.in",
+      "notificationLink": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.nabi.res.in",
+          "label": "Apply Online for BRIC-NABI Scientist posts"
+        },
+        {
+          "url": "https://nabi.res.in/backend/web/img/jobs/jobs-684-Scientist%20Advertisement%202027.pdf",
+          "label": "BRIC-NABI Scientist Recruitment Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/innovsource-technician-cssd-recruitment-2026-3095967": {
+    "attemptedAt": "2027-01-02T09:12:56.007Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Innovsource Technician (CSSD)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027 (11.01.2027)"
+        }
+      ],
+      "officialLink": "https://tmc.gov.in",
+      "notificationLink": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=LvktJPW6Y9bCQrhC96ifpg==",
+      "officialLinks": [
+        {
+          "url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=LvktJPW6Y9bCQrhC96ifpg==",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://tmc.gov.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nam-medical-officer-unani-recruitment-2027-3095965": {
+    "attemptedAt": "2027-01-02T09:12:56.032Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Office of the National AYUSH Mission, Thiruvananthapuram",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-15",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-15",
+          "dateText": "15-01-2027"
+        }
+      ],
+      "officialLink": "https://careers.nam.kerala.gov.in",
+      "notificationLink": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
+      "officialLinks": [
+        {
+          "url": "https://careers.nam.kerala.gov.in",
+          "label": "Apply Online – NAM Medical Officer (Unani) application form"
+        },
+        {
+          "url": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
+          "label": "Official Notification PDF – NAM/1277/2026-A1"
+        },
+        {
+          "url": "https://www.namkerala.gov.in",
+          "label": "NAM Kerala Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/iiser-kolkata-consultant-audit-recruitment-2027-3095957": {
+    "attemptedAt": "2027-01-02T09:12:56.052Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian Institute of Science Education and Research (IISER) Kolkata, an Autonomous Institute under the Ministry of Education, Govt. of India",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-14",
+          "dateText": "14.01.2027 (Thursday)"
+        }
+      ],
+      "officialLink": "https://iiserkol.ac.in/",
+      "notificationLink": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://apply.iiserkol.ac.in/jobs/docs/01_2027/adv_NT-Temp_2027_01_01.01.2027.pdf",
+          "label": "IISER Kolkata Official Notification PDF"
+        },
+        {
+          "url": "https://iiserkol.ac.in/",
+          "label": "IISER Kolkata Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/gkk-recruitment-2027-peon-zonal-assistant-day-care-attendant-3095963": {
+    "attemptedAt": "2027-01-02T09:12:56.074Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Grih Kalyan Kendra (HQ) (GKK), New Delhi, Delhi",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Varies by post - see the table below",
+      "eligibility": "8th passed (Day Care Attendants), 10th pass (Caretakers, Peon), 12th passed (Day Care Teacher for Creche), Senior Secondary (10+2) with 50% marks and JBT or Nursery Training Course (Nursery Teacher), degree of a recognized university (Zonal Assistant), diploma or degree/diploma after Higher Secondary (Craft Teacher)",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
+        },
+        {
+          "label": "Date of Office Memorandum",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
+        }
+      ],
+      "officialLink": "https://www.dopt.gov.in",
+      "notificationLink": "https://master-dopt.digifootprint.gov.in/static/uploads/2027/01/a0f0f73bb1716fc8eda541b0df747d3c.pdf",
+      "officialLinks": [
+        {
+          "url": "https://master-dopt.digifootprint.gov.in/static/uploads/2027/01/a0f0f73bb1716fc8eda541b0df747d3c.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.dopt.gov.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/icds-bharatpur-recruitment-2027-anganwadi-worker-anganwadi-sahayika-3095959": {
+    "attemptedAt": "2027-01-02T09:12:56.093Z",
+    "parser": "v2",
+    "details": {
+      "organization": "ICDS Bharatpur",
+      "publishedDate": "2027-01-01",
+      "openDate": "2027-01-01",
+      "lastDate": "2027-01-30",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Notification No. and date",
+          "date": "2027-01-01",
+          "dateText": "Vigyapti No. 02/2026-27, dated 01.01.2027"
+        },
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-30",
+          "dateText": "30 January 2027, 4:00 PM"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Application start date",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        }
+      ],
+      "officialLink": "https://bharatpur.rajasthan.gov.in/",
+      "notificationLink": "https://jankalyanfile.rajasthan.gov.in/Files//Content/UploadFolder/OrderEntry/DisttBPR/2027/Recruitment_Related/O_010127_e351aa9f-ddb1-4e4c-9b38-9cc5ce2485af.pdf",
+      "officialLinks": [
+        {
+          "url": "https://jankalyanfile.rajasthan.gov.in/Files//Content/UploadFolder/OrderEntry/DisttBPR/2027/Recruitment_Related/O_010127_e351aa9f-ddb1-4e4c-9b38-9cc5ce2485af.pdf",
+          "label": "ICDS Bharatpur Vigyapti 02/2026-27 Notification PDF"
+        },
+        {
+          "url": "https://bharatpur.rajasthan.gov.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/ku-recruitment-2027-junior-research-fellow-senior-research-fellow-3095955": {
+    "attemptedAt": "2027-01-02T09:12:56.114Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Kamdhenu University (KU), Anand, Gujarat",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-13",
+      "vacancies": "",
+      "ageLimit": "Max 35 yrs. for men & 40 yrs. for women",
+      "eligibility": "JRF: Post Graduate Degree in Basic Science or Graduate/Post Graduate Degree in Professional Course, selected through CSIR-UGC NET (including lectureship) / GATE or a national level examination by Central Government departments and agencies. SRF: qualification prescribed for JRF with two years of research experience.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ],
+      "officialLink": "https://www.kamdhenuuni.edu.in",
+      "notificationLink": "https://www.kamdhenuuni.edu.in/Content/images/2026/covs-anand-recruitement-01012027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kamdhenuuni.edu.in/Content/images/2026/covs-anand-recruitement-01012027.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.kamdhenuuni.edu.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dc-hamirpur-naib-tehsildar-recruitment-2026-3095953": {
+    "attemptedAt": "2027-01-02T09:12:56.133Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Office of Deputy Commissioner, Hamirpur, District Hamirpur, H.P. (DC Hamirpur), Himachal Pradesh",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 65 years (on the date of advertisement of vacancies)",
+      "eligibility": "Retired Naib Tehsildars who have rendered minimum 5 years of service in any wing of the Revenue Department of HP before superannuation, with no departmental/disciplinary proceeding pending against them",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Last Date for Receipt of Application",
+          "date": "2027-01-18",
+          "dateText": "18 January 2027"
+        }
+      ],
+      "officialLink": "https://hphamirpur.nic.in/",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3f4f6dce2f3a0f9dada0c2b5b66452017/uploads/2027/01/17988025871846.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3f4f6dce2f3a0f9dada0c2b5b66452017/uploads/2027/01/17988025871846.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://hphamirpur.nic.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/cutn-subject-experts-recruitment-2027-3095951": {
+    "attemptedAt": "2027-01-02T09:12:56.154Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Central University of Tamil Nadu – Dr. Ambedkar Centre of Excellence (DACE)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-15",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "",
+      "eligibility": "Bachelor's degree in the relevant subject with 60% marks, and qualified in UPSC/ TNPSC Group I Civil Services Preliminary or Main Examinations",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15-01-2027 (email to be sent on or before this date)"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2027-01-01",
+          "dateText": "01-01-2027"
+        },
+        {
+          "label": "Last Date to Apply (by email)",
+          "date": "2027-01-15",
+          "dateText": "15-01-2027"
+        }
+      ],
+      "officialLink": "https://cutn.ac.in",
+      "notificationLink": "https://cutn.ac.in/wp-content/uploads/2027/01/DACE_Advt_Subject_Expert_2027_Application_01012027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cutn.ac.in/wp-content/uploads/2027/01/DACE_Advt_Subject_Expert_2027_Application_01012027.pdf",
+          "label": "CUTN Subject Experts Official Notification PDF"
+        },
+        {
+          "url": "https://cutn.ac.in",
+          "label": "Central University of Tamil Nadu Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/rie-bhubaneswar-recruitment-2027-assistant-professor-3095949": {
+    "attemptedAt": "2027-01-02T09:12:56.175Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Regional Institute of Education, Bhubaneswar (National Council of Educational Research & Training) (RIE Bhubaneswar), Odisha",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-08",
+      "vacancies": "",
+      "ageLimit": "As per UGC/NCERT/GOI norms (as on date of Interview)",
+      "eligibility": "Post graduate degree with minimum 55% marks in the subject, M.Ed. (or B.Ed./B.El.Ed. for one Education route) with minimum 55% marks, and NET/SLET/Ph.D. as prescribed by UGC; English post needs PG in concerned subject with 55% and NET/SLET/Ph.D.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Walk-in Interview - Assistant Professor in English (2.30pm)",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        }
+      ],
+      "officialLink": "https://riebhubaneswar.nic.in",
+      "notificationLink": "https://riebbs.ac.in/images/documents/doc_1798795366.pdf",
+      "officialLinks": [
+        {
+          "url": "https://riebbs.ac.in/images/documents/doc_1798795366.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://riebhubaneswar.nic.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/manit-bhopal-recruitment-2027-temporary-faculty-3095945": {
+    "attemptedAt": "2027-01-02T09:12:56.195Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Maulana Azad National Institute of Technology Bhopal",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-06",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-07",
+      "vacancies": "3",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-06",
+          "dateText": "06/01/2027"
+        },
+        {
+          "label": "Walk-in Interview Date",
+          "date": "2027-01-07",
+          "dateText": "07/01/2027, 10:00 AM onwards"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2027-01-01",
+          "dateText": "01/01/2027"
+        },
+        {
+          "label": "Last date to submit application to the Head of Department",
+          "date": "2027-01-06",
+          "dateText": "06/01/2027"
+        },
+        {
+          "label": "Reporting time for walk-in interview",
+          "date": "2027-01-07",
+          "dateText": "07/01/2027, 09:00 AM to 10:00 AM"
+        },
+        {
+          "label": "Walk-in interview",
+          "date": "2027-01-07",
+          "dateText": "07/01/2027, 10:00 AM onwards"
+        }
+      ],
+      "officialLink": "https://manit.ac.in/",
+      "notificationLink": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://manit.ac.in/",
+          "label": "MANIT Bhopal Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/allahabad-museum-finance-cum-accounts-officer-recruitment-2027-3095943": {
+    "attemptedAt": "2027-01-02T09:12:56.222Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Allahabad Museum, Prayagraj, Uttar Pradesh",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 56 years (as on the closing date of receipt of applications)",
+      "eligibility": "Officer on analogous post in organized account service; or Section Officer of CSS (PB-2 + GP Rs. 4800) with 2 years regular service and finance/accounts experience; or candidates from accounts/audit office (PB-2 + GP Rs. 4600) with 3 years regular service; or Assistant Accounts/Audit Officer (PB-2 + GP Rs. 4200) with 8 years regular service",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-30",
+          "dateText": "30 January 2027"
+        },
+        {
+          "label": "Application form available from Sales Counter",
+          "date": "2026-12-31",
+          "dateText": "31 December 2026"
+        },
+        {
+          "label": "Last date for receipt of application",
+          "date": "2027-01-30",
+          "dateText": "30 January 2027"
+        }
+      ],
+      "officialLink": "https://www.theallahabadmuseum.com",
+      "notificationLink": "https://theallahabadmuseum.com/pdf/FAO-Advertisement.pdf",
+      "officialLinks": [
+        {
+          "url": "https://theallahabadmuseum.com/pdf/FAO-Advertisement.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.theallahabadmuseum.com",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/iiest-shibpur-project-fellow-recruitment-2026-3095939": {
+    "attemptedAt": "2027-01-02T09:12:56.243Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian Institute of Engineering Science and Technology, Shibpur (Office of the Dean Research and Consultancy)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "Preferably below 32 Years, on the last date of submission of the application",
+      "eligibility": "B.Tech/B.E/B.Sc. in any discipline",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Date of Advertisement (ADS 1978)",
+          "date": "2026-12-31",
+          "dateText": "31.12.2026"
+        }
+      ],
+      "officialLink": "https://www.iiests.ac.in",
+      "notificationLink": "https://data.iiests.ac.in/uploads/announcements/files/1798811092_seMe4K_website-copy-lingampally-sai-vinay-addcwes-31122026-1.pdf",
+      "officialLinks": [
+        {
+          "url": "https://data.iiests.ac.in/uploads/announcements/files/1798811092_seMe4K_website-copy-lingampally-sai-vinay-addcwes-31122026-1.pdf",
+          "label": "Official Notification PDF (ADS 1978)"
+        },
+        {
+          "url": "https://www.iiests.ac.in",
+          "label": "IIEST Shibpur Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/department-of-fisheries-and-fishermen-welfare-recruitment-2027-3095941": {
+    "attemptedAt": "2027-01-02T09:12:56.266Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Department of Fisheries and Fishermen Welfare, Government of Tamil Nadu",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-29",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "6",
+      "ageLimit": "Varies by post (must not have crossed 65, 45 or 35 years as on 01.07.2026)",
+      "eligibility": "",
+      "applicationFee": "No registration/application fee",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-29",
+          "dateText": "29.01.2027, before 3:00 PM"
+        },
+        {
+          "label": "Notification Date",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Last Date for Receipt of Applications",
+          "date": "2027-01-29",
+          "dateText": "29.01.2027, before 3:00 PM"
+        }
+      ],
+      "officialLink": "https://fisheries.tn.gov.in/",
+      "notificationLink": "https://fisheries.tn.gov.in/frontend/imageuploads/20270101130912_6b37a578d7c7f.pdf",
+      "officialLinks": [
+        {
+          "url": "https://fisheries.tn.gov.in/",
+          "label": "Application Form (Annexure I) and how to apply"
+        },
+        {
+          "url": "https://fisheries.tn.gov.in/frontend/imageuploads/20270101130912_6b37a578d7c7f.pdf",
+          "label": "Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/district-programme-officer-icds-mau-anganwadi-recruitment-2026-3095937": {
+    "attemptedAt": "2027-01-02T09:12:56.289Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Office of the District Programme Officer (ICDS), Mau, Uttar Pradesh",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "18 to 35 years (as on 1 July 2026)",
+      "eligibility": "Intermediate or equivalent (minimum). Women only. Must be a permanent resident of the ward / gram sabha of the vacancy.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        },
+        {
+          "label": "Notice Date",
+          "date": "2026-12-19",
+          "dateText": "19 December 2026"
+        },
+        {
+          "label": "Age Cut-off Date",
+          "date": "2026-07-01",
+          "dateText": "1 July 2026"
+        },
+        {
+          "label": "Last Date for Online Application (12:00 midnight)",
+          "date": "2027-01-11",
+          "dateText": "11 January 2027"
+        }
+      ],
+      "officialLink": "http://upanganwadibharti.in",
+      "notificationLink": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://upanganwadibharti.in",
+          "label": "Apply Online"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/district-health-society-nabarangapur-recruitment-2027-nutritionist-3095933": {
+    "attemptedAt": "2027-01-02T09:12:56.310Z",
+    "parser": "v2",
+    "details": {
+      "organization": "District Health Society, Nabarangapur",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-15",
+          "dateText": "15/01/2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2027-01-01",
+          "dateText": "01/01/2027"
+        }
+      ],
+      "officialLink": "https://www.nabarangpur.odisha.gov.in",
+      "notificationLink": "https://nabarangpur.odisha.gov.in/sites/default/files/2027-01/Walk-in-Interview.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.nabarangpur.odisha.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://nabarangpur.odisha.gov.in/sites/default/files/2027-01/Walk-in-Interview.pdf",
+          "label": "Official Notification PDF (Advt. No. 07)"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/incois-recruitment-2027-administrative-officer-project-scientist-i-3095935": {
+    "attemptedAt": "2027-01-02T09:12:56.330Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian National Centre for Ocean Information Services (INCOIS), Ministry of Earth Sciences, Government of India",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-02-01",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "Varies by post: Administrative Officer not exceeding 40 years; Project Scientist-I not exceeding 35 years, as on the last date of application",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-01",
+          "dateText": "1 February 2027"
+        }
+      ],
+      "officialLink": "https://vacancies.incois.gov.in/",
+      "notificationLink": "https://vacancies.incois.gov.in/jobs/incois0127/docs/incois0127.pdf",
+      "officialLinks": [
+        {
+          "url": "https://vacancies.incois.gov.in/",
+          "label": "Apply Online for INCOIS Recruitment 2027"
+        },
+        {
+          "url": "https://vacancies.incois.gov.in/jobs/incois0127/docs/incois0127.pdf",
+          "label": "INCOIS Official Notification PDF (Advt. No. INCOIS/RMT/01/2027)"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/maha-metro-chief-vigilance-officer-cvo-recruitment-2027-3095931": {
+    "attemptedAt": "2027-01-02T09:12:56.351Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Maharashtra Metro Rail Corporation Ltd. (MAHA-Metro)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "Maximum 56 years (as on 01.04.2026)",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-31",
+          "dateText": "31 January 2027, 18:00 hrs"
+        }
+      ],
+      "officialLink": "https://mahametro.org/",
+      "notificationLink": "https://www.mahametro.org/pdf/R-Advt.%2001_2027%20(for%20CVO).pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.mahametro.org/pdf/R-Advt.%2001_2027%20(for%20CVO).pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://mahametro.org/",
+          "label": "MAHA-Metro Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nbcfdc-recruitment-2026-young-professional-field-officer-3095929": {
+    "attemptedAt": "2027-01-02T09:12:56.372Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Backward Classes Finance & Development Corporation (NBCFDC)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-14",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "Varies by post (as on 30.11.2026)",
+      "eligibility": "",
+      "applicationFee": "or the selection process, and it prints no pay amount.",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-14",
+          "dateText": "About 14 January 2027 (15 days from 30 December 2026)"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        }
+      ],
+      "officialLink": "https://nbcfdc.nic.in",
+      "notificationLink": "https://nbcfdc.gov.in/nbcfdc/web/sites/default/files/2027-01/Adv.%20for%20%20website%20(1).pdf",
+      "officialLinks": [
+        {
+          "url": "https://nbcfdc.gov.in/nbcfdc/web/sites/default/files/2027-01/Adv.%20for%20%20website%20(1).pdf",
+          "label": "NBCFDC Official Notification PDF"
+        },
+        {
+          "url": "https://nbcfdc.nic.in",
+          "label": "NBCFDC Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/district-homoeopathic-medical-officer-sultanpur-recruitment-2026-yoga-3095927": {
+    "attemptedAt": "2027-01-02T09:12:56.417Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Office of the District Homoeopathic Medical Officer, Sultanpur (Uttar Pradesh)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-30",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "Minimum 21 years, up to 65 years",
+      "eligibility": "BNYS degree, or a Yoga degree / PG Diploma / Yoga Wellness Instructor certificate with experience",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-30",
+          "dateText": "30 January 2027, 05:00 PM (receipt)"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-17",
+          "dateText": "17-12-2026"
+        },
+        {
+          "label": "Last Date to Apply (receipt of application)",
+          "date": "2027-01-30",
+          "dateText": "30-01-2027, 05:00 PM"
+        }
+      ],
+      "officialLink": "https://sultanpur.nic.in/",
+      "notificationLink": "https://cdn.s3waas.gov.in/s38f53295a73878494e9bc8dd6c3c7104f/uploads/2027/01/17987882446995.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s38f53295a73878494e9bc8dd6c3c7104f/uploads/2027/01/17987882446995.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://sultanpur.nic.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nsic-principal-consultant-senior-consultant-recruitment-2027-3095925": {
+    "attemptedAt": "2027-01-02T09:12:56.533Z",
+    "parser": "v2",
+    "details": {
+      "organization": "The National Small Industries Corporation Ltd. (A Government of India Enterprise)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-08",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "Maximum upper age limit 64 years as on the last date of submission of applications",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-08",
+          "dateText": "08.01.2027, up to 6.00 p.m."
+        }
+      ],
+      "officialLink": "https://nsic.co.in/",
+      "notificationLink": "https://www.nsic.co.in/documents/PDFs/Careers/career_20270101180639.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20270101180639.pdf",
+          "label": "NSIC Official Notification PDF (Advt. NSIC/HR/Consultant/02/2026)"
+        },
+        {
+          "url": "https://nsic.co.in/",
+          "label": "NSIC Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/mcd-glmh-senior-resident-anesthesia-recruitment-2027-3095923": {
+    "attemptedAt": "2027-01-02T09:12:56.559Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Mrs. Girdhari Lal Maternity Hospital, Municipal Corporation of Delhi",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "03",
+      "ageLimit": "Not exceeding 45 years as on the date of interview",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-21",
+          "dateText": "21.01.2027"
+        }
+      ],
+      "officialLink": "https://mcdonline.nic.in",
+      "notificationLink": "https://mcdonline.nic.in/portal/downloadFile/walk-in-interview_for_the_post_of_senior_resident_at_glmh_270101062649149.pdf",
+      "officialLinks": [
+        {
+          "url": "https://mcdonline.nic.in/portal/downloadFile/walk-in-interview_for_the_post_of_senior_resident_at_glmh_270101062649149.pdf",
+          "label": "MCD GLMH Senior Resident (Anesthesia) Notification PDF"
+        },
+        {
+          "url": "https://mcdonline.nic.in",
+          "label": "Municipal Corporation of Delhi Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/csir-cecri-recruitment-2027-project-associate-project-assistant-3095921": {
+    "attemptedAt": "2027-01-02T09:12:56.579Z",
+    "parser": "v2",
+    "details": {
+      "organization": "CSIR - Central Electrochemical Research Institute (CSIR-CECRI), Karaikudi",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "6",
+      "ageLimit": "Maximum 35 years",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027 (Wednesday)"
+        }
+      ],
+      "officialLink": "https://www.cecri.res.in/",
+      "notificationLink": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cecri.res.in/portals/0/careers/PS-01-2027_AdvtCopy.pdf",
+          "label": "CSIR-CECRI Official Notification PDF (PS – 01/2027)"
+        },
+        {
+          "url": "https://www.cecri.res.in/",
+          "label": "CSIR-CECRI Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/sau-scientific-administrative-assistant-recruitment-2027-3095919": {
+    "attemptedAt": "2027-01-02T09:12:56.601Z",
+    "parser": "v2",
+    "details": {
+      "organization": "South Asian University",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "2",
+      "ageLimit": "",
+      "eligibility": "Graduate degree in any discipline (with preference to postgraduate)",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        },
+        {
+          "label": "Last date for submission of applications",
+          "date": "2027-01-08",
+          "dateText": "8 January 2027"
+        }
+      ],
+      "officialLink": "https://sau.int",
+      "notificationLink": "https://sau.int/announcement/advertisement-for-project-positions-dst-funded-project/",
+      "officialLinks": [
+        {
+          "url": "https://sau.int/announcement/advertisement-for-project-positions-dst-funded-project/",
+          "label": "SAU Official Notification PDF"
+        },
+        {
+          "url": "https://sau.int",
+          "label": "SAU Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/iiit-kottayam-guest-faculty-in-economics-recruitment-2026-3095915": {
+    "attemptedAt": "2027-01-02T09:12:56.626Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Indian Institute of Information Technology Kottayam",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-08",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-08",
+          "dateText": "08.01.2027 (Friday), 5.00 pm"
+        }
+      ],
+      "officialLink": "https://www.iiitkottayam.ac.in",
+      "notificationLink": "https://www.iiitkottayam.ac.in/files/notices/131/attachment.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.iiitkottayam.ac.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.iiitkottayam.ac.in/files/notices/131/attachment.pdf",
+          "label": "IIIT Kottayam Guest Faculty Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/icar-iior-young-professional-i-recruitment-2027-3095911": {
+    "attemptedAt": "2027-01-02T09:12:56.642Z",
+    "parser": "v2",
+    "details": {
+      "organization": "ICAR-IIOR Young Professional I",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-01",
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-12",
+          "dateText": "12 January 2027"
+        },
+        {
+          "label": "ICAR-IIOR Walk-in Interview Notification PDF",
+          "date": "2027-01-01",
+          "dateText": "Official notice F.No. 2(1)/2026-27-Estt. dated 01.01.2027"
+        }
+      ],
+      "officialLink": "https://icar-iior.org.in/",
+      "notificationLink": "https://api.icar-iior.org.in/uploads/image-1798804308679-597383846.pdf",
+      "officialLinks": [
+        {
+          "url": "https://api.icar-iior.org.in/uploads/image-1798804308679-597383846.pdf",
+          "label": "ICAR-IIOR Walk-in Interview Notification PDF"
+        },
+        {
+          "url": "https://icar-iior.org.in/",
+          "label": "ICAR-IIOR Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/rbi-recruitment-2027-chief-technology-officer-3095917": {
+    "attemptedAt": "2027-01-02T09:12:56.663Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Reserve Bank of India Services Board (for posts in the Reserve Bank of India)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-02-06",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "4",
+      "ageLimit": "Not more than 55 years as on 1 January 2027",
+      "eligibility": "",
+      "applicationFee": "GEN/OBC/EWS: ₹ 600/- + GST; SC/ST/PwBD: ₹ 100/- + GST (intimation charges only)",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-06",
+          "dateText": "February 06, 2027, 23:59 hrs IST"
+        },
+        {
+          "label": "Date of Publication",
+          "date": "2027-01-01",
+          "dateText": "January 01, 2027"
+        },
+        {
+          "label": "Age cut-off date",
+          "date": "2027-01-01",
+          "dateText": "January 01, 2027"
+        }
+      ],
+      "officialLink": "https://www.rbi.org.in/",
+      "notificationLink": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+      "officialLinks": [
+        {
+          "url": "https://www.rbi.org.in/",
+          "label": "Online application link available on www.rbi.org.in"
+        },
+        {
+          "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+          "label": "Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nit-calicut-registrar-recruitment-2027-3095909": {
+    "attemptedAt": "2027-01-02T09:12:56.681Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Institute of Technology Calicut",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-02-28",
+          "dateText": "28.02.2027, 05:00 PM"
+        }
+      ],
+      "officialLink": "https://nitc.ac.in/",
+      "notificationLink": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__6914cb40-6e53-4ce0-8ab1-967e5b87522e_.pdf",
+      "officialLinks": [
+        {
+          "url": "https://staff-recruit.nitc.ac.in/",
+          "label": "How to Apply"
+        },
+        {
+          "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__6914cb40-6e53-4ce0-8ab1-967e5b87522e_.pdf",
+          "label": "NIT Calicut Registrar official notification PDF"
+        },
+        {
+          "url": "https://nitc.ac.in/",
+          "label": "NIT Calicut official website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/nit-rourkela-junior-research-fellow-jrf-recruitment-2027-3095907": {
+    "attemptedAt": "2027-01-02T09:12:56.704Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Institute of Technology Rourkela",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-15",
+      "examDate": null,
+      "resultDate": "2027-01-17",
+      "admitCardDate": null,
+      "interviewDate": "2027-01-19",
+      "vacancies": "4",
+      "ageLimit": "As per ANRF norms",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-15",
+          "dateText": "15-01-2027"
+        },
+        {
+          "label": "Last date of submission of application by email",
+          "date": "2027-01-15",
+          "dateText": "15-01-2027"
+        },
+        {
+          "label": "Intimation of scrutiny result by email",
+          "date": "2027-01-17",
+          "dateText": "17-01-2027"
+        },
+        {
+          "label": "Test / Interview (Venue: ANRF-PAIR Office) (in-person / Online)",
+          "date": "2027-01-19",
+          "dateText": "19-01-2027 (11:00 AM)"
+        },
+        {
+          "label": "Date of Joining (on or before)",
+          "date": "2027-02-05",
+          "dateText": "05-02-2027"
+        }
+      ],
+      "officialLink": "https://nitrkl.ac.in",
+      "notificationLink": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2027/01012027175247584.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2027/01012027175247584.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://nitrkl.ac.in",
+          "label": "NIT Rourkela Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-field-assistant-project-scientist-3095905": {
+    "attemptedAt": "2027-01-02T09:12:56.723Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Agri-Food and Biomanufacturing Institute (BRIC-NABI), Deptt. of Biotechnology, Ministry of Science & Technology, Govt. of India",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "5",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-11",
+          "dateText": "11/01/2027"
+        }
+      ],
+      "officialLink": "https://www.nabi.res.in",
+      "notificationLink": "https://nabi.res.in/backend/web/img/jobs/jobs-435-AdvertisementforwalkIn.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.nabi.res.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://nabi.res.in/backend/web/img/jobs/jobs-435-AdvertisementforwalkIn.pdf",
+          "label": "BRIC-NABI Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/sscbs-guest-faculty-recruitment-2026-3095903": {
+    "attemptedAt": "2027-01-02T09:12:56.741Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Shaheed Sukhdev College of Business Studies (University of Delhi)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-06",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027, 5:00 pm"
+        }
+      ],
+      "officialLink": "https://www.sscbs.du.ac.in",
+      "notificationLink": "https://www.du.ac.in/uploads/new-web/01012027-shaheed-Advertisement%20for%20Guest%20faculty%20for%20Indigeneous%20Sports%20paper%20Dec%202026.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/01012027-shaheed-Advertisement%20for%20Guest%20faculty%20for%20Indigeneous%20Sports%20paper%20Dec%202026.pdf",
+          "label": "SSCBS Guest Faculty Official Notification PDF"
+        },
+        {
+          "url": "https://www.sscbs.du.ac.in",
+          "label": "SSCBS Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/epi-consultant-finance-recruitment-2027-3095899": {
+    "attemptedAt": "2027-01-02T09:12:56.760Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Engineering Projects (India) Ltd. (A Govt. of India Enterprise)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-15",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "01",
+      "ageLimit": "",
+      "eligibility": "CA/ICWA/MBA (Finance) with graduation",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-15",
+          "dateText": "15.01.2027, 05.30 PM (receipt)"
+        },
+        {
+          "label": "Last Date to Apply (receipt)",
+          "date": "2027-01-15",
+          "dateText": "15.01.2027, 05.30 PM"
+        }
+      ],
+      "officialLink": "https://www.epi.gov.in",
+      "notificationLink": "https://epi.gov.in/admin/image/1798805380_HRM-REC-01-2027_Consultant-Finance_for_Website.pdf",
+      "officialLinks": [
+        {
+          "url": "https://epi.gov.in/admin/image/1798805380_HRM-REC-01-2027_Consultant-Finance_for_Website.pdf",
+          "label": "Official Notification PDF (HRM/REC/01/2027)"
+        },
+        {
+          "url": "https://www.epi.gov.in",
+          "label": "EPI Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/railtel-recruitment-2027-assistant-general-manager-and-senior-manager-3095893": {
+    "attemptedAt": "2027-01-02T09:12:56.781Z",
+    "parser": "v2",
+    "details": {
+      "organization": "RailTel Corporation of India Limited (RCIL), PSU under the Ministry of Railways",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-31",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "01",
+      "ageLimit": "Below 62 years on the closing date of receipt of application",
+      "eligibility": "",
+      "applicationFee": "or the selection process.",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-31",
+          "dateText": "About 31 January 2027 (30 days from the date of issue, 1 January 2027)"
+        }
+      ],
+      "officialLink": "https://www.railtel.in",
+      "officialLinks": [
+        {
+          "url": "https://www.railtel.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dr-bsa-hospital-junior-resident-mbbs-recruitment-2027-3095897": {
+    "attemptedAt": "2027-01-02T09:12:56.805Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Dr. Baba Saheb Ambedkar Hospital and Medical College (Govt. of NCT of Delhi)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-04",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "15",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-04",
+          "dateText": "12:00 p.m. on 04/01/2027"
+        }
+      ],
+      "officialLink": "https://www.delhi.gov.in",
+      "notificationLink": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbsha.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.delhi.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wbsha.pdf",
+          "label": "Official Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/maharashtra-home-department-contractual-enquiry-recruitment-2026-3095889": {
+    "attemptedAt": "2027-01-02T09:12:56.825Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Government of Maharashtra, Home Department (Maharashtra Home Department), Mumbai",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Below 70 years (as on 1 January 2027)",
+      "eligibility": "Any retired officer from Central or State services, Pay Scale Level 13 and above, with experience of conducting enquiry and/or supervisory work, conversant with English and Marathi",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        },
+        {
+          "label": "Date of Advertisement",
+          "date": "2026-12-28",
+          "dateText": "28 December 2026"
+        },
+        {
+          "label": "Last Date (approx: 10 days from publication)",
+          "date": "2027-01-07",
+          "dateText": "7 January 2027"
+        }
+      ],
+      "officialLink": "https://www.maharashtra.gov.in",
+      "notificationLink": "https://maharashtra.gov.in/Site/Upload/PDF/Contractual-Inquiry-Officers-01-01-2027.pdf",
+      "officialLinks": [
+        {
+          "url": "https://maharashtra.gov.in/Site/Upload/PDF/Contractual-Inquiry-Officers-01-01-2027.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.maharashtra.gov.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/cgewho-recruitment-2027-office-assistant-senior-office-assistant-3095885": {
+    "attemptedAt": "2027-01-02T09:12:56.843Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Central Government Employees Welfare Housing Organisation (CGEWHO)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-02-15",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "3",
+      "ageLimit": "Varies by post",
+      "eligibility": "",
+      "applicationFee": "or the selection process.",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-02-15",
+          "dateText": "15/02/2027 (last date for receipt of applications)"
+        }
+      ],
+      "officialLink": "http://www.cgewho.in",
+      "notificationLink": "https://cgewho.in/PDF2025/Recruitment%20OA%20&%20SOA.pdf",
+      "officialLinks": [
+        {
+          "url": "https://cgewho.in/PDF2025/Recruitment%20OA%20&%20SOA.pdf",
+          "label": "CGEWHO Official Notification PDF"
+        },
+        {
+          "url": "http://www.cgewho.in",
+          "label": "CGEWHO Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dfccil-recruitment-2027-retired-railway-employee-mechanical-department-3095881": {
+    "attemptedAt": "2027-01-02T09:12:56.862Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Dedicated Freight Corridor Corporation of India Limited (DFCCIL), New Delhi, Delhi",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-19",
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "Retired Indian Railways government employees with experience in the Mechanical Department (C&W open line / Loco Pilot / Inspector backgrounds), retired from CDA Scale Level 06 to Level 11.",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-19",
+          "dateText": "19 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Walk-in Interview",
+          "date": "2027-01-19",
+          "dateText": "19 January 2027"
+        }
+      ],
+      "officialLink": "https://dfccil.com",
+      "notificationLink": "https://dfccil.com/upload/Advt-No-02_2027_merged_UZZD.pdf",
+      "officialLinks": [
+        {
+          "url": "https://dfccil.com/upload/Advt-No-02_2027_merged_UZZD.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://dfccil.com",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/dfccil-dgm-jgm-procurement-contract-management-recruitment-2027-3095877": {
+    "attemptedAt": "2027-01-02T09:12:56.881Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Dedicated Freight Corridor Corporation of India Limited (DFCCIL)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Date of Notice",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        }
+      ],
+      "officialLink": "https://dfccil.com",
+      "notificationLink": "https://dfccil.com/upload/Advt-No-01_2027_merged_OS8M.pdf",
+      "officialLinks": [
+        {
+          "url": "https://dfccil.com",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://dfccil.com/upload/Advt-No-01_2027_merged_OS8M.pdf",
+          "label": "DFCCIL Advt. No. 01/2027 Notification PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/moef-cc-recruitment-2026-assistant-stenographer-udc-3095879": {
+    "attemptedAt": "2027-01-02T09:12:56.900Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Ministry of Environment, Forest & Climate Change, Regional Office, Chandigarh",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "4",
+      "ageLimit": "",
+      "eligibility": "Varies by post: Assistant needs a Bachelor's degree; Stenographer Grade II needs 12th class pass or equivalent; all posts need the stated regular service",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-02-04",
+          "dateText": "Must reach within 45 days from the date of publication of the circular in Employment News "
+        }
+      ],
+      "officialLink": "https://moef.gov.in",
+      "notificationLink": "https://moef.gov.in/storage/tender/1798803011.pdf",
+      "officialLinks": [
+        {
+          "url": "https://moef.gov.in/storage/tender/1798803011.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://moef.gov.in",
+          "label": "MoEF&CC Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/becil-recruitment-2027-dental-technician-mortuary-attendant-3095875": {
+    "attemptedAt": "2027-01-02T09:12:56.923Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Broadcast Engineering Consultants India Limited (BECIL), a Mini Ratna Company",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-15",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "46",
+      "ageLimit": "Varies by post",
+      "eligibility": "",
+      "applicationFee": "SC/ST, PWD: NIL; all other categories: Rs.295/-",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-15",
+          "dateText": "15.01.2027 up to 11:59 PM"
+        },
+        {
+          "label": "Date of the advertisement",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Last date for online application",
+          "date": "2027-01-15",
+          "dateText": "15.01.2027 up to 11:59 PM"
+        }
+      ],
+      "officialLink": "https://becilregistration.in",
+      "officialLinks": [
+        {
+          "url": "https://becilregistration.in",
+          "label": "Apply Online for BECIL Advt. No. 575"
+        },
+        {
+          "url": "https://www.becil.com",
+          "label": "BECIL Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/assam-university-project-technical-support-iii-recruitment-2026-3095871": {
+    "attemptedAt": "2027-01-02T09:12:56.942Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Assam University, Silchar (A Central University)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-04",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-06",
+      "vacancies": "",
+      "ageLimit": "Maximum 30 years",
+      "eligibility": "M.Sc. completed / pursuing Ph.D. / completed Ph.D. in Microbiology/Biotechnology/Life Sciences or equivalent degree in Biological Sciences with minimum 55% marks",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Date of Notice",
+          "date": "2026-12-23",
+          "dateText": "23 December 2026"
+        },
+        {
+          "label": "Last Date to Apply by Email",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027"
+        },
+        {
+          "label": "Walk-in Interview (12:00 noon)",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        }
+      ],
+      "officialLink": "https://www.aus.ac.in",
+      "notificationLink": "https://www.aus.ac.in/microbiology-department/wp-content/uploads/sites/36/2027/01/Advertisement-for-the-post-Project-Technical-Support-III-in-ICMR.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.aus.ac.in/microbiology-department/wp-content/uploads/sites/36/2027/01/Advertisement-for-the-post-Project-Technical-Support-III-in-ICMR.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://www.aus.ac.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/icar-nmri-project-technical-support-iii-recruitment-2027-3095873": {
+    "attemptedAt": "2027-01-02T09:12:56.962Z",
+    "parser": "v2",
+    "details": {
+      "organization": "ICAR - National Meat Research Institute",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "3",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-11",
+          "dateText": "11.01.2027"
+        }
+      ],
+      "officialLink": "https://nmri.res.in/",
+      "notificationLink": "https://nmri.res.in/uploads/1798802453.pdf",
+      "officialLinks": [
+        {
+          "url": "https://nmri.res.in/uploads/1798802453.pdf",
+          "label": "ICAR-NMRI Official Notification PDF"
+        },
+        {
+          "url": "https://nmri.res.in/",
+          "label": "ICAR-NMRI Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/svnit-site-engineer-civil-recruitment-2026-3095863": {
+    "attemptedAt": "2027-01-02T09:12:56.983Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Sardar Vallabhbhai National Institute of Technology, Surat",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "1",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Walk-in Date",
+          "date": "2027-01-13",
+          "dateText": "13 January 2027"
+        }
+      ],
+      "officialLink": "https://svnit.ac.in/",
+      "notificationLink": "https://www.svnit.ac.in/Data/jobs/2026/December/Notification%20-%20Walk-In-Interview%20-%20Site%20Engineer%20(Civil)%20-%202026%20Dec.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.svnit.ac.in/Data/jobs/2026/December/Notification%20-%20Walk-In-Interview%20-%20Site%20Engineer%20(Civil)%20-%202026%20Dec.pdf",
+          "label": "SVNIT Site Engineer (Civil) Official Notification PDF"
+        },
+        {
+          "url": "https://svnit.ac.in/",
+          "label": "SVNIT Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/kerala-house-photographer-recruitment-2027-3095859": {
+    "attemptedAt": "2027-01-02T09:12:57.001Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Kerala House Information Office, New Delhi",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "10th class; ability to take high-resolution pictures with a digital SLR/mirrorless camera; own camera with Wi-Fi; communication in Malayalam, English and Hindi",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        },
+        {
+          "label": "Last Date (extended)",
+          "date": "2027-01-06",
+          "dateText": "6 January 2027"
+        }
+      ],
+      "officialLink": "https://prd.kerala.gov.in/",
+      "notificationLink": "https://prd.kerala.gov.in/storage/notifications/mqA6SotB27v1noRj2P9mfexfa1tGQq9BDAKvUbfM.pdf",
+      "officialLinks": [
+        {
+          "url": "https://prd.kerala.gov.in/storage/notifications/mqA6SotB27v1noRj2P9mfexfa1tGQq9BDAKvUbfM.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://prd.kerala.gov.in/",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/national-library-recruitment-2026-assistant-library-and-information-3095861": {
+    "attemptedAt": "2027-01-02T09:12:57.021Z",
+    "parser": "v2",
+    "details": {
+      "organization": "National Library, Kolkata, West Bengal",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "Maximum 56 years (as on the closing date of receipt of applications)",
+      "eligibility": "Officers of Central/State Government, UTs, PSUs, recognised research institutions, universities, semi-government, statutory or autonomous organisations holding analogous posts, or with six years' regular service at Level-6. They must also hold a Bachelor's Degree in the language concerned and a Bachelor's Degree or equivalent in Library Science.",
+      "applicationFee": "is mentioned in the notification",
+      "milestones": [
+        {
+          "label": "Last Date",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
+        },
+        {
+          "label": "Date of Circular",
+          "date": "2026-12-09",
+          "dateText": "9 December 2026"
+        },
+        {
+          "label": "Last Date (approx: 42 days from publication)",
+          "date": "2027-01-20",
+          "dateText": "20 January 2027"
+        }
+      ],
+      "officialLink": "http://www.nationallibrary.gov.in",
+      "notificationLink": "https://vacancy.dopt.gov.in/Uploads/CULTKcSKe.pdf",
+      "officialLinks": [
+        {
+          "url": "https://vacancy.dopt.gov.in/Uploads/CULTKcSKe.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "http://www.nationallibrary.gov.in",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-research-associate-3095857": {
+    "attemptedAt": "2027-01-02T09:12:57.043Z",
+    "parser": "v2",
+    "details": {
+      "organization": "All India Institute of Medical Sciences, Bhubaneswar (A Statutory Body under aegis of Ministry of H & F.W., Govt. of India)",
+      "publishedDate": "2027-01-01",
+      "openDate": null,
+      "lastDate": "2027-01-27",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-30",
+      "vacancies": "2",
+      "ageLimit": "Maximum 35 years (both posts)",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-27",
+          "dateText": "27 January 2027, up to 5:00 PM"
+        },
+        {
+          "label": "Date of notice",
+          "date": "2026-12-19",
+          "dateText": "19 December 2026"
+        },
+        {
+          "label": "Last date for applications to reach by email",
+          "date": "2027-01-27",
+          "dateText": "27 January 2027, up to 5:00 PM"
+        },
+        {
+          "label": "Walk-In-Interview (tentative)",
+          "date": "2027-01-30",
+          "dateText": "30 January 2027"
+        }
+      ],
+      "officialLink": "https://aiimsbhubaneswar.nic.in",
+      "notificationLink": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2027/01/dbb0bec7-3596-4b1f-8eb7-939491571ec0.pdf",
+      "officialLinks": [
+        {
+          "url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2027/01/dbb0bec7-3596-4b1f-8eb7-939491571ec0.pdf",
+          "label": "Official Notification PDF"
+        },
+        {
+          "url": "https://aiimsbhubaneswar.nic.in",
+          "label": "AIIMS Bhubaneswar Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/upsc-geo-scientist-admit-card-2027-3095980": {
+    "attemptedAt": "2027-01-02T09:12:57.140Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Union Public Service Commission (UPSC)",
+      "publishedDate": "2026-09-02",
+      "openDate": "2026-09-02",
+      "lastDate": "2026-09-22",
+      "examDate": "2027-01-10",
+      "resultDate": null,
+      "admitCardDate": "2027-01-01",
+      "interviewDate": null,
+      "vacancies": "127",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Admit Card Release Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Prelims Exam Date",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027 (Sunday)"
+        },
+        {
+          "label": "Notification Release Date",
+          "date": "2026-09-02",
+          "dateText": "2 September 2026"
+        },
+        {
+          "label": "Application Start Date",
+          "date": "2026-09-02",
+          "dateText": "2 September 2026"
+        },
+        {
+          "label": "Application Last Date",
+          "date": "2026-09-22",
+          "dateText": "22 September 2026"
+        },
+        {
+          "label": "Prelims Examination Timetable Release",
+          "date": "2026-10-26",
+          "dateText": "26 October 2026"
+        },
+        {
+          "label": "Prelims Admit Card Release Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Preliminary Examination",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027"
+        },
+        {
+          "label": "Main Examination",
+          "date": "2027-06-20",
+          "dateText": "19 and 20 June 2027"
+        },
+        {
+          "label": "Exam Date",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027 10 January 2027"
+        }
+      ],
+      "officialLink": "https://upsconline.nic.in/",
+      "officialLinks": [
+        {
+          "url": "https://upsconline.nic.in/",
+          "label": "Admit Card Portal"
+        },
+        {
+          "url": "https://www.upsc.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.upsc.gov.in/uploads/2027/01/e-ACNotice-CGSPE-Engl-01012027.pdf",
+          "label": "Official Admit Card Notice"
+        },
+        {
+          "url": "https://upsc.gov.in/uploads/2026/10/TT-CGeoScnstPre-2027-Engl-261026.pdf",
+          "label": "Prelims Examination Timetable"
+        },
+        {
+          "url": "https://www.upsc.gov.in/active-examinations/combined-geo-scientist-preliminary-examination-2027-2/",
+          "label": "Official Examination Page"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/kgmu-recruitment-2026-project-research-scientist-3096014": {
+    "attemptedAt": "2027-01-02T09:12:57.165Z",
+    "parser": "v2",
+    "details": {
+      "organization": "King George's Medical University (KGMU), Lucknow",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": "2027-01-07",
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": "2027-01-09",
+      "vacancies": "5",
+      "ageLimit": "Varies by post",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Last Date to Apply",
+          "date": "2027-01-07",
+          "dateText": "07.01.2027, 09:00 am to 4:00 pm"
+        },
+        {
+          "label": "Date of the advertisement notice",
+          "date": "2026-12-30",
+          "dateText": "30.12.2026"
+        },
+        {
+          "label": "Last date to submit the application (09:00 am to 4:00 pm)",
+          "date": "2027-01-07",
+          "dateText": "07.01.2027"
+        },
+        {
+          "label": "Interview (10:00 am)",
+          "date": "2027-01-09",
+          "dateText": "09.01.2027"
+        }
+      ],
+      "officialLink": "https://www.kgmu.org/job.php",
+      "notificationLink": "https://www.kgmu.org/upload_file/user_download/3abe6b6c57e571be685c6a2d07e49bcb.pdf",
+      "officialLinks": [
+        {
+          "url": "https://www.kgmu.org/upload_file/user_download/3abe6b6c57e571be685c6a2d07e49bcb.pdf",
+          "label": "KGMU Official Notification PDF"
+        },
+        {
+          "url": "https://www.kgmu.org/job.php",
+          "label": "KGMU Official Website"
+        },
+        {
+          "url": "https://www.kgmu.org",
+          "label": "Official Website"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/cisf-constable-driver-dcpo-result-2027-3095977": {
+    "attemptedAt": "2027-01-02T09:12:57.205Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Directorate General, Central Industrial Security Force (CISF)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": "2026-12-01",
+      "resultDate": "2027-01-01",
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Written Exam Date",
+          "date": "2026-12-01",
+          "dateText": "01.12.2026"
+        },
+        {
+          "label": "Result Notice Date",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Written Exam (CBE)",
+          "date": "2026-12-01",
+          "dateText": "01.12.2026"
+        },
+        {
+          "label": "Result Declared (Notice Date)",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        }
+      ],
+      "officialLink": "https://cisfrectt.cisf.gov.in/ct_driver_dcpo2024/driver_dcpo_login.php",
+      "officialLinks": [
+        {
+          "url": "https://cisfrectt.cisf.gov.in",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://cisfrectt.cisf.gov.in/ct_driver_dcpo2024/driver_dcpo_login.php",
+          "label": "Result Login (View Result)"
+        },
+        {
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=eNSsSj56KuXaLrtslmdrHIzlFl4XlQDtRFrDMeH77tT0q0KB4YBtKIU500vp5KL51AhYgcZFc7QA0h-Bx20x2n9IQgKMwk0R2jgO5MkBBNc",
+          "label": "Result of Written Exam Notice PDF"
+        },
+        {
+          "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=-jK5oPv24yoNcIFSuFTDNZ_vpg96PNh9UbY3Qg7vRaCrBZX_pgKc3EjH-eifhURcIM-jk--TaYrmddQUdClJpJJY4wsStbnKWGsBV0Q_dSQ",
+          "label": "Result of Written Exam PDF (second file listed on the site)"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/gbocwwb-light-vehicle-driver-result-2027-3095999": {
+    "attemptedAt": "2027-01-02T09:12:57.223Z",
+    "parser": "v2",
+    "details": {
+      "organization": "The Goa Building and Other Constructions Workers Welfare Board (GBOCWWB)",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Date of Examination",
+          "date": "2026-11-29",
+          "dateText": "29/11/2026"
+        },
+        {
+          "label": "Light Vehicle Driver Examination",
+          "date": "2026-11-29",
+          "dateText": "29/11/2026"
+        }
+      ],
+      "officialLink": "https://www.goa.gov.in/citizen/recruitment-results/",
+      "officialLinks": [
+        {
+          "url": "https://www.goa.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.goa.gov.in/wp-content/uploads/2027/01/LIGHT-VEHICLE-DRIVER.pdf",
+          "label": "Light Vehicle Driver Marklist PDF"
+        },
+        {
+          "url": "https://www.goa.gov.in/citizen/recruitment-results/",
+          "label": "Recruitment Results Page"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/up-tgt-2021-petitioners-result-3094441": {
+    "attemptedAt": "2027-01-02T09:12:57.242Z",
+    "parser": "v2",
+    "details": {
+      "organization": "UP TGT 2021 Petitioners",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": null,
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Notice Date",
+          "date": "2026-12-26",
+          "dateText": "26 December 2026"
+        },
+        {
+          "label": "Document Verification Date",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        },
+        {
+          "label": "Document Upload Instructions and Link",
+          "date": "2026-12-27",
+          "dateText": "27 December 2026"
+        },
+        {
+          "label": "Document Verification",
+          "date": "2027-01-02",
+          "dateText": "2 January 2027"
+        }
+      ],
+      "officialLink": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf",
+      "officialLinks": [
+        {
+          "url": "https://upessc.up.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://upessc.up.gov.in/Notice/ca34-40ff-4002-3257-3708.pdf",
+          "label": "Provisional Selection Result PDF"
+        },
+        {
+          "url": "https://upessc.up.gov.in/Notice/c0df-6556-4d6c-2f09-7fb2.pdf",
+          "label": "Download UP TGT 2021 Petitioners Art, Social Science & Home Science Provisional Selection Result PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/upsssc-senior-instructor-exam-city-2026-3095983": {
+    "attemptedAt": "2027-01-02T09:12:57.260Z",
+    "parser": "v2",
+    "details": {
+      "organization": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "publishedDate": "2026-09-10",
+      "openDate": "2026-09-14",
+      "lastDate": "2026-10-05",
+      "examDate": "2027-01-10",
+      "resultDate": "2026-12-17",
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "132",
+      "ageLimit": "",
+      "eligibility": "17 December 2026",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Exam City Release Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Mains Exam Date",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027 (Sunday)"
+        },
+        {
+          "label": "Recruitment Notification Release Date",
+          "date": "2026-09-10",
+          "dateText": "10 September 2026"
+        },
+        {
+          "label": "Online Application Start Date",
+          "date": "2026-09-14",
+          "dateText": "14 September 2026"
+        },
+        {
+          "label": "Online Application Last Date",
+          "date": "2026-10-05",
+          "dateText": "5 October 2026"
+        },
+        {
+          "label": "Application Correction Last Date",
+          "date": "2026-10-12",
+          "dateText": "12 October 2026"
+        },
+        {
+          "label": "Mains Eligibility Result",
+          "date": "2026-12-17",
+          "dateText": "17 December 2026"
+        },
+        {
+          "label": "Exam City Intimation Release Date",
+          "date": "2027-01-01",
+          "dateText": "1 January 2027"
+        },
+        {
+          "label": "Mains Examination Date",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027"
+        },
+        {
+          "label": "Exam Date",
+          "date": "2027-01-10",
+          "dateText": "10 January 2027"
+        },
+        {
+          "label": "Release Status",
+          "date": "2027-01-01",
+          "dateText": "Released on 1 January 2027 To Be Released"
+        }
+      ],
+      "officialLink": "https://upsssc.gov.in/",
+      "officialLinks": [
+        {
+          "url": "https://upsssc.gov.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=P&L=ac",
+          "label": "UPSSSC Senior Instructor Exam City Details 2026"
+        },
+        {
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?fqzFouj%2FZhcdgOL5s6o4dlb%2Fyva+CA5SIphfUoPRw50=",
+          "label": "Exam City Intimation Notice"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/ssb-odisha-junior-assistant-junior-clerk-exam-date-2027-3095978": {
+    "attemptedAt": "2027-01-02T09:12:57.278Z",
+    "parser": "v2",
+    "details": {
+      "organization": "State Selection Board, Odisha (SSB Odisha), Department of Higher Education",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": "2027-02-08",
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "",
+      "ageLimit": "",
+      "eligibility": "",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "Notice Date",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Exam Dates",
+          "date": "2027-01-19",
+          "dateText": "19.01.2027, 25.01.2027, 08.02.2027 to 11.02.2027"
+        },
+        {
+          "label": "Exam Date Notice Released",
+          "date": "2027-01-01",
+          "dateText": "01.01.2027"
+        },
+        {
+          "label": "Written Examination - Librarian",
+          "date": "2027-01-25",
+          "dateText": "25.01.2027"
+        },
+        {
+          "label": "Written Examination - Laboratory Assistant-cum-Store Keeper",
+          "date": "2027-02-08",
+          "dateText": "08.02.2027 to 11.02.2027"
+        }
+      ],
+      "officialLink": "https://ssbodisha.ac.in/",
+      "officialLinks": [
+        {
+          "url": "https://ssbodisha.ac.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://ssbodisha.ac.in/wp-content/uploads/2027/01/CBT-examination-notice.pdf",
+          "label": "SSB Odisha CBT Exam Date Notice 2027 PDF"
+        }
+      ]
+    }
+  },
+  "https://www.freejobalert.com/articles/tgprb-sct-pc-civil-sct-pcs-or-equivalent-answer-key-2027-3095976": {
+    "attemptedAt": "2027-01-02T09:12:57.296Z",
+    "parser": "v2",
+    "details": {
+      "organization": "TGPRB SCT PC Civil Answer Key 2027 Out - Download PWT Preliminary Key PDF",
+      "publishedDate": "2027-01-02",
+      "openDate": null,
+      "lastDate": null,
+      "examDate": "2026-12-20",
+      "resultDate": null,
+      "admitCardDate": null,
+      "interviewDate": null,
+      "vacancies": "7,112",
+      "ageLimit": "",
+      "eligibility": "Not Announced",
+      "applicationFee": "",
+      "milestones": [
+        {
+          "label": "PWT Exam Date",
+          "date": "2026-12-20",
+          "dateText": "20 December 2026"
+        },
+        {
+          "label": "Preliminary Key PDF (file date)",
+          "date": "2026-12-30",
+          "dateText": "30-12-2026"
+        },
+        {
+          "label": "Objection Last Date",
+          "date": "2027-01-04",
+          "dateText": "4 January 2027, 5 pm"
+        }
+      ],
+      "officialLink": "https://www.tgprb.in/",
+      "officialLinks": [
+        {
+          "url": "https://www.tgprb.in/",
+          "label": "Official Website"
+        },
+        {
+          "url": "https://www.tgprb.in/SI_PC_2026/PC%20PWT%20Preliminary%20Key.pdf",
+          "label": "PC PWT - 2026 Preliminary Key (Booklet Codes A, B, C, D)"
+        },
+        {
+          "url": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2001-01-2027.pdf",
+          "label": "Press Note Rc No. 189 / Rect. / Rect-2 / 2026"
         }
       ]
     }
